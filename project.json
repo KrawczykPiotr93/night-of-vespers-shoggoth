@@ -8139,7 +8139,7 @@
         },
         {
             "name": "The Haunting at the Three Conies",
-            "id": "85fe9a07-dc89-4a82-8059-70f1516d5aca",
+            "id": "a2eab455-b2f6-4cbb-9ca0-e15fc7039257",
             "project_number": 38,
             "front": {
                 "doom": "5",
@@ -8166,7 +8166,7 @@
         },
         {
             "name": "Behind Closed Doors (v. I)",
-            "id": "3503c10e-2c9e-43a3-9a08-5c9630c12f45",
+            "id": "683370b6-6849-48d3-b0f6-d6888cf855f7",
             "project_number": 41,
             "front": {
                 "clues": "<dash>",
@@ -8299,7 +8299,7 @@
             "id": "9342e177-9f34-4ba0-ac3f-7ad76424d668",
             "project_number": 45,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "Madame Giuliano's cryptic goal has become clear: she is orchestrating a dramatic purge of the Three Conies, with both her hired men and strange, unearthly forces at her beck and call. She is ready to receive you upstairs -- if you are prepared for her.",
                 "illustration": "./images/Screenshot_3.jpg",
                 "illustration_pan_x": 948.0,
@@ -8322,7 +8322,7 @@
         },
         {
             "name": "Behind Closed Doors",
-            "id": "29b1c4c8-2ac5-46c6-9629-aeb83d21ce4b",
+            "id": "1de2b0f2-dc0d-4846-9801-14b93576a017-Behind-Closed-Doors",
             "project_number": 37,
             "front": {
                 "entries": [
@@ -8397,7 +8397,7 @@
                 "victory": "Victory 0.\n<vs>"
             },
             "back": {
-                "type": "player"
+                "type": "encounter"
             },
             "encounter_number": "32",
             "encounter_set": "d9aea552-21c8-436a-808a-337b969191ce"
@@ -8413,10 +8413,10 @@
                 "cost": "<dash>",
                 "flavor_text": "Señor Barrera is just passing through Arkham on his way to a convention in upstate New York, but while you're here, he has some magnificent horsehair brushes to show you.",
                 "health": "2",
-                "illustration": "./images/denis-lakhanov-characters-03.jpg",
-                "illustration_pan_x": -4174.0,
-                "illustration_pan_y": 94.0,
-                "illustration_scale": 3.23,
+                "illustration": "./images/sergio.png",
+                "illustration_pan_x": -13.0,
+                "illustration_pan_y": 82.0,
+                "illustration_scale": 3.779,
                 "illustrator": "Illus. Denis Lakhanov",
                 "level": "None",
                 "sanity": "<dash>",
@@ -8428,7 +8428,7 @@
                 "victory": "Victory 0.\n<vs>"
             },
             "back": {
-                "type": "player"
+                "type": "encounter"
             },
             "encounter_number": "31",
             "encounter_set": "d9aea552-21c8-436a-808a-337b969191ce"
@@ -8459,7 +8459,7 @@
                 "victory": "Victory 0.\n<vs>"
             },
             "back": {
-                "type": "player"
+                "type": "encounter"
             },
             "encounter_number": "33",
             "encounter_set": "d9aea552-21c8-436a-808a-337b969191ce"
@@ -8490,7 +8490,7 @@
                 "victory": "Victory 0.\n<vs>"
             },
             "back": {
-                "type": "player"
+                "type": "encounter"
             },
             "encounter_number": "28",
             "encounter_set": "d9aea552-21c8-436a-808a-337b969191ce"
@@ -8521,7 +8521,7 @@
                 "victory": "Victory 0.\n<vs>"
             },
             "back": {
-                "type": "player"
+                "type": "encounter"
             },
             "encounter_number": "29",
             "encounter_set": "d9aea552-21c8-436a-808a-337b969191ce"
@@ -8538,10 +8538,10 @@
                 "flavor_text": "\"Ma\" Stein smuggles illicit goods up and down the coast on behalf of the O'Bannions. She's just turned in after a long night of work, and she's none too happy that you've come knocking on her door.",
                 "health": "2",
                 "illustration": "./images/denman-rooke-empireofsin-art-boss-mabelryley.jpg",
-                "illustration_pan_x": -732.0,
-                "illustration_pan_y": 7.0,
+                "illustration_pan_x": -653.0,
+                "illustration_pan_y": -90.0,
                 "illustration_rotation": -8.65,
-                "illustration_scale": 1.639,
+                "illustration_scale": 1.58,
                 "illustrator": "Illus. Denman Rooke",
                 "level": "None",
                 "sanity": "<dash>",
@@ -8553,7 +8553,7 @@
                 "victory": "Victory 0.\n<vs>"
             },
             "back": {
-                "type": "player"
+                "type": "encounter"
             },
             "encounter_number": "30",
             "encounter_set": "d9aea552-21c8-436a-808a-337b969191ce"
@@ -8723,6 +8723,7 @@
             "id": "0e10d617-ef51-43b5-ad07-6bfd26863d67",
             "project_number": 58,
             "front": {
+                "name": "Tenement Corridors",
                 "clues": "1",
                 "connection": "quote",
                 "connections": [
@@ -8744,6 +8745,7 @@
                 "type": "location"
             },
             "back": {
+                "name": "Tenement Corridors",
                 "connection": "<copy>",
                 "connections": "<copy>",
                 "flavor_text": "The hallways of the rundown apartment building \nare a tangled web of worn-out carpets, peeling \nwallpaper, and flickering lights that  \ncast eerie shadows across the uneven floors.",
@@ -9232,15 +9234,17 @@
             "project_number": 61,
             "front": {
                 "attack": "1",
+                "collection_number": "<exn>a",
                 "damage": 0,
                 "evade": "2",
                 "flavor_text": "Miss Lila hobbles after you at a snail's pace, \nintent on slowing your investigation. Honestly,\n how hard can it be to shake one old woman?",
                 "health": "-",
                 "horror": 0,
                 "illustration": "./images/roe-hashimoto-2-1.jpg",
-                "illustration_pan_x": -327.0,
-                "illustration_pan_y": 88.0,
+                "illustration_pan_x": -455.0,
+                "illustration_pan_y": -161.0,
                 "illustration_rotation": -32.35,
+                "illustration_scale": 2.0,
                 "illustrator": "Illus. Roe Hashimoto",
                 "level": "None",
                 "subtitle": "Unshakeable Landlady",
@@ -9252,16 +9256,16 @@
             "back": {
                 "name": "Miss Lila Starett",
                 "attack": "2",
+                "collection_number": "<exn>b",
                 "damage": 0,
                 "evade": "2",
                 "flavor_text": "As she hovers in midair, Miss Lila's lifeless corpse \nthrums with a force that makes your eyes water.",
                 "health": "-",
                 "horror": 0,
                 "illustration": "./images/asya-yordanova-grandma-secret.jpg",
-                "illustration_pan_x": -1420.0,
-                "illustration_pan_y": 269.0,
-                "illustration_rotation": -32.35,
-                "illustration_scale": 2.2,
+                "illustration_pan_x": -946.0,
+                "illustration_pan_y": 902.0,
+                "illustration_scale": 2.16,
                 "illustrator": "Illus. Asya Yordanova",
                 "subtitle": "Former Landlady",
                 "text": "Aloof.\n<name> cannot attack, and cannot move or be moved from her location except by effects on scenario cards. She cannot be defeated.\n<for> If <name> is ready: As an additional cost to leave her location, you must spend 1 additional action and take 1 horror.\n<reaction> If you succeed at a Fight or evade action against <name>: Exhaust her. She does not ready during the following upkeep phase.",
@@ -9352,7 +9356,7 @@
                 "victory": "Victory 0.\n"
             },
             "back": {
-                "type": "player"
+                "type": "encounter"
             },
             "encounter_number": "34",
             "encounter_set": "d9aea552-21c8-436a-808a-337b969191ce"
@@ -9379,7 +9383,7 @@
                 "victory": "Victory 0.\n"
             },
             "back": {
-                "type": "player"
+                "type": "encounter"
             },
             "encounter_number": "35",
             "encounter_set": "d9aea552-21c8-436a-808a-337b969191ce"

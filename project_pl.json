@@ -2,6 +2,41 @@
     "id": "a61eadd9-1fd7-410c-ac2a-e72cf21f9674",
     "version": 1,
     "cards": {
+        "0722bd19-b5ae-46fd-9457-44f2c8ee32b2": {
+            "name": "Prawa ręka syndykatu",
+            "front": {
+                "flavor_text": "Uśmiech może zaprowadzić cię daleko. Uśmiech z bronią w ręku -- jeszcze dalej.<br> \n",
+                "text": "<b>Rozstawienie</b> -- Odkryta lokalizacja z najmniejszą<br>liczbą wskazówek.\nMściwy.\n<b>Wymuszony</b> -- Początek fazy wrogów: odrzuć 2 wierzchnie karty z talii spotkań. Rozstaw każdego odrzuconego w ten sposób wroga z cechą <t>Syndykat</t> w lokalizacji Prawej ręki syndykatu.",
+                "traits": "<size 55>Humanoid. Przestępca. Syndykat. Elitarny.",
+                "victory": "<size 58>Zwycięstwo 1."
+            }
+        },
+        "0ccd9432-b039-40ea-9bbe-2a62dd6c5dad": {
+            "name": "Za zamkniętymi drzwiami (w. II)",
+            "front": {
+                "flavor_text": "Po wystrzale właścicielki rozlega się przerażony krzyk Gigi. Dymiący pistolet wysuwa się z palców panny Lili, a jej martwe ciało unosi się w powietrzu, pulsując gwałtowną siłą, od której pieką cię oczy. Co tu się, do diabła, dzieje?\nGdzieś w mieszkaniach nad tobą wciąż rozlegają się strzały i przerażone krzyki. W Three Conies dzieje się coś strasznego.",
+                "text": "<b>Fatum --</b> Wykonaj test <agility> (3). Jeśli test zakończy się porażką, porusz Pannę Lilę Starett do Korytarzy kamienicy najbliżej ciebie.\n<b>Cel</b> -- Dowiedzcie się, co dzieje się w Kamienicy Three Conies. Na koniec rundy badacze mogą, jako grupa, wydać wymaganą liczbę wskazówek, aby spowodować postęp talii."
+            },
+            "back": {
+                "name": "Czysta formalność",
+                "text": "::: blockquote\nAtmosfera chaosu, która spowija Three Conies, zdaje się zamierać, gdy napotykasz spojrzenie Any Giuliano, dostojnej damy z tamtej osławionej nocy w Hotelu Seasons. Obdarza Gigi przelotnym, obojętnym spojrzeniem, po czym całą uwagę skupia na tobie. „Wreszcie spotykamy się twarzą w twarz. Mam nadzieję, że rekonwalescencja przebiegła pomyślnie?” -- mruczy groźnie, mierząc cię wzrokiem. „Niestety, trudno o gorszy moment. Przyszłam odebrać dług mojej siostry, a mam jeszcze sprawy do załatwienia, zanim odbiorę to, co moje. Muszę choćby oczyścić budynek z robactwa”. Odległy wystrzał gdzieś w mieszkaniach podkreśla jej złowieszcze słowa, a madame Giuliano wykorzystuje tę krótką chwilę nieuwagi, by wymknąć się za zniszczone drzwi prowadzące na drugie piętro. „Znajdziesz mnie na górze, kiedy znudzą ci się zabawy, kochanie. Będę czekać”.\n:::\nOdkryj Drugie piętro.\nZbierz odłożony na bok zestaw spotkań <i>Vivat Regina</i>. \n- Rozstaw Anę Giuliano na Drugim piętrze. Umieść na niej 2 żetony zasobów<br><i>(z puli żetonów)</i> jako żetony bariery (3, jeśli w grze jest 3 lub więcej badaczy).\n::: margin 0\n- Odkryj każdą lokalizację w grze oraz wszystkie dołączone do nich karty. Następnie dołącz 1 kopię podstępu Wiążący urok do każdego atutu z cechą <t>Lokator</t>.\n::: margin 0\n- Wtasuj każdą kopię Królewskiego majestatu do talii spotkań wraz ze stosem odrzuconych kart spotkań. \nMaksymalna wartość bariery Any Giuliano wynosi 2 (3, jeśli w grze jest 3 lub więcej badaczy). Umieść tę kartę obok talii tajemnic jako przypomnienie. \nSpowoduj postęp do Tajemnicy 2c (<i>nie rozpatruj Tajemnicy 1b</i>)."
+            }
+        },
+        "0e10d617-ef51-43b5-ad07-6bfd26863d67": {
+            "name": "22. Korytarze kamienicy",
+            "front": {
+                "name": "Korytarze kamienicy",
+                "flavor_text": "Po słabo oświetlonych korytarzach niesie się echo cichych, szurających kroków.",
+                "subtitle": "Południowy korytarz",
+                "text": "<free> Podczas twojej tury wybierz i odrzuć kartę z twojej ręki: porusz się do innej kopii Korytarzy kamienicy.",
+                "traits": "Kamienica."
+            },
+            "back": {
+                "name": "Korytarze kamienicy",
+                "flavor_text": "Korytarze podupadłej kamienicy to splątana sieć wytartych dywanów, odchodzącej tapety<br>i migoczących lamp, które rzucają upiorne cienie na nierówne podłogi.",
+                "traits": "Kamienica."
+            }
+        },
         "0f8677b4-c3c0-4d84-84d4-5306ebdd1901": {
             "name": "Windy na półpiętrze",
             "front": {
@@ -11,6 +46,31 @@
             "back": {
                 "flavor_text": "Windy na półpiętrze to prawdziwe dzieła sztuki z bogato zdobionymi elementami z polerowanego mosiądzu i marmuru.",
                 "text": "<b>Wymuszony</b> -- Po tym, jak poruszysz się do Wind na półpiętrze: umieść w grze, nieodkryte, wszystkie poniższe lokalizacje, które nie zostały usunięte z gry ani umieszczone<br>w puli zwycięstwa.\n- Luksusowe apartamenty\n- Apartament prezydencki"
+            }
+        },
+        "14f75ade-e1a1-4b23-8b64-bcd602473dce": {
+            "name": "10. Kamienica Three Conies",
+            "front": {
+                "name": "Kamienica Three Conies",
+                "flavor_text": "Nazwa budynku pochodzi od osobliwej marmurowej płaskorzeźby nad wejściem: trzech zajęcy wirujących w kole, ułożonych tak sprytnie, że wszystkie zdają się mieć te same trzy uszy. Przyznajesz, że to urocze, ale nie możesz przestać się zastanawiać, co to oznacza.",
+                "subtitle": "Hol",
+                "text": "Dopóki znajdujesz się w Kamienicy Three Conies, zwiększ o 1 koszt każdej zagrywanej przez ciebie karty.",
+                "traits": "Kamienica."
+            },
+            "back": {
+                "name": "Kamienica Three Conies",
+                "flavor_text": "Wszyscy wiedzą, że kamienica Three Conies<br>w Southside należy do gangu O'Bannionów. Kiedy policja musiała wściubić tu nos, żeby zbadać niedawne morderstwa, starała się nie nadużywać gościnności. Może natkniesz się na coś, co przeoczyła.",
+                "traits": "Kamienica."
+            }
+        },
+        "1ace3d90-23e3-4e6c-b3ea-18aa419b4372": {
+            "name": "Tatyana Vatrushko",
+            "front": {
+                "flavor_text": "Bratanek pani Vatrushko pracuje w ich lombardzie<br>w Rivertown, ale od kilku godzin nie odbiera telefonu. Zmartwienie zaczyna brać nad nią górę.<br>",
+                "subtitle": "Zatroskana sklepikarka",
+                "text": "<action>: <b>Pertraktacje.</b> Wykonaj test <willpower> + <intellect> (5). Jeśli test zakończy się sukcesem, wybierz badacza w twojej lokalizacji, aby umieścił 1 ze swoich wskazówek na Tatyanie Vatrushko.",
+                "traits": "Lokator.",
+                "victory": "Zwycięstwo 0."
             }
         },
         "1ca571d7-bb7d-48be-b652-432e666594ea": {
@@ -24,6 +84,58 @@
                 "text": "Jako dodatkowy koszt poruszenia się z Trattorii del Parche wykonaj test <agility> (2). Jeśli test zakończy się porażką, musisz albo anulować efekty tego ruchu, albo otrzymać 1 obrażenie.\n<b>Wymuszony</b> -- Koniec rundy: każdy badacz w tej lokalizacji otrzymuje 1 bezpośrednie obrażenie i 1 bezpośredni punkt przerażenia.",
                 "traits": "Hotel. Restauracja."
             }
+        },
+        "1de2b0f2-dc0d-4846-9801-14b93576a017-Behind-Closed-Doors": {
+            "name": "Za zamkniętymi drzwiami",
+            "id": "1de2b0f2-dc0d-4846-9801-14b93576a017-Behind-Closed-Doors",
+            "project_number": 37,
+            "front": {
+                "difficulty": "ŁATWY / STANDARDOWY",
+                "entries": [
+                    {
+                        "text": "Odkryj kolejny żeton. Jeśli test zakończy się sukcesem, wyczerp Pannę Lilę Starett.",
+                        "token": "skull"
+                    },
+                    {
+                        "text": "–1. Jeśli test zakończy się porażką, do końca rundy twoja lokalizacja zyskuje słowo kluczowe Fatalna.",
+                        "token": "cultist"
+                    },
+                    {
+                        "text": "–2. Jeśli ten test zakończy się porażką, porusz Pannę Lilę Starett<br>1 raz w twoją stronę.",
+                        "token": "tablet"
+                    },
+                    {
+                        "text": "–X. X to wartość zasłony twojej lokalizacji.",
+                        "token": "elder_thing"
+                    }
+                ],
+                "level": "None",
+                "type": "chaos"
+            },
+            "back": {
+                "difficulty": "TRUDNY / EKSPERCKI",
+                "entries": [
+                    {
+                        "text": "–1. Odkryj kolejny żeton.",
+                        "token": "skull"
+                    },
+                    {
+                        "text": "–2. Do końca rundy twoja lokalizacja zyskuje słowo kluczowe Fatalna.",
+                        "token": "cultist"
+                    },
+                    {
+                        "text": "–4. Jeśli ten test zakończy się porażką, porusz Pannę Lilę Starett<br>1 raz w twoją stronę.",
+                        "token": "tablet"
+                    },
+                    {
+                        "text": "–X. X to o 1 więcej niż wartość zasłony twojej lokalizacji.",
+                        "token": "elder_thing"
+                    }
+                ],
+                "type": "chaos"
+            },
+            "encounter_number": "1",
+            "encounter_set": "d9aea552-21c8-436a-808a-337b969191ce"
         },
         "1de2b0f2-dc0d-4846-9801-14b93576a017-The-End-of-Seasons": {
             "name": "Koniec sezonu",
@@ -86,6 +198,13 @@
                 ]
             }
         },
+        "1e9a1684-e90a-4080-9219-cd93e59b6f58": {
+            "name": "Królewski majestat",
+            "front": {
+                "text": "<b>Odkrycie</b> -- Dołącz Królewski majestat do Any Giuliano.\nNie możesz używać kart ze słowem kluczowym Szybka przeciwko Anie Giuliano.\n<b>Wymuszony</b> -- Po tym, jak zaatakujesz Anę Giuliano: do końca rundy dostaje ona +2 do walki. Odrzuć Królewski majestat.",
+                "traits": "Moc."
+            }
+        },
         "206baf57-4bf0-47f7-b553-87700fa3052b": {
             "front": {
                 "flavor_text": "Barman kuli się za kontuarem, przyciskając cienką szmatkę do niegroźnej rany postrzałowej na szyi. Patrzy ci prosto w oczy i bezgłośnie wypowiada jedno słowo: „Uciekaj!”",
@@ -109,6 +228,17 @@
                 "text": "<b>Wymuszony</b> -- Po tym, jak poruszysz się do Lobby hotelowego:<br>umieść w grze, nieodkryte, wszystkie poniższe lokalizacje, które nie zostały usunięte z gry ani umieszczone w puli zwycięstwa.\n- Labirynt z żywopłotu\n- Oranżeria"
             }
         },
+        "297c9f53-7f16-42a2-b18a-e3a4c228d4ad": {
+            "name": "Dziwna skłonność Elizabeth Salmon",
+            "front": {
+                "flavor_text": "Ilekroć ktoś znikał z Three Conies, po Arkham rozchodziły się szepty o nieczystej grze. W końcu żaden szanujący się człowiek nie odważyłby się zamieszkać w takim miejscu.\nTeraz jednak musisz się zastanowić: ile z tych zagubionych dusz padło ofiarą niewypowiedzianej istoty czającej się w murach kamienicy?",
+                "text": "<b>Wymuszony</b> -- Starucha nie może otrzymywać obrażeń, chyba że znajduje się na Drugim piętrze.\n<b>Fatum --</b> Wykonaj test <agility> (3). Jeśli test zakończy się porażką, tracisz<br>1 akcję."
+            },
+            "back": {
+                "name": "Zakrwawiony cień",
+                "text": "::: blockquote\nDesperacja prowadzi cię przez kręte korytarze kamienicy. Budynek jęczy pod ciężarem własnego rozkładu, a jeden fałszywy krok sprawia, że kruche deski podłogi zarywają się pod tobą. Spadając, uderzasz głową w coś twardego i tracisz orientację. Mrożący krew w żyłach śmiech Staruchy rozbrzmiewa coraz bliżej, gdy z trudem podnosisz się na nogi. Zamroczony i zdezorientowany podejmujesz trudną decyzję: uciekasz, zanim straszliwa istota zdąży zatopić w tobie kły.\n:::\nDodaj 1 żeton <cultist> do worka chaosu.\nKażdy ocalały badacz zostaje pokonany."
+            }
+        },
         "2ed5ff00-f381-498a-bcf8-f26e2b5e62de": {
             "name": "Sprawa rodzinna",
             "front": {
@@ -118,6 +248,23 @@
             "back": {
                 "name": "Z deszczu pod rynnę",
                 "text": "::: blockquote\nPośród chaosu w Wielkiej sali balowej panuje niesamowita cisza. Gdy przyglądasz się zmasakrowanym zwłokom opartym o fortepian, nagle je rozpoznajesz. Starszy dżentelmen, który wcześniej siedział u szczytu stołu O'Bannionów, gapi się teraz na ciebie pustym wzrokiem; oczy wyłupiono mu z oczodołów, a twarz pocięto na strzępy. Gdybyś nie widział go wcześniej tego wieczoru żywego i w dobrym zdrowiu, przysiągłbyś, że nie żyje od tygodni. \nTwój tok myślenia przerywa nagły pożar: zasłony sali balowej zajmują się ogniem i całe pomieszczenie staje w płomieniach. Spanikowany osłaniasz oczy i chwiejnym krokiem oddalasz się od ciała starca. Przepychasz się przez ozdobne dwuskrzydłowe drzwi, gotów kontynuować ucieczkę -- i znów znajdujesz się w sali jadalnej Trattorii del Parche.\nZ rozpaczą uświadamiasz sobie, że jedyne, co osiągnąłeś podczas pełnej przerażenia ucieczki przez hotel, to zatoczenie jednego koła po posiadłości.\nZa twoimi plecami rozlega się jęk. Zerkasz za siebie do płonącej sali balowej i widzisz, jak zwłoki starca z trudem dźwigają się na nogi, niczym coś z koszmaru. Nieartykułowany syk, który z siebie wydają, gdy zauważają, że na nie patrzysz, to idealna zachęta, jakiej potrzebujesz, by znów rzucić się do ucieczki.\n:::\nOdrzuć z gry wszystkich wrogów, którzy nie są obecnie w zwarciu z żadnym z badaczy.\nPorusz każdego badacza do Trattorii del Parche i umieść z powrotem w grze, nieodkrytą, pozostałą odłożoną na bok lokalizację połączoną z Trattorią del Parche (Bar L'Ammaliatrice lub Kuchnię Trattorii). Usuń z gry każdą odkrytą lokalizację inną niż Trattoria del Parche, umieszczając w puli zwycięstwa każdą lokalizację z wartością Zwycięstwo X, na której nie ma wskazówek. Uzupełnij wskazówki w Trattorii del Parche do jej wartości wskazówek.\nRozstaw w Trattorii del Parche odłożonego na bok wroga Declana O'Doyle'a, wyczerpanego. Następnie wtasuj do talii spotkań odłożony na bok zestaw spotkań <i>Inferno</i> wraz ze stosem odrzuconych kart spotkań. Spowoduj postęp do Aktu 3a."
+            }
+        },
+        "301c7c8c-9fa7-4ab9-8729-46f2d0f3ad68": {
+            "name": "Frankie Mulligan",
+            "front": {
+                "flavor_text": "Zwłoki pana Mulligana, byłego przemytnika rumu na usługach O'Bannionów, znaleziono wczesnym popołudniem w jego mieszkaniu, w stanie zaawansowanego rozkładu.",
+                "text": "Fatalna. Łowca.",
+                "traits": "Humanoid. Wskrzeszony. Elitarny.",
+                "victory": "Zwycięstwo 1."
+            }
+        },
+        "361c4b7e-2ded-41a0-a57d-a6b68883d842": {
+            "name": "Chwytający cień",
+            "front": {
+                "flavor_text": "„Pani Willis uważa, że drapacze chmur chcą ją dopaść. Mówi, że nocą robią się jeszcze chudsze i skradają się za nią ulicami”.<br>-- Fritz Leiber, Our Lady of Darkness",
+                "text": "Łowca. Fatalna.\n<b>Wymuszony</b> -- Po tym, jak wymkniesz się Chwytającemu cieniowi: ten wróg zostaje pokonany.",
+                "traits": "Paramentalny."
             }
         },
         "37cc29ff-d2be-40e4-97b4-33f702283bcc": {
@@ -173,6 +320,21 @@
                 "traits": "Koszmar."
             }
         },
+        "4c960dfc-afda-48b8-8b03-6f00a9f741f4": {
+            "name": "20. Korytarze kamienicy",
+            "front": {
+                "name": "Korytarze kamienicy",
+                "flavor_text": "Po słabo oświetlonych korytarzach niesie się echo cichych, szurających kroków.",
+                "subtitle": "Wschodni korytarz",
+                "text": "<free> Podczas twojej tury wybierz i odrzuć kartę z twojej ręki: porusz się do innej kopii Korytarzy kamienicy.",
+                "traits": "Kamienica."
+            },
+            "back": {
+                "name": "Korytarze kamienicy",
+                "flavor_text": "Korytarze podupadłej kamienicy to splątana sieć wytartych dywanów, odchodzącej tapety<br>i migoczących lamp, które rzucają upiorne cienie na nierówne podłogi.",
+                "traits": "Kamienica."
+            }
+        },
         "50d893b7-90ad-48e7-9561-7dee28fbeeaa": {
             "name": "Egzekutorzy syndykatu",
             "front": {
@@ -181,10 +343,87 @@
                 "traits": "Humanoid. Przestępca. Syndykat."
             }
         },
+        "519f0e4e-8eec-413d-ab21-cb429041fec6": {
+            "name": "Starucha",
+            "front": {
+                "flavor_text": null,
+                "subtitle": "Niewidzialna lokatorka",
+                "text": "Fatalna. Nieuchwytny.\nNa koniec fazy wrogów, jeśli Starucha jest przygotowana i nie jest<br>w zwarciu, zadaje ona 1 obrażenie każdemu atutowi fabularnemu<br>z cechą <t>Lokator</t> w jej lokalizacji.\n<b>Wymuszony</b> -- Koniec rundy: uwolnij Staruchę ze zwarcia ze wszystkimi badaczami i porusz ją do najbliższej lokalizacji<br>z atutem fabularnym z cechą <t>Lokator</t> <i>(bez badaczy, jeśli to możliwe)</i>.",
+                "traits": "Humanoid. Potwór. Wiedźma. Elitarny.",
+                "victory": "Zwycięstwo 1."
+            }
+        },
         "54907f9d-5149-4441-819b-f9f0e2ee1ed3": {
             "name": "Kenofobia",
             "front": {
                 "text": "<b>Odkrycie</b> -- Umieść Kenofobię w twoim obszarze zagrożenia.\n<b>Wymuszony</b> -- Po tym, jak zakończysz twoją turę w lokalizacji, w której nie ma żadnych wrogów ani innych badaczy: otrzymujesz 1 punkt przerażenia i odrzucasz losową kartę z twojej ręki.\n<action><action>: Odrzuć Kenofobię.",
+                "traits": "Koszmar."
+            }
+        },
+        "5d11ff50-2193-466d-98c9-4706e0ab935e": {
+            "name": "Ściąganie długu",
+            "front": {
+                "flavor_text": "Po odejściu madame Giuliano chaos wybucha na nowo, ale pozostałych lokatorów ogarnia dziwny, upiorny bezruch -- czy nie ma sposobu, by przełamać straszliwy urok, który na nich rzuciła?",
+                "text": "<b>Fatum --</b> Wykonaj test <agility> (3). Jeśli test zakończy się porażką, porusz Pannę Lilę Starett do twojej lokalizacji. (Limit raz na rundę).\n<b>Wymuszony</b> -- Kiedy efekt gry miałby sprawić, że Ana Giuliano opuści Drugie piętro: zamiast tego anuluj ten efekt<br>i umieść 1 żeton zagłady na tej tajemnicy."
+            },
+            "back": {
+                "name": "Zakrwawiony motyl",
+                "text": "::: blockquote\nPanika ogarnia cię, gdy przemierzasz labirynt Three Conies, a każdy krok jest bardziej gorączkowy od poprzedniego. Budynek jęczy pod ciężarem własnego rozkładu, a jeden fałszywy krok sprawia, że kruche deski podłogi zarywają się pod tobą. Spadając, uderzasz głową w coś twardego i tracisz orientację. Gdy z trudem podnosisz się na nogi, gdzieś z góry dobiega cię władczy, szyderczy śmiech madame Giuliano. Zamroczony i zdezorientowany podejmujesz trudną decyzję: uciekasz, zanim i ciebie dosięgnie jej furia.\n:::\nDodaj 1 żeton <elder_thing> do worka chaosu.\nKażdy ocalały badacz zostaje pokonany."
+            }
+        },
+        "5e6d995e-c3e3-40cb-b5fc-5f1d4b383d78": {
+            "name": "15. Spokojne mieszkanie",
+            "front": {
+                "name": "Spokojne mieszkanie",
+                "flavor_text": "Przez zasłony tego uroczego pokoiku sączą się łagodne promienie światła. Niestety, kiedy przypominasz sobie o wszystkim, co jest nie tak w Three Conies, iluzja spokoju zanika.",
+                "subtitle": "Spokój pośród chaosu",
+                "text": "<action><action>: Wylecz 1 obrażenie i 1 punkt przerażenia.",
+                "traits": "Mieszkanie."
+            },
+            "back": {
+                "name": "Zachodnie mieszkanie",
+                "flavor_text": "Za tymi drzwiami kryje się jedno z ciasnych mieszkań Three Conies. Po niedawnych morderstwach mieszkańcy budynku niechętnie otwierają drzwi obcym.",
+                "text": "<b>Wymuszony</b> -- Po tym, jak odkryjesz tę lokalizację: odkryj wszystkie dołączone do niej karty.",
+                "traits": "Mieszkanie."
+            }
+        },
+        "613e28b6-9579-4860-92a9-e75c991f682b": {
+            "name": "14. Brudne mieszkanie",
+            "front": {
+                "name": "Brudne mieszkanie",
+                "flavor_text": "Nikt nie sprzątał tu od miesięcy -- może nawet od lat -- a ty już zdążyłeś wdepnąć w coś mokrego.",
+                "subtitle": "To na pewno pleśń",
+                "text": "Akcje ruchu i wymykania się wykonywane<br>w Brudnym mieszkaniu kosztują 1 dodatkową akcję.",
+                "traits": "Mieszkanie."
+            },
+            "back": {
+                "name": "Zachodnie mieszkanie",
+                "flavor_text": "Za tymi drzwiami kryje się jedno z ciasnych mieszkań Three Conies. Po niedawnych morderstwach mieszkańcy budynku niechętnie otwierają drzwi obcym.",
+                "text": "<b>Wymuszony</b> -- Po tym, jak odkryjesz tę lokalizację: odkryj wszystkie dołączone do niej karty.",
+                "traits": "Mieszkanie."
+            }
+        },
+        "63061bc3-814e-4e48-84c4-af5e2a6338b3": {
+            "name": "17. Niszczejące mieszkanie",
+            "front": {
+                "name": "Niszczejące mieszkanie",
+                "flavor_text": "Gdy wchodzisz do pokoju, ze ścian odpadają płaty tapety, a deski podłogi skrzypią, jakby miały zaraz załamać się pod twoim ciężarem.",
+                "subtitle": "Rozpada się na kawałki",
+                "text": "<b>Wymuszony</b> -- Po tym, jak poruszysz się<br>z Niszczejącego mieszkania: wykonaj test <agility> (3). Jeśli test zakończy się porażką, wybierz i odrzuć kartę z twojej ręki.",
+                "traits": "Mieszkanie."
+            },
+            "back": {
+                "name": "Północne mieszkanie",
+                "flavor_text": "Za tymi drzwiami kryje się jedno z ciasnych mieszkań Three Conies. Po niedawnych morderstwach mieszkańcy budynku niechętnie otwierają drzwi obcym.",
+                "text": "<b>Wymuszony</b> -- Po tym, jak odkryjesz tę lokalizację: odkryj wszystkie dołączone do niej karty.",
+                "traits": "Mieszkanie."
+            }
+        },
+        "63127edf-947c-4ccd-a3aa-46d2b1d6dcce": {
+            "name": "Złowroga obecność",
+            "front": {
+                "flavor_text": "„Cóż to za los -- być duchem, kulić się i drżeć<br>w odmienionym świecie, na pastwę lęku i rozpaczy!”<br>-- Ambrose Bierce, The Moonlit Road",
+                "text": "<b>Odkrycie</b> -- Wykonaj test <willpower> (2). Za każdy punkt,<br>o który test się nie powiódł, otrzymujesz 1 obrażenie. Jeśli w twojej lokalizacji znajduje się karta ze słowem kluczowym Fatalna, Złowroga obecność zyskuje słowo kluczowe Mroczna fala, chyba że do tego testu przeznaczono 2 lub więcej kart.",
                 "traits": "Koszmar."
             }
         },
@@ -195,16 +434,58 @@
                 "traits": "Niebezpieczeństwo."
             }
         },
+        "67832c4c-b5d7-4e2c-abbb-64e5d0372b11": {
+            "name": "19. Schludne mieszkanie",
+            "front": {
+                "name": "Schludne mieszkanie",
+                "flavor_text": "To przytulne mieszkanko to istne muzeum oprawionych<br>w ramki fotografii i religijnych drobiazgów.",
+                "subtitle": "Wszystko na swoim miejscu",
+                "text": "Dopóki znajdujesz się w Schludnym mieszkaniu, akcje pertraktacji automatycznie kończą się sukcesem.\nJako dodatkowy koszt zbadania Schludnego mieszkania musisz wydać 1 dodatkową akcję.",
+                "traits": "Mieszkanie."
+            },
+            "back": {
+                "name": "Północne mieszkanie",
+                "flavor_text": "Za tymi drzwiami kryje się jedno z ciasnych mieszkań Three Conies. Po niedawnych morderstwach mieszkańcy budynku niechętnie otwierają drzwi obcym.",
+                "text": "<b>Wymuszony</b> -- Po tym, jak odkryjesz tę lokalizację: odkryj wszystkie dołączone do niej karty.",
+                "traits": "Mieszkanie."
+            }
+        },
         "679b820d-e7c5-431b-9085-307660efa8d3": {
             "name": "Na dziś wystarczy",
             "front": {
                 "flavor_text": "Czas stał się twoim wrogiem. Zabójcy depczący ci po piętach z każdą chwilą są coraz bliżej.",
-                "text": "<b>Wymuszony</b> -- Kiedy karta spotkania wymaga znalezienia lokalizacji „najbliższej” lub „najdalszej” od ciebie, traktuj wszystkie połączenia między lokalizacjami tak, jakby były dwukierunkowe, a nie jednokierunkowe.\n<b>Wymuszony</b> -- Jako dodatkowy koszt poruszenia się do dowolnej nieodkrytej lokalizacji badacze muszą wydać, jako grupa, 1<investigator> wskazówek."
+                "text": "<b>Wymuszony</b> -- Kiedy karta spotkania wymaga znalezienia lokalizacji „najbliższej” lub „najdalszej” od ciebie, traktuj wszystkie połączenia między lokalizacjami tak, jakby były dwukierunkowe, a nie jednokierunkowe.\n<b>Wymuszony</b> -- Jako dodatkowy koszt poruszenia się do nieodkrytej lokalizacji badacze muszą wydać, jako grupa, 1<investigator> wskazówek."
             },
             "back": {
                 "name": "Pora się zwijać",
                 "text": "::: blockquote\n„Tam!” -- warczy za tobą szorstki głos, a zaraz potem rozlega się huk wystrzałów. Namierzyli cię!\n:::\nKażdy ocalały badacz zostaje pokonany."
             }
+        },
+        "683370b6-6849-48d3-b0f6-d6888cf855f7": {
+            "name": "Za zamkniętymi drzwiami (w. I)",
+            "id": "683370b6-6849-48d3-b0f6-d6888cf855f7",
+            "project_number": 41,
+            "front": {
+                "clues": "<dash>",
+                "flavor_text": "Finlayowi udało się przemycić cię do Three Conies i zaczynasz poszukiwania tajemniczej madame Giuliano. Policjanci przed wejściem badali serię morderstw, do których doszło w budynku tej nocy; możliwe, że mają one związek z twoim śledztwem.\nMoże nawet znajdziesz coś, co policja przeoczyła.",
+                "illustration": "./images/victor-mosquera-sherlock.jpg",
+                "illustration_pan_x": 673,
+                "illustration_pan_y": -7,
+                "illustration_scale": 2.0753,
+                "illustrator": "Illus. Victor Mosquera",
+                "index": "1a",
+                "level": "None",
+                "text": "<b>Fatum --</b> Wykonaj test <agility> (3). Jeśli test zakończy się porażką, rozpatrz słowo kluczowe Łowca Panny Lili Starett.\n<b>Cel</b> -- Jeśli obie karty Miejsce zbrodni znajdują się w puli zwycięstwa, talia postępuje.",
+                "type": "act"
+            },
+            "back": {
+                "name": "Starucha z Southside",
+                "index": "1b",
+                "text": "::: blockquote\nZe wskazówek, które zaczynasz łączyć, wyłania się niepokojący obraz. Dwaj zamordowani mężczyźni współpracowali z O'Bannionami, ale zmasakrowane, zakrwawione pokoje nie pasują do typowej mafijnej egzekucji. Trudno sobie wyobrazić, by ktoś dokonał tak brutalnych zabójstw, nie alarmując przy tym pozostałych lokatorów.\nNagle powietrze przeszywa przerażony krzyk, a korytarzem niesie się przyprawiający o mdłości chrzęst. Ostrożnie wyglądasz zza rogu, a upiorny widok mrozi ci krew w żyłach. Groteskowa postać, wyglądająca niemal jak stara kobieta, pochyla się nad zmasakrowanym ciałem właścicielki budynku, panny Lili. Podnosi wzrok znad ofiary, wbija w ciebie mnóstwo paciorkowatych oczu i pędzi w głąb korytarza.\nWygląda na to, że znalazłeś mordercę.\n:::\nUmieść odłożonego na bok wroga Starucha w grze, na Drugim piętrze.\nUsuń z gry Pannę Lilę Starett. Do końca scenariusza, ilekroć karta scenariusza odnosi się do Panny Lili Starett, <b>zamiast tego odnosi się do Staruchy</b>. Umieść tę kartę obok karty pomocy scenariusza jako przypomnienie.\nOdkryj wszystkie pozostałe zakryte karty dołączone do lokalizacji<br>z cechą <t>Mieszkanie</t>. Spowoduj postęp do Tajemnicy 2a (<i>nie rozpatruj Tajemnicy 1b</i>).",
+                "type": "act_back"
+            },
+            "encounter_number": "5",
+            "encounter_set": "d9aea552-21c8-436a-808a-337b969191ce"
         },
         "6cc170da-36c8-4427-a1f9-cbeec1e0b6b7": {
             "name": "Apartament prezydencki",
@@ -218,6 +499,16 @@
                 "text": "<b>Wymuszony</b> -- Po tym, jak poruszysz się do Apartamentu prezydenckiego: umieść w grze, nieodkryte, wszystkie poniższe lokalizacje, które nie zostały usunięte z gry ani umieszczone w puli zwycięstwa.\n- Dach hotelu\n- Labirynt z żywopłotu"
             }
         },
+        "6cc8004d-9f29-4a56-9f52-754a01c82b90": {
+            "name": "Adrian Lockhart",
+            "front": {
+                "flavor_text": "Ściany sypialni detektywa Lockharta pokrywają wycinki z gazet i odręczne notatki. Od dłuższego czasu pracuje nad jakąś sprawą.",
+                "subtitle": "Zgnębiony detektyw",
+                "text": "<action>: <b>Pertraktacje.</b> Wykonaj test <combat> + <agility> (5). Jeśli test zakończy się sukcesem, wybierz badacza w twojej lokalizacji, aby umieścił 1 ze swoich wskazówek na Adrianie Lockharcie.",
+                "traits": "Lokator.",
+                "victory": "Zwycięstwo 0."
+            }
+        },
         "6febebec-ca2d-4c2e-bc7b-f654371bb288": {
             "name": "Hotelowa piwnica win",
             "front": {
@@ -227,6 +518,45 @@
             "back": {
                 "flavor_text": "Dla tych, którzy szukają niezapomnianych doznań degustacyjnych, doświadczony sommelier Hotelu Seasons jest gotów oprowadzić gości po skarbcu rzadkich roczników zgromadzonych w piwnicy.",
                 "text": "<b>Wymuszony</b> -- Po tym, jak poruszysz się do Hotelowej piwnicy win: umieść w grze, nieodkryte, wszystkie poniższe lokalizacje, które nie zostały usunięte z gry ani umieszczone w puli zwycięstwa.\n- Lobby hotelowe\n- Ogrody rozkoszy"
+            }
+        },
+        "76fa3225-52ba-4b49-98c2-7aafc223a068": {
+            "name": "Odrażające wizje",
+            "front": {
+                "flavor_text": "„Przegnaj ich wątłą nadzieję, moja droga Siostro. Przeklnij ich tak, jak tylko ty jedna przeklinać potrafisz”.",
+                "text": "Zagrożenie.\n<b>Odkrycie</b> -- Wykonaj test <willpower> lub <intellect> (4). Jeśli test zakończy się porażką i wykonywałeś test...\n- ...<willpower>, otrzymujesz 1 punkt przerażenia. Następnie tracisz<br>      1 zasób za każdy punkt, o który test się nie powiódł.\n::: margin 0\n- ...<intellect>, otrzymujesz 1 punkt przerażenia. Następnie odrzuć<br>      1 losową kartę z twojej ręki za każdy punkt, o który test się<br>      nie powiódł.",
+                "traits": "Urok. Koszmar."
+            }
+        },
+        "80bd289b-2e08-4c4c-a5c6-3329b0b363b9": {
+            "name": "18. Ponure mieszkanie",
+            "front": {
+                "name": "Ponure mieszkanie",
+                "flavor_text": "Im dłużej przebywasz w tych obskurnych czterech ścianach, tym bardziej rośnie twoje rozdrażnienie. To niemal tak, jakby pokój celowo zaprojektowano, by wysysał z ciebie radość.",
+                "subtitle": "Nijakie i banalne",
+                "text": "Fatalna.\nDopóki znajdujesz się w Ponurym mieszkaniu, zwiększ o 2 trudność testów <willpower> i <agility> wykonywanych w ramach akcji.",
+                "traits": "Mieszkanie."
+            },
+            "back": {
+                "name": "Północne mieszkanie",
+                "flavor_text": "Za tymi drzwiami kryje się jedno z ciasnych mieszkań Three Conies. Po niedawnych morderstwach mieszkańcy budynku niechętnie otwierają drzwi obcym.",
+                "text": "<b>Wymuszony</b> -- Po tym, jak odkryjesz tę lokalizację: odkryj wszystkie dołączone do niej karty.",
+                "traits": "Mieszkanie."
+            }
+        },
+        "81702595-fba0-469b-9070-d7885cebd87e": {
+            "name": "23. Korytarze kamienicy",
+            "front": {
+                "name": "Korytarze kamienicy",
+                "flavor_text": "Po słabo oświetlonych korytarzach niesie się echo cichych, szurających kroków.",
+                "subtitle": "Zachodni korytarz",
+                "text": "<free> Podczas twojej tury wybierz i odrzuć kartę z twojej ręki: porusz się do innej kopii Korytarzy kamienicy.",
+                "traits": "Kamienica."
+            },
+            "back": {
+                "name": "Korytarze kamienicy",
+                "flavor_text": "Korytarze podupadłej kamienicy to splątana sieć wytartych dywanów, odchodzącej tapety<br>i migoczących lamp, które rzucają upiorne cienie na nierówne podłogi.",
+                "traits": "Kamienica."
             }
         },
         "81b4828b-c124-4c2e-861b-bc21fd5f53cb": {
@@ -239,6 +569,14 @@
             "back": {
                 "flavor_text": "Pobyt w którymkolwiek z 60 luksusowych apartamentów hotelu powinien skusić nawet najbardziej zblazowanego światowego podróżnika.",
                 "text": "<b>Wymuszony</b> -- Po tym, jak poruszysz się do Luksusowych apartamentów: umieść w grze, nieodkryte, wszystkie poniższe lokalizacje, które nie zostały usunięte z gry ani umieszczone w puli zwycięstwa.\n- Oranżeria\n- Dach hotelu"
+            }
+        },
+        "8296d7d0-0c0f-4aa8-8220-b49fcc446c54": {
+            "name": "Ręka staruchy",
+            "front": {
+                "flavor_text": "Odcięta dłoń Elizabeth Salmon, powieszonej na szubienicy za czary<br>w 1842 roku.",
+                "text": "Zużywalny (2 ładunki).\n<action> Wydaj 1 ładunek i wyczerp Rękę staruchy: wyczerp maksymalnie 2 nie-<t>Elitarnych</t> wrogów w twojej lokalizacji. Jeśli<br>w twojej lokalizacji znajduje się karta ze słowem kluczowym Fatalna, możesz zadać 1 obrażenie wyczerpanemu wrogowi<br>w twojej lokalizacji.",
+                "traits": "Przedmiot. Relikwia. Okultyzm."
             }
         },
         "83a6d27a-41a7-4849-81f4-4b3bcc6798f1": {
@@ -256,7 +594,7 @@
             "name": "Kuchnia Trattorii",
             "front": {
                 "flavor_text": "Wszechobecny zapach, mieszający się z wonią sosu pomidorowego<br>i wina, okazał się w rzeczywistości swądem czegoś, co się pali. W zamieszaniu na jednej z kuchenek wybuchł niewielki pożar tłuszczu.",
-                "text": "<b>Wymuszony</b> -- Kiedy odkrywasz Kuchnię Trattorii: wykonaj test <agility> (2). Zwiększ trudność tego testu o X, gdzie X to numer obecnego aktu. Jeśli test zakończy się sukcesem, każdy badacz w twojej lokalizacji może dobrać 1 kartę.\n<action>: Wylecz 1 obrażenie.",
+                "text": "<b>Wymuszony</b> -- Kiedy odkrywasz Kuchnię Trattorii: wykonaj test <agility> (2). Zwiększ trudność tego testu o X, gdzie X to numer aktualnego aktu. Jeśli test zakończy się sukcesem, każdy badacz w twojej lokalizacji może dobrać 1 kartę.\n<action>: Wylecz 1 obrażenie.",
                 "traits": "Hotel. Restauracja."
             },
             "back": {
@@ -278,6 +616,17 @@
                 "traits": "Hotel. Restauracja."
             }
         },
+        "9342e177-9f34-4ba0-ac3f-7ad76424d668": {
+            "name": "Śmiertelne dziedzictwo",
+            "front": {
+                "flavor_text": "Zagadkowy cel madame Giuliano stał się jasny: przeprowadza w Three Conies spektakularną czystkę, mając na każde skinienie zarówno wynajętych ludzi, jak<br>i dziwne, nieziemskie siły. Jest gotowa przyjąć cię na górze -- jeśli ty jesteś na nią gotów.",
+                "text": "<b>Wymuszony</b> -- Badacze nie mogą w żaden sposób wchodzić w interakcje z podstępem Wiążący urok, chyba że na atucie fabularnym z cechą <t>Lokator</t>, do którego został on dołączony, znajduje się co najmniej 1<investigator> wskazówek.\n<b>Cel</b> -- Jeśli Ana Giuliano zostanie pokonana, talia postępuje."
+            },
+            "back": {
+                "name": "Kto widział jej śmierć?",
+                "text": "::: blockquote\nPomimo wszystkich koszmarnych okropieństw, których byłeś dziś świadkiem, biegłość Any Giuliano w nieziemskich sztukach wciąż potrafi cię zaskoczyć. Błyskawicznie odpiera twoje ataki niewidzialną barierą, a jej własna nawałnica wyniszczających zaklęć zadaje palący ból tobie i twoim towarzyszom. Mimo to dzięki czystej wytrwałości -- albo łutowi szczęścia -- w zaciętej, wyczerpującej walce stopniowo udaje ci się skruszyć jej obronę. Przyparta do muru madame Giuliano zaczyna się śmiać -- cichym, zadowolonym z siebie chichotem, który narasta i staje się coraz głośniejszy, aż przechodzi w wyjący rechot obłąkanej kobiety.\n:::\n<b>(<resolution>Z3)</b>"
+            }
+        },
         "9449e972-5d30-47a6-8e70-a3ae06813570": {
             "front": {
                 "flavor_text": "„Zemsta to jedyne, na czym mi zależy”.",
@@ -286,11 +635,58 @@
                 "traits": "Sprzymierzeniec. Przestępca. O'Bannion."
             }
         },
+        "a2eab455-b2f6-4cbb-9ca0-e15fc7039257": {
+            "name": "Nawiedzenie w Three Conies",
+            "id": "a2eab455-b2f6-4cbb-9ca0-e15fc7039257",
+            "project_number": 38,
+            "front": {
+                "doom": "5",
+                "flavor_text": "Od kiedy pamiętasz, słyszysz miejscowe plotki o Three Conies. O dziwnych zdarzeniach w korytarzach kamienicy mówi się, odkąd wzniesiono ją na popiołach zrównanej z ziemią gospody Elizabeth Salmon, jakiś czas po tym, jak samą Elizabeth powieszono za czary w latach 40. XIX wieku. Nie możesz przestać myśleć o tym, jak na tym tle wypadnie historia, która rozgrywa się teraz.",
+                "illustration": "./images/tinctorium-tinnerharescolour.png",
+                "illustration_pan_x": -526,
+                "illustration_pan_y": -203,
+                "illustration_rotation": -90,
+                "illustration_scale": 1.76,
+                "illustrator": "Illus. Tinctorium",
+                "index": "1a",
+                "level": "None",
+                "text": "<b>Wymuszony</b> -- Kiedy ta tajemnica postępuje: porusz wszystkie znajdujące się na niej żetony zagłady na następną tajemnicę.",
+                "type": "agenda"
+            },
+            "back": {
+                "name": "Cień śmierci",
+                "index": "1b",
+                "text": "::: blockquote\nMimo twoich starań postępy są powolne, a zebrane informacje są zbyt skąpe, by rzucić światło na wydarzenia rozgrywające się w murach Three Conies. Na twoje nieszczęście wygląda na to, że Los postanowił się wtrącić -- i odsłonić przerażającą prawdę kryjącą się za tym strasznym wieczorem.\n:::\nOdkryj każdą zakrytą kartę dołączoną do lokalizacji<br>z cechą <t>Mieszkanie</t>. Jeśli trwa Akt 1a, usuń z gry każdy atut fabularny Miejsce zbrodni, który nie znajduje się<br>w puli zwycięstwa.\nDodaj 1 żeton <cultist> do worka chaosu. Każdy badacz otrzymuje 1 punkt przerażenia.\nWtasuj stos odrzuconych kart spotkań z powrotem do talii spotkań.\nSpowoduj postęp aktu.",
+                "type": "agenda_back"
+            },
+            "encounter_number": "2",
+            "encounter_set": "d9aea552-21c8-436a-808a-337b969191ce"
+        },
         "a3053e01-87b4-48ae-a791-b6a91aea7ed2": {
             "name": "Katastrofalny spadek",
             "front": {
                 "text": "<b>Odkrycie</b> -- Dołącz Katastrofalny spadek do twojej lokalizacji.\n<b>Wymuszony</b> -- Po tym, jak zakończysz twoją turę w lokalizacji, do której dołączono tę kartę: wykonaj test<br><agility> (2)+X, gdzie X to liczba żetonów zasobów na Katastrofalnym spadku. Jeśli test zakończy się sukcesem, umieść 1 żeton zasobu na Katastrofalnym spadku. Jeśli test zakończy się porażką, odrzuć Katastrofalny spadek i każdy badacz w tej lokalizacji otrzymuje 1 obrażenie i 1 punkt przerażenia.",
                 "traits": "Niebezpieczeństwo."
+            }
+        },
+        "a46b5960-c626-4e1a-b77e-5014dfa1e9a9": {
+            "name": "Mabel Stein",
+            "front": {
+                "flavor_text": "„Mama” Stein przemyca nielegalny towar wzdłuż całego wybrzeża na zlecenie O'Bannionów. Właśnie położyła się spać po długiej nocy pracy i w ogóle nie jest zachwycona, że pukasz do jej drzwi.",
+                "subtitle": "Znużona przewoźniczka",
+                "text": "<action>: <b>Pertraktacje.</b> Wykonaj test <intellect> + <combat> (5). Jeśli test zakończy się sukcesem, wybierz badacza w twojej lokalizacji, aby umieścił 1 ze swoich wskazówek na Mabel Stein.",
+                "traits": "Lokator.",
+                "victory": "Zwycięstwo 0."
+            }
+        },
+        "aa0c7167-284e-47bd-85fd-fdf57cd8fc5e": {
+            "name": "Sergio Barrera",
+            "front": {
+                "flavor_text": "Señor Barrera jest w Arkham tylko przejazdem, w drodze na zjazd w północnej części stanu Nowy Jork, ale skoro już tu jesteś, chętnie pokaże ci wspaniałe szczotki z końskiego włosia.<br>",
+                "subtitle": "Złotousty akwizytor",
+                "text": "<action>: <b>Pertraktacje.</b> Wykonaj test <willpower> + <combat> (5). Jeśli test zakończy się sukcesem, wybierz badacza w twojej lokalizacji, aby umieścił 1 ze swoich wskazówek na Sergiu Barrerze.",
+                "traits": "Lokator.",
+                "victory": "Zwycięstwo 0."
             }
         },
         "aa6f8165-6de5-4877-a8fd-03ccf972fd19": {
@@ -304,6 +700,61 @@
                 "text": "<b>Wymuszony</b> -- Po tym, jak poruszysz się do Galerie Lavandière: umieść w grze, nieodkryte, wszystkie poniższe lokalizacje, które nie zostały usunięte z gry ani umieszczone w puli zwycięstwa.\n- Lobby hotelowe\n- Luksusowe apartamenty"
             }
         },
+        "ac222e2c-a841-4f89-9408-a6717831c585": {
+            "name": "Chowaniec trupia główka",
+            "front": {
+                "flavor_text": "„Prawdziwy świat jest po prostu zbyt straszny, by go do siebie dopuścić; mówi człowiekowi, że jest małym, drżącym zwierzęciem, które ulegnie rozkładowi i umrze”.<br>-- Ernest Becker",
+                "text": "<b>Rozstawienie</b> -- Pusta lokalizacja (bez wskazówek,<br>jeśli to możliwe).\nPowściągliwy. Fatalna.\n<b>Wymuszony</b> -- Po tym, jak Chowaniec trupia główka wejdzie do gry: umieść na nim 1 żeton zagłady.",
+                "traits": "Stworzenie. Chowaniec."
+            }
+        },
+        "ad5992c3-ff8a-4ff5-a567-e82e10e970ed": {
+            "name": "Ciemna sylwetka",
+            "front": {
+                "text": "Fatalna.\n<b>Odkrycie</b> -- Umieść Ciemną sylwetkę w grze,<br>w twoim obszarze zagrożenia.\n<b>Wymuszony</b> -- Po tym, jak twój test badania lub wymykania się zakończy się porażką: odrzucaj karty z wierzchu talii spotkań, dopóki nie odrzucisz nie-<t>Elitarnego</t> wroga. Rozstaw go w twojej lokalizacji i odrzuć Ciemną sylwetkę.",
+                "traits": "Omen."
+            }
+        },
+        "ae2344f1-5fb2-431c-bd2e-87a6665e52a0": {
+            "name": "Niezaspokojona ciekawość",
+            "front": {
+                "flavor_text": "Samotna zmierzchnica trupia główka przelatuje obok twojej głowy i znika w głębi korytarza. Cóż za dziwny widok -- czy to może coś znaczyć?",
+                "text": "<b>Odkrycie</b> -- Wykonaj test <willpower> (3). Jeśli test zakończy się porażką, musisz natychmiast poruszyć się do najbliższej kopii Korytarzy kamienicy. Jeśli już znajdujesz się w Korytarzach kamienicy, zamiast tego porusz Pannę Lilę Starett do twojej lokalizacji.",
+                "traits": "Omen."
+            }
+        },
+        "ae9d691b-fc10-4388-9315-7a8384dd9c52": {
+            "name": "13. Ciche mieszkanie",
+            "front": {
+                "name": "Ciche mieszkanie",
+                "flavor_text": "Choć ten pokój jest w znacznie lepszym stanie niż większość mieszkań w Three Conies, zagracone wnętrze wypełnia upiorna, niepokojąca cisza.",
+                "subtitle": "Cicho jak w grobie",
+                "text": "Jako dodatkowy koszt pertraktacji w Cichym mieszkaniu musisz wydać 1 dodatkową akcję.\n<reaction> Po tym, jak z sukcesem zbadasz Ciche mieszkanie: odkryj 1 dodatkową wskazówkę. (Limit raz na rundę).",
+                "traits": "Mieszkanie."
+            },
+            "back": {
+                "name": "Wschodnie mieszkanie",
+                "flavor_text": "Za tymi drzwiami kryje się jedno z ciasnych mieszkań Three Conies. Po niedawnych morderstwach mieszkańcy budynku niechętnie otwierają drzwi obcym.",
+                "text": "<b>Wymuszony</b> -- Po tym, jak odkryjesz tę lokalizację: odkryj wszystkie dołączone do niej karty.",
+                "traits": "Mieszkanie."
+            }
+        },
+        "b0336a16-2b2a-4d6e-be0f-944acc39f79c": {
+            "name": "Przyzywanie",
+            "front": {
+                "flavor_text": "„Ona mnie woła... Nie słyszysz jej?”",
+                "text": "<b>Odkrycie</b> -- Wykonaj test <willpower> (5). Ten test dostaje –1 do trudności za każdy atut fabularny z cechą <t>Lokator</t> w grze.\nJeśli test zakończy się porażką, musisz zdecydować <i>(wybierz jedno)</i>:\n- Otrzymujesz 1 punkt przerażenia i Przyzywanie zyskuje słowo<br>       kluczowe Mroczna fala.\n:::margin 0\n- Rozpatrz aktualny efekt Fatum. Wszystkie testy wywołane<br>       przez ten efekt automatycznie kończą się porażką.\n:::margin 0\n- Zadaj 1 obrażenie dowolnemu atutowi z cechą <t>Lokator</t>.",
+                "traits": "Moc."
+            }
+        },
+        "b402f2a0-e378-4858-9d05-5596508e64d1": {
+            "front": {
+                "flavor_text": "Pan O'Doyle nie był mieszkańcem Three Conies, ale jego zmasakrowane, powykręcane ciało znaleziono dziś wczesnym rankiem na korytarzu na drugim piętrze.",
+                "text": "Fatalna. Łowca.",
+                "traits": "Humanoid. Wskrzeszony. Elitarny.",
+                "victory": "Zwycięstwo 1."
+            }
+        },
         "b46f4c7f-66c9-4831-86e6-f7fb6073bca2": {
             "name": "Windy na półpiętrze",
             "front": {
@@ -313,6 +764,17 @@
             "back": {
                 "flavor_text": "Windy na półpiętrze to prawdziwe dzieła sztuki z bogato zdobionymi elementami z polerowanego mosiądzu i marmuru.",
                 "text": "<b>Wymuszony</b> -- Po tym, jak poruszysz się do Wind na półpiętrze: umieść w grze, nieodkryte, wszystkie poniższe lokalizacje, które nie zostały usunięte z gry ani umieszczone<br>w puli zwycięstwa.\n- Luksusowe apartamenty\n- Apartament prezydencki"
+            }
+        },
+        "b4c7bac6-5a38-487f-ac12-1fed319c5715": {
+            "name": "Dom cieni",
+            "front": {
+                "flavor_text": "W Three Conies czai się nieludzka istota, która poluje na niczego niepodejrzewających lokatorów. Jak długo ta ohyda tu mieszka i dlaczego postanowiła działać właśnie teraz? Jedno jest pewne: jeśli pozostali mieszkańcy nie zostaną ostrzeżeni, wkrótce mogą podzielić makabryczny los biednej panny Lili.",
+                "text": "<free> Jeśli na atucie z cechą <t>Lokator</t> w twojej lokalizacji znajduje się co najmniej 1<investigator> wskazówek: <b>Pertraktacje.</b> Dodaj ten atut do puli zwycięstwa.\nKamienica Three Conies zyskuje: „<action>: <b>Rezygnacja.</b>”\n<b>Cel</b> -- Jeśli w grze nie ma żadnych atutów z cechą <t>Lokator</t>, talia postępuje."
+            },
+            "back": {
+                "name": "Wziąć nogi za pas",
+                "text": "::: blockquote\nGdy zostało już niewiele ofiar, którymi mogłaby się pożywić, Starucha ucieka. Pędzi chaotycznie korytarzem niczym rykoszetująca kula, po czym przebija się przez zabarykadowane drzwi na drugie piętro, rozbijając je w drzazgi. Droga stoi otworem, jeśli odważysz się ją ścigać -- o ile starczy ci śmiałości, by podjąć to ryzyko.\n:::\nPorusz Staruchę na Drugie piętro i odkryj tę lokalizację."
             }
         },
         "b77d2b66-c6f0-42a0-bdc1-622aab21ca7c-Thus-With-a-Kiss": {
@@ -326,6 +788,14 @@
                 "text": "::: blockquote\nNad twoją głową rozlega się charakterystyczne staccato wystrzałów, gdy restauracja pogrąża się w chaosie.\nWokół ciebie szkło rozpryskuje się na drobne odłamki. Zabłąkane kule rozrywają niegdyś luksusowy wystrój na strzępy. Zza bezpiecznej osłony przewróconego stolika widzisz, że to, co zostało z towarzystwa O'Bannionów, leży rozrzucone po podłodze. Z tego, co możesz dostrzec, większość z nich nie zdążyła nawet zareagować, zanim z zimną krwią ich zastrzelono. \nPośród krzyków przerażonych tancerzy na scenie słyszysz, jak jeden z zabójców wydaje pojedynczy, szorstki rozkaz: „Żadnych świadków”.\nTwoje wyjście na miasto zostało odwołane. Czas się stąd wynosić.\n:::\nUmieść w grze Kuchnię Trattorii i Bar L'Ammaliatrice, nieodkrytą stroną do góry. Spowoduj postęp do Aktu 2a."
             }
         },
+        "b8a3ebe2-9da1-4244-8f57-98f0878a0da6": {
+            "name": "Cwaniak syndykatu",
+            "front": {
+                "flavor_text": "On jest młotkiem. Ty jesteś gwoździem.",
+                "text": "Łowca. Mściwy.\n<b>Wymuszony</b> -- Po tym, jak Cwaniak syndykatu wejdzie<br>z tobą w zwarcie: musisz odrzucić 1 losową kartę z twojej ręki. Jeśli nie możesz tego zrobić, ten wróg atakuje cię.\n<b>Wymuszony</b> -- Po ruchu wrogów w fazie wrogów: jeśli<br>w lokalizacji Cwaniaka syndykatu znajduje się wróg o innej nazwie, porusz Cwaniaka do połączonej lokalizacji <i>(odkrytej, jeśli to możliwe)</i>.",
+                "traits": "Humanoid. Przestępca. Syndykat."
+            }
+        },
         "bd9d91b2-9925-4a1a-9b90-467cef091006": {
             "name": "Oranżeria",
             "front": {
@@ -337,12 +807,76 @@
                 "text": "<b>Wymuszony</b> -- Po tym, jak poruszysz się do Oranżerii: umieść w grze, nieodkryte, wszystkie poniższe lokalizacje, które nie zostały usunięte z gry ani umieszczone w puli zwycięstwa.\n- Wielka sala balowa"
             }
         },
+        "be332bb3-8a9d-448f-a2a8-dd16c6895879": {
+            "name": "12. Zatęchłe mieszkanie",
+            "front": {
+                "name": "Zatęchłe mieszkanie",
+                "flavor_text": "W powietrzu unosi się uporczywa woń -- dziwna mieszanina zwietrzałego alkoholu, potu i czegoś zupełnie innego.",
+                "subtitle": "Dziwny zapach",
+                "text": "Fatalna.\n<b>Wymuszony</b> -- Po tym, jak poruszysz się z Zatęchłego mieszkania: wykonaj test <willpower> (3). Jeśli test zakończy się porażką, tracisz 1 akcję.",
+                "traits": "Mieszkanie."
+            },
+            "back": {
+                "name": "Wschodnie mieszkanie",
+                "flavor_text": "Za tymi drzwiami kryje się jedno z ciasnych mieszkań Three Conies. Po niedawnych morderstwach mieszkańcy budynku niechętnie otwierają drzwi obcym.",
+                "text": "<b>Wymuszony</b> -- Po tym, jak odkryjesz tę lokalizację: odkryj wszystkie dołączone do niej karty.",
+                "traits": "Mieszkanie."
+            }
+        },
+        "be9b6ab6-cb52-4bf2-848d-e71641e1508c": {
+            "name": "16. Nędzne mieszkanie",
+            "front": {
+                "name": "Nędzne mieszkanie",
+                "flavor_text": "W tym zimnym, małym pokoju jest ciemno i ponuro. Nie wyobrażasz sobie, żeby jego właścicielowi dobrze się tu mieszkało.",
+                "subtitle": "Niewiele więcej niż cela",
+                "text": "Fatalna.\nDopóki znajdujesz się w Nędznym mieszkaniu, zwiększ o 2 trudność testów <intellect> i <combat> wykonywanych w ramach akcji.",
+                "traits": "Mieszkanie."
+            },
+            "back": {
+                "name": "Zachodnie mieszkanie",
+                "flavor_text": "Za tymi drzwiami kryje się jedno z ciasnych mieszkań Three Conies. Po niedawnych morderstwach mieszkańcy budynku niechętnie otwierają drzwi obcym.",
+                "text": "<b>Wymuszony</b> -- Po tym, jak odkryjesz tę lokalizację: odkryj wszystkie dołączone do niej karty.",
+                "traits": "Mieszkanie."
+            }
+        },
+        "c1d4fb54-4fb0-43f3-991e-bda92df18647": {
+            "name": "Rufus Johnson",
+            "front": {
+                "flavor_text": "Ciało pana Johnsona znaleziono dziś rano jako pierwsze, ale żadna z ran, którymi było pokryte, nie ma najmniejszego sensu.",
+                "text": "Fatalna. Łowca.",
+                "traits": "Humanoid. Wskrzeszony. Elitarny.",
+                "victory": "Zwycięstwo 1."
+            }
+        },
+        "c427c522-41c1-4a56-834b-59c105995727": {
+            "name": "Mroczny wyznawca",
+            "front": {
+                "flavor_text": "Nasza Pani może zbliżyć się jedynie do tych, w których głęboka natura została wzburzona; w których serce drży, odwracając się od świata, i wije się z bólu od wewnątrz.",
+                "text": "Łowca. Fatalna.\nDopóki Mroczny wyznawca znajduje się w lokalizacji<br>o wartości zasłony 4 lub wyższej, zyskuje słowo kluczowe Mściwy oraz dostaje +1 do walki i +1 do obrażeń.",
+                "traits": "Humanoid. Zaczarowany. Posłuszny."
+            }
+        },
         "c814de06-9a6a-4940-995e-4d41a154bc05": {
             "name": "Groza progu",
             "front": {
                 "flavor_text": "„We wszechświecie są rzeczy znane i rzeczy nieznane, a pomiędzy nimi są drzwi”. -- William Blake",
                 "text": "<b>Odkrycie</b> -- Wykonaj test <willpower> (3). Jeśli test zakończy się porażką, dołącz Grozę progu do połączonej lokalizacji <i>(nieodkrytej, jeśli to możliwe)</i>. Jeśli nie możesz tego zrobić, otrzymujesz 1 punkt przerażenia i Groza progu zyskuje słowo kluczowe Mroczna fala.\n<b>Wymuszony</b> -- Kiedy badacz wejdzie do lokalizacji, do której dołączono tę kartę: dany badacz otrzymuje 1 punkt przerażenia<br>i musi natychmiast zakończyć swoją turę. Odrzuć Grozę progu.",
                 "traits": "Moc."
+            }
+        },
+        "c887db0e-90d8-4fa2-8d7c-2f2d6c94d40a": {
+            "name": "21. Korytarze kamienicy",
+            "front": {
+                "name": "Korytarze kamienicy",
+                "flavor_text": "Po słabo oświetlonych korytarzach niesie się echo cichych, szurających kroków.",
+                "subtitle": "Północny korytarz",
+                "text": "<free> Podczas twojej tury wybierz i odrzuć kartę z twojej ręki: porusz się do innej kopii Korytarzy kamienicy.",
+                "traits": "Kamienica."
+            },
+            "back": {
+                "name": "Korytarze kamienicy",
+                "flavor_text": "Korytarze podupadłej kamienicy to splątana sieć wytartych dywanów, odchodzącej tapety<br>i migoczących lamp, które rzucają upiorne cienie na nierówne podłogi.",
+                "traits": "Kamienica."
             }
         },
         "cbdca08d-bf1a-4143-aec5-7dfdd396dbe6": {
@@ -354,6 +888,25 @@
             "back": {
                 "flavor_text": "Panoramiczny widok na miasto ze szczytu French Hill to jedna z najbardziej zachwycających atrakcji Hotelu Seasons, pozwalająca gościom podziwiać zapierającą dech w piersiach sylwetkę Arkham w całej okazałości.",
                 "text": "<b>Wymuszony</b> -- Po tym, jak poruszysz się na Dach hotelu: umieść w grze, nieodkryte, wszystkie poniższe lokalizacje, które nie zostały usunięte z gry ani umieszczone w puli zwycięstwa.\n- Wielka sala balowa"
+            }
+        },
+        "ce2fbf05-5fb7-4233-a7d5-75208b0c006f": {
+            "name": "Anne Neal",
+            "front": {
+                "flavor_text": "Panna Neal właśnie podpisała kontrakt na cowieczorne występy w barze Hotelu Seasons. Zważywszy na okoliczności, jej kwaśna mina jest zrozumiała.<br>",
+                "subtitle": "Posępna piosenkarka",
+                "text": "<action>: <b>Pertraktacje.</b> Wykonaj test <willpower> + <agility> (5). Jeśli test zakończy się sukcesem, wybierz badacza w twojej lokalizacji, aby umieścił 1 ze swoich wskazówek na Anne Neal.",
+                "traits": "Lokator.",
+                "victory": "Zwycięstwo 0."
+            }
+        },
+        "cf64ea74-140a-4f36-ae0c-e75fb6b33995": {
+            "name": "Miejsce zbrodni",
+            "front": {
+                "flavor_text": "Policja z Arkham przeszukała mieszkanie w poszukiwaniu wskazówek, ale może uda ci się znaleźć coś, co przeoczyła.",
+                "text": "<action> Jeśli w lokalizacji, do której dołączono Miejsce zbrodni, nie ma żadnych wskazówek, badacze w tej lokalizacji wydają, jako grupa, 1<investigator> +1 wskazówek: dodaj tę kartę do puli zwycięstwa.",
+                "traits": "Tajemnica.",
+                "victory": "Zwycięstwo 0."
             }
         },
         "d13f6f8b-3aad-403e-8c24-ffb4d811ed4b": {
@@ -380,6 +933,17 @@
                 "text": "Badacze nie mogą wejść do Wielkiej sali balowej, chyba że spełniony jest jeden z poniższych warunków:\n- Jeden z badaczy „rzucił krzesłem przez okno oranżerii”.\n- Jeden z badaczy „znalazł drogę przez labirynt z żywopłotu”.\n- Jeden z badaczy „siłą otworzył świetlik w dachu”."
             }
         },
+        "d8028d4a-2df4-4520-9771-72b9c7849a96": {
+            "name": "Po drugiej stronie drzwi",
+            "front": {
+                "flavor_text": "Nie mając już ofiar, którymi mogłaby się pożywić, istota wymknęła się z powrotem do swojego leża: zwęglonych, rozpadających się pozostałości drugiego piętra budynku. Jeśli starczy ci odwagi, możesz ją tam osaczyć -- ale czy naprawdę jesteś gotów na to, co może zrobić, gdy zostanie przyparta do muru?",
+                "text": "<b>Wymuszony</b> -- Kiedy efekt gry miałby sprawić, że Starucha opuści Drugie piętro: zamiast tego anuluj ten efekt i umieść 1 żeton zagłady na aktualnej tajemnicy.\nKamienica Three Conies zyskuje: „<action>: <b>Rezygnacja.</b>”\n<b>Cel</b> -- Jeśli Starucha zostanie pokonana,<br>talia postępuje."
+            },
+            "back": {
+                "name": "Tenebrarum",
+                "text": "::: blockquote\nStarucha zatacza się do tyłu, osłaniając twarz przed twoimi ciosami i rechocząc w szaleńczej uciesze. „Na litość boską, dlaczego ona nie pada?!” -- krzyczy Finlay w przerażonej frustracji, po czym celuje z pistoletu i dwukrotnie strzela jej w brzuch. Z obłąkanym wyciem istota zostaje odepchnięta do tyłu pod siłą uderzenia i z obrzydliwym łoskotem wpada na ścianę.\n:::\n<b>(<resolution>Z1)</b>"
+            }
+        },
         "d9b551b3-860e-4634-8cb5-6328f52bcc7c": {
             "name": "Ogrody rozkoszy",
             "front": {
@@ -390,6 +954,22 @@
             "back": {
                 "flavor_text": "Klasyczny angielski ogród rozkoszy Hotelu Seasons oferuje wytchnienie od trudów codzienności -- to przystań dla niespiesznych spacerów, spokojnej kontemplacji lub po prostu odpoczynku pośród ponadczasowego piękna natury.",
                 "text": "<b>Wymuszony</b> -- Po tym, jak poruszysz się do Ogrodów rozkoszy: umieść w grze, nieodkryte, wszystkie poniższe lokalizacje, które nie zostały usunięte z gry ani umieszczone w puli zwycięstwa.\n- Labirynt z żywopłotu\n- Dach hotelu"
+            }
+        },
+        "db8ecfe7-1d83-4cf8-ad4c-18941d859495": {
+            "name": "11. Zrujnowane mieszkanie",
+            "front": {
+                "name": "Zrujnowane mieszkanie",
+                "flavor_text": "To pomieszczenie ma co najwyżej ćwierć wielkości pozostałych mieszkań w budynku. To cud, że komukolwiek udało się tu w ogóle jakoś przeżyć.",
+                "subtitle": "Ciasne kąty",
+                "text": "Podnieś o 2 trudność testów pertraktacji w Zrujnowanym mieszkaniu.\n<reaction> Po tym, jak odkryjesz wskazówkę w Zrujnowanym mieszkaniu: możesz wyczerpać dowolnego nie-<t>Elitarnego</t> wroga.",
+                "traits": "Mieszkanie."
+            },
+            "back": {
+                "name": "Wschodnie mieszkanie",
+                "flavor_text": "Za tymi drzwiami kryje się jedno z ciasnych mieszkań Three Conies. Po niedawnych morderstwach mieszkańcy budynku niechętnie otwierają drzwi obcym.",
+                "text": "<b>Wymuszony</b> -- Po tym, jak odkryjesz tę lokalizację: odkryj wszystkie dołączone do niej karty.",
+                "traits": "Mieszkanie."
             }
         },
         "dc3ecfda-5379-487c-aad7-2674c17a1ecf": {
@@ -413,6 +993,56 @@
             "back": {
                 "flavor_text": "Pobyt w którymkolwiek z 60 luksusowych apartamentów hotelu powinien skusić nawet najbardziej zblazowanego światowego podróżnika.",
                 "text": "<b>Wymuszony</b> -- Po tym, jak poruszysz się do Luksusowych apartamentów: umieść w grze, nieodkryte, wszystkie poniższe lokalizacje, które nie zostały usunięte z gry ani umieszczone w puli zwycięstwa.\n- Oranżeria\n- Dach hotelu"
+            }
+        },
+        "de14aa98-8a37-48f4-8b03-e22a577ca7da": {
+            "name": "Blady obserwator",
+            "front": {
+                "flavor_text": "Ogarnia cię dziwne przeczucie: czyjeś oczy są w ciebie wpatrzone, a ich obecność czujesz jako elektryczne mrowienie na karku. To z pewnością tylko wytwór twojej wyobraźni.",
+                "text": "<b>Odkrycie</b> -- Wykonaj test <willpower> (2). Ten test dostaje<br>+1 do trudności za każde 2 karty na twojej ręce.\nJeśli test zakończy się porażką, otrzymujesz 1 punkt przerażenia i Blady obserwator zyskuje słowo kluczowe Mroczna fala.",
+                "traits": "Koszmar."
+            }
+        },
+        "dfbf55e8-d772-4723-aca9-83382d192c88": {
+            "name": "Wiążący urok",
+            "front": {
+                "text": "<size 57>Fatalna.\n<b>Wymuszony</b> -- Po tym, jak karta, do której dołączono Wiążący urok, zostanie pokonana: usuń tę kartę z gry.<br>Nie umieszczaj jej w puli zwycięstwa.\n<action>: Wykonaj test dowolnej umiejętności (5). Jeśli ten test zakończy się sukcesem, dodaj Wiążący urok do puli zwycięstwa. Możesz wydać 2<investigator> wskazówek i/lub zasobów, aby test zakończył się automatycznym sukcesem.",
+                "traits": "Zaklęcie. Amulet. Urok.",
+                "victory": "<size 57>Zwycięstwo 0."
+            }
+        },
+        "e42781ee-129c-4d7f-bcf2-2e5189c0ad2a": {
+            "name": "Nawiedzenie",
+            "front": {
+                "flavor_text": "Nie ma śmierci. Jest tylko przejście do innej sfery świadomości.",
+                "text": "<b>Odkrycie</b> -- Wykonaj test <willpower> (4). Jeśli test zakończy się porażką, rozpatrz efekt Fatum z aktualnego aktu lub aktualnej tajemnicy.\nJeśli test zakończy się porażką o 3 lub więcej, zamiasttego rozpatrz aktualny efekt Fatum dwukrotnie.",
+                "traits": "Koszmar."
+            }
+        },
+        "e5ff80ae-6ced-489e-8743-67d5a9cc19b0": {
+            "name": "Miejsce zbrodni",
+            "front": {
+                "flavor_text": "Policja z Arkham przeszukała mieszkanie w poszukiwaniu wskazówek, ale może uda ci się znaleźć coś, co przeoczyła.",
+                "text": "<action> Jeśli w lokalizacji, do której dołączono Miejsce zbrodni, nie ma żadnych wskazówek, badacze w tej lokalizacji wydają, jako grupa, 1<investigator> +1 wskazówek: dodaj tę kartę do puli zwycięstwa.",
+                "traits": "Tajemnica.",
+                "victory": "Zwycięstwo 0."
+            }
+        },
+        "e7f3ccfc-7d60-458d-a3d9-56ba30acc42f": {
+            "name": "Suzy Brandt",
+            "front": {
+                "flavor_text": "Suzy studiuje sztuki sceniczne w Bostonie i wynajmuje tu pokój na miesiąc, starając się o rolę w Teatrze Warda. Niewiele wychodziła z domu.",
+                "subtitle": "Dobrze wychowana studentka",
+                "text": "<action>: <b>Pertraktacje.</b> Wykonaj test <intellect> + <agility> (5). Jeśli test zakończy się sukcesem, wybierz badacza w twojej lokalizacji, aby umieścił 1 ze swoich wskazówek na Suzy Brandt.",
+                "traits": "Lokator.",
+                "victory": "Zwycięstwo 0."
+            }
+        },
+        "e8ebd3b0-5dad-4e40-9742-6385a1f16a71": {
+            "name": "Nienawistna zjawa",
+            "front": {
+                "text": "<b>Rozstawienie</b> -- Połączona lokalizacja.\nŁowca.\nDopóki Nienawistna zjawa znajduje się w lokalizacji<br>o wartości zasłony 5 lub wyższej, zyskuje słowo kluczowe Powściągliwy.\nLokalizacja Nienawistnej zjawy i każda połączona lokalizacja dostają +2 do wartości zasłony.",
+                "traits": "Humanoid. Echo duszy."
             }
         },
         "e9fd49ac-0d0a-469c-8194-4a42a2c0b268": {
@@ -441,6 +1071,16 @@
                 "text": "::: blockquote\nZegar tyka dalej. Zdążyłeś już wyskubać całą zawartość koszyka z pieczywem i choć pomogło to nieco odpędzić niezręczne uczucie samotnego czekania przy stoliku, twoja uwaga wciąż pozostaje skupiona na wejściu do restauracji. Nadal masz nadzieję, że nieuchwytna osoba, z którą jesteś umówiony na kolację, lada chwila wejdzie do środka.\nZamiast tego widzisz, jak przez drzwi wmaszerowuje szereg mężczyzn w prochowcach, tworząc złowieszczą blokadę przed wejściem do lokalu. W zgiełku występu ich przybycie pozostaje w dużej mierze niezauważone. Żaden z pozostałych gości zdaje się nie dostrzegać chwili, w której mężczyźni wyciągają broń spod płaszczy, ani tej, w której mierzą prosto w towarzystwo O'Bannionów. \nWidzisz, jak to wszystko się rozgrywa, zanim ktokolwiek inny to zauważy. Ponure zrozumienie tego, co zaraz nastąpi, jest twoje na wyłączność.\nMasz dokładnie tyle czasu, ile potrzeba, żeby przewrócić swój stolik.\n:::\nOdwróć Trattorię del Parche: La Dolce Vita na stronę La Brutta Vita.\nSpowoduj postęp do Aktu 1b."
             }
         },
+        "ec94324c-9843-43c8-9801-cabe18d32b0f": {
+            "name": "Ana Giuliano",
+            "front": {
+                "flavor_text": "„Byłoby wielką szkodą pozwolić ci umrzeć nudną śmiercią.<br>Zmieńmy to, dobrze?”\n::: margin 20\n ",
+                "subtitle": "Matriarcha",
+                "text": "Fatalna. Mściwy.\n<b>Wymuszony</b> -- Kiedy Ana Giuliano miałaby otrzymać dowolną<br>liczbę obrażeń, jeśli znajdują się na niej żetony bariery: zamiast tego anuluj dane obrażenia i usuń z niej 1 żeton bariery.\n<b>Wymuszony</b> -- Koniec rundy: umieść na Anie Giuliano X żetonów bariery, ale nie więcej, niż wynosi jej maksymalna wartość bariery. X to maksymalna wartość bariery pomniejszona o liczbę Wiążących uroków<br>w puli zwycięstwa.",
+                "traits": "<size 52>Humanoid. Syndykat. Wiedźma. Elitarny.",
+                "victory": "<size 58>Zwycięstwo 1."
+            }
+        },
         "ef6ef03b-23fc-430b-b149-7b7e2e8bc72a": {
             "name": "Pożoga",
             "front": {
@@ -448,10 +1088,17 @@
                 "traits": "Niebezpieczeństwo."
             }
         },
+        "f2a06427-0bf6-4f82-91bf-6a62e6c0a533": {
+            "name": "Duch nieczysty",
+            "front": {
+                "text": "<b>Odkrycie</b> -- Dołącz Ducha nieczystego do kontrolowanego przez ciebie atutu nie-osłabienia bez słowa kluczowego Trwały. Limit 1<br>na atut. Jeśli nie możesz tego zrobić, Duch nieczysty zyskuje słowo kluczowe Mroczna fala.\n<b>Wymuszony</b> -- Początek twojej tury: odrzuć 2 wierzchnie karty<br>z twojej talii. Jeśli nie możesz tego zrobić, odrzuć atut, do którego dołączono tę kartę.\n<b>Wymuszony</b> -- Kiedy atut, do którego dołączono tę kartę, opuszcza grę: wykonaj test <willpower> (3). Jeśli test zakończy się porażką, dołącz Ducha nieczystego do innego atutu nie-osłabienia bez słowa kluczowego Trwały, kontrolowanego przez dowolnego badacza.",
+                "traits": "Echo duszy."
+            }
+        },
         "f5457391-16d0-4811-834f-fa4facf69311": {
             "front": {
                 "subtitle": "Wskrzeszony haraczownik",
-                "text": "Łowca. Mściwy. Fatalny.\n<name> dostaje +1<investigator> do wytrzymałości.\n<b>Wymuszony</b> -- Kiedy <name> miałby zostać pokonany: zamiast tego ustaw jego pozostałą wytrzymałość na 1<investigator> i wyczerp go. <name> nie zostaje przygotowany podczas następnej fazy utrzymania.",
+                "text": "Łowca. Mściwy. Fatalna.\n<name> dostaje +1<investigator> do wytrzymałości.\n<b>Wymuszony</b> -- Kiedy <name> miałby zostać pokonany: zamiast tego ustaw jego pozostałą wytrzymałość na 1<investigator> i wyczerp go. <name> nie zostaje przygotowany podczas następnej fazy utrzymania.",
                 "traits": "<size 59>Humanoid. Przestępca. Wskrzeszony. Elitarny."
             }
         },
@@ -481,7 +1128,7 @@
         "fb57d8ff-9ba9-486f-8688-2ff4afb2cc0e": {
             "name": "Przyczajony oprych",
             "front": {
-                "text": "<b>Rozstawienie</b> -- Odkryta lokalizacja najdalej od wszystkich badaczy.\nŁowca.\n<b>Wymuszony</b> -- Po tym, jak Przyczajony oprych wejdzie z tobą<br>w zwarcie, musisz zdecydować <i>(wybierz jedno)</i>:\n- Odłóż połowę twoich wskazówek do puli żetonów <i>(zaokrąglając<br>w górę)</i> i umieść wskazówki na twojej lokalizacji do jej wartości wskazówek. \n- Umieść 1 żeton zagłady na obecnej tajemnicy. Ten efekt może spowodować postęp tajemnicy.3",
+                "text": "<b>Rozstawienie</b> -- Odkryta lokalizacja najdalej od wszystkich badaczy.\nŁowca.\n<b>Wymuszony</b> -- Po tym, jak Przyczajony oprych wejdzie z tobą<br>w zwarcie, musisz zdecydować <i>(wybierz jedno)</i>:\n- Odłóż połowę twoich wskazówek do puli żetonów <i>(zaokrąglając<br>w górę)</i> i umieść wskazówki na twojej lokalizacji do jej wartości wskazówek. \n- Umieść 1 żeton zagłady na aktualnej tajemnicy. Ten efekt może spowodować postęp tajemnicy.",
                 "traits": "<size 58>Humanoid. Przestępca. Syndykat."
             }
         },
@@ -496,38 +1143,253 @@
                 "text": "<b>Wymuszony</b> -- Po tym, jak poruszysz się do Hotelowej piwnicy win: umieść w grze, nieodkryte, wszystkie poniższe lokalizacje, które nie zostały usunięte z gry ani umieszczone w puli zwycięstwa.\n- Lobby hotelowe\n- Ogrody rozkoszy"
             }
         },
+        "fd1f677e-9d53-4989-a44a-f587c16dcd0d": {
+            "name": "24. Drugie piętro",
+            "front": {
+                "name": "Drugie piętro",
+                "flavor_text": "Z drugiego piętra zostały tylko spalone, kruszące się ściany i przemoczone meble, ale ktoś -- albo coś -- mieszka tu już od jakiegoś czasu.",
+                "subtitle": "Leże staruchy",
+                "text": "Fatalna.\n<action>: <b>Badanie</b> (<agility>). Ten test dostaje +1 do trudności. Jeśli test zakończy się sukcesem, możesz albo odkryć wskazówkę w tej lokalizacji, albo wyczerpać wroga z cechą <t>Wiedźma</t> w dowolnej lokalizacji.",
+                "traits": "Kamienica. Leże.",
+                "victory": "Zwycięstwo 1."
+            },
+            "back": {
+                "name": "Drugie piętro",
+                "flavor_text": "Minęła dekada, odkąd straszliwy pożar strawił drugie piętro Three Conies. Ze względów bezpieczeństwa to, co z niego zostało, jest odcięte od reszty budynku. Remonty postępują powoli.",
+                "text": "Nie możesz wejść na Drugie piętro.",
+                "traits": "Kamienica."
+            }
+        },
         "ff1a3aa9-1946-4181-9d1a-bc1f9667e5aa": {
             "name": "Otwarty sezon łowiecki",
             "front": {
                 "flavor_text": "Krzyki niosą się echem po całym Hotelu Seasons. Trzymasz głowę nisko i szykujesz się do ucieczki przy pierwszej oznace przerwy w strzelaninie.",
-                "text": "<b>Wymuszony</b> -- Kiedy karta spotkania wymaga znalezienia lokalizacji „najbliższej” lub „najdalszej” od ciebie, traktuj wszystkie połączenia między lokalizacjami tak, jakby były dwukierunkowe, a nie jednokierunkowe.\n<b>Wymuszony</b> -- Jako dodatkowy koszt poruszenia się do dowolnej nieodkrytej lokalizacji badacze muszą wydać, jako grupa, 1<investigator> wskazówek."
+                "text": "<b>Wymuszony</b> -- Kiedy karta spotkania wymaga znalezienia lokalizacji „najbliższej” lub „najdalszej” od ciebie, traktuj wszystkie połączenia między lokalizacjami tak, jakby były dwukierunkowe, a nie jednokierunkowe.\n<b>Wymuszony</b> -- Jako dodatkowy koszt poruszenia się do nieodkrytej lokalizacji badacze muszą wydać, jako grupa, 1<investigator> wskazówek."
             },
             "back": {
                 "name": "Żadnej bezpiecznej drogi",
                 "text": "::: blockquote\nKontynuujesz swoją burzliwą ucieczkę hotelowymi korytarzami, ale nagle zatrzymujesz się w miejscu, gdy zza rogu dobiegają cię gniewne głosy. Prześlizgnięcie się obok nich niepostrzeżenie będzie wymagało odrobiny szczęścia.\n:::\nW kolejności graczy każdy badacz musi wykonać test <agility> (3). Każdy badacz, którego test zakończy się porażką, musi przeszukać talię spotkań oraz stos odrzuconych kart spotkań w poszukiwaniu wroga z cechą <t>Syndykat</t><br>i rozstawić go w połączonej lokalizacji. Jeśli nie możesz tego zrobić, porusz najbliższego wroga z cechą <t>Syndykat</t> do twojej lokalizacji. Wykonuje on przeciwko tobie natychmiastowy atak."
             }
+        },
+        "ffffaee6-32ed-4e43-b41e-ad4d00b789bd": {
+            "name": "Panna Lila Starett",
+            "front": {
+                "flavor_text": "Panna Lila kuśtyka za tobą w ślimaczym tempie, zdecydowana spowolnić twoje śledztwo. Szczerze mówiąc, jak trudno może być zgubić jedną starszą panią?",
+                "subtitle": "Niewzruszona właścicielka",
+                "text": "Powściągliwy. Łowca.\nPanna Lila Starett nie może atakować ani zostać pokonana.\n<b>Wymuszony</b> -- Jeśli Panna Lila Starett jest przygotowana: w jej lokalizacji ani w połączonych lokalizacjach z cechą <t>Mieszkanie</t> nie można odkrywać wskazówek.\n<reaction> Jeśli z sukcesem zaatakujesz lub wymkniesz się Pannie Lili Starett: wyczerp ją. Nie zostaje ona przygotowana podczas następnej fazy utrzymania.",
+                "traits": "Humanoid. Gap. Elitarny."
+            },
+            "back": {
+                "name": "Panna Lila Starett",
+                "flavor_text": "Unoszące się w powietrzu martwe ciało panny Lili pulsuje siłą, od której łzawią ci oczy.",
+                "subtitle": "Była właścicielka",
+                "text": "Powściągliwy.\nPanna Lila Starett nie może atakować ani zostać pokonana. Nie może się poruszać ani zostać poruszona, chyba że w wyniku efektów kart scenariusza.\n<b>Wymuszony</b> -- Jeśli Panna Lila Starett jest przygotowana: jako dodatkowy koszt opuszczenia jej lokalizacji musisz wydać 1 dodatkową akcję i otrzymać 1 punkt przerażenia.\n<reaction> Jeśli z sukcesem zaatakujesz lub wymkniesz się Pannie Lili Starett: wyczerp ją. Nie zostaje ona przygotowana podczas następnej fazy utrzymania.",
+                "traits": "Humanoid. Opętany. Elitarny."
+            }
         }
     },
     "encounter_sets": {
+        "0fe4888c-76f1-4ef7-b3fa-93f2eb97eb5c": {
+            "name": "Agenci ciemności"
+        },
+        "1966df68-67db-41ff-b95d-b09e87064099": {
+            "name": "Zjawiska paranormalne",
+            "icon": "./images/paranormal2.png"
+        },
+        "1dc60d96-2318-4222-a5f4-af212e606e32": {
+            "name": "Vivat Regina"
+        },
+        "2f96720c-c6a0-48c7-8311-7138f63f5728": {
+            "name": "Habeas Corpus"
+        },
         "476d14fd-504e-4386-b25b-9f76f7fc6e39": {
             "name": "Przestrzenie liminalne"
         },
+        "62eca901-c197-446d-a02f-c1b0046ad8a6": {
+            "name": "Nyktofobia"
+        },
         "7b09e744-9427-4d98-9894-e72519765898": {
             "name": "Wroga architektura"
+        },
+        "87ed6dd5-56d5-49a4-8dfa-7ac46db07898": {
+            "name": "Przejmujący chłód"
         },
         "9c36b3a2-8b30-4ea3-ab6d-f3dd650902bb": {
             "name": "Koniec sezonu"
         },
         "d71f82f2-188a-4063-bb3f-f3d4b49e397c": {
             "name": "Rodzina"
+        },
+        "d9aea552-21c8-436a-808a-337b969191ce": {
+            "name": "Za zamkniętymi drzwiami",
+            "meta": {
+                "location_layouts": [
+                    {
+                        "name": "Layout 1",
+                        "id": "9f79180f-c057-42cb-ac4a-37a3c2480b15",
+                        "extra_cards": [
+                            {
+                                "card_id": "80bd289b-2e08-4c4c-a5c6-3329b0b363b9",
+                                "instance_id": "8f0a59fea5a3484cb2ac24060b5e7bf1"
+                            },
+                            {
+                                "card_id": "613e28b6-9579-4860-92a9-e75c991f682b",
+                                "instance_id": "e1fc44637e694c6abcf3bae83fdfa39f"
+                            },
+                            {
+                                "card_id": "be332bb3-8a9d-448f-a2a8-dd16c6895879",
+                                "instance_id": "92aafd6a5d4d4a77b0428a91e50959c0"
+                            },
+                            {
+                                "card_id": "ae9d691b-fc10-4388-9315-7a8384dd9c52",
+                                "instance_id": "bd055de6ec804b14afd18c704886eee8"
+                            },
+                            {
+                                "card_id": "0e10d617-ef51-43b5-ad07-6bfd26863d67",
+                                "instance_id": "bbe21edfbc4d46d4b936ad5f22f758a0"
+                            },
+                            {
+                                "card_id": "4c960dfc-afda-48b8-8b03-6f00a9f741f4",
+                                "instance_id": "2353ef28ec924d4bb7ce5c6d5865b5a5"
+                            },
+                            {
+                                "card_id": "c887db0e-90d8-4fa2-8d7c-2f2d6c94d40a",
+                                "instance_id": "317913a912ff44d094252d12598f11aa"
+                            },
+                            {
+                                "card_id": "81702595-fba0-469b-9070-d7885cebd87e",
+                                "instance_id": "546fa81c2ba449218a46e84c7a009f2d"
+                            },
+                            {
+                                "card_id": "fd1f677e-9d53-4989-a44a-f587c16dcd0d",
+                                "instance_id": "821d2346eeae41da9f5667780d56c088"
+                            },
+                            {
+                                "card_id": "be9b6ab6-cb52-4bf2-848d-e71641e1508c",
+                                "instance_id": "921edc6c8f11459daed79c759af00326"
+                            },
+                            {
+                                "card_id": "14f75ade-e1a1-4b23-8b64-bcd602473dce",
+                                "instance_id": "240455dd13764144a8e87a1cd6e4108c"
+                            },
+                            {
+                                "card_id": "67832c4c-b5d7-4e2c-abbb-64e5d0372b11",
+                                "instance_id": "7db81b638cd64af9a4170869bdb71209"
+                            }
+                        ],
+                        "fixed_length_arrows": true,
+                        "hide_mode": false,
+                        "nodes": {
+                            "extra_2353ef28ec924d4bb7ce5c6d5865b5a5": {
+                                "flipped": true,
+                                "hidden": false,
+                                "x": 360.0,
+                                "y": 436.8
+                            },
+                            "extra_240455dd13764144a8e87a1cd6e4108c": {
+                                "flipped": true,
+                                "hidden": false,
+                                "x": 200.0,
+                                "y": 436.8
+                            },
+                            "extra_317913a912ff44d094252d12598f11aa": {
+                                "flipped": true,
+                                "hidden": false,
+                                "x": 200.0,
+                                "y": 235.20000000000002
+                            },
+                            "extra_546fa81c2ba449218a46e84c7a009f2d": {
+                                "flipped": true,
+                                "hidden": false,
+                                "x": 40.0,
+                                "y": 436.8
+                            },
+                            "extra_7db81b638cd64af9a4170869bdb71209": {
+                                "flipped": true,
+                                "hidden": false,
+                                "x": 120.0,
+                                "y": 33.6
+                            },
+                            "extra_821d2346eeae41da9f5667780d56c088": {
+                                "flipped": true,
+                                "hidden": false,
+                                "x": 200.0,
+                                "y": 840.0
+                            },
+                            "extra_8f0a59fea5a3484cb2ac24060b5e7bf1": {
+                                "flipped": true,
+                                "hidden": false,
+                                "x": 280.0,
+                                "y": 33.6
+                            },
+                            "extra_921edc6c8f11459daed79c759af00326": {
+                                "flipped": true,
+                                "hidden": false,
+                                "x": -120.0,
+                                "y": 571.2
+                            },
+                            "extra_92aafd6a5d4d4a77b0428a91e50959c0": {
+                                "flipped": true,
+                                "hidden": false,
+                                "x": 520.0,
+                                "y": 302.40000000000003
+                            },
+                            "extra_bbe21edfbc4d46d4b936ad5f22f758a0": {
+                                "flipped": true,
+                                "hidden": false,
+                                "x": 200.0,
+                                "y": 638.4
+                            },
+                            "extra_bd055de6ec804b14afd18c704886eee8": {
+                                "flipped": true,
+                                "hidden": false,
+                                "x": 520.0,
+                                "y": 571.2
+                            },
+                            "extra_e1fc44637e694c6abcf3bae83fdfa39f": {
+                                "flipped": true,
+                                "hidden": false,
+                                "x": -120.0,
+                                "y": 302.40000000000003
+                            }
+                        },
+                        "removed_locations": [
+                            "ae9d691b-fc10-4388-9315-7a8384dd9c52",
+                            "5e6d995e-c3e3-40cb-b5fc-5f1d4b383d78",
+                            "db8ecfe7-1d83-4cf8-ad4c-18941d859495",
+                            "be9b6ab6-cb52-4bf2-848d-e71641e1508c",
+                            "be332bb3-8a9d-448f-a2a8-dd16c6895879",
+                            "0e10d617-ef51-43b5-ad07-6bfd26863d67",
+                            "fd1f677e-9d53-4989-a44a-f587c16dcd0d",
+                            "63061bc3-814e-4e48-84c4-af5e2a6338b3",
+                            "80bd289b-2e08-4c4c-a5c6-3329b0b363b9",
+                            "613e28b6-9579-4860-92a9-e75c991f682b",
+                            "4c960dfc-afda-48b8-8b03-6f00a9f741f4",
+                            "c887db0e-90d8-4fa2-8d7c-2f2d6c94d40a",
+                            "81702595-fba0-469b-9070-d7885cebd87e",
+                            "14f75ade-e1a1-4b23-8b64-bcd602473dce",
+                            "67832c4c-b5d7-4e2c-abbb-64e5d0372b11"
+                        ],
+                        "show_arrows": true,
+                        "snap_enabled": true
+                    }
+                ]
+            }
+        },
+        "e13cf1e5-efa7-4001-b122-d4e75d9fc9b4": {
+            "name": "Komisja"
+        },
+        "e749dc6c-a197-48ee-afb6-771f4aaecb7b": {
+            "name": "Zamknięte drzwi"
         }
     },
     "guides": {
         "ef528a2d-af87-4beb-9682-9f9c2d104728": {
             "name": "Noc nieszporów",
+            "front_page": "./images/NoV - Cover PL.png",
             "sections": [
                 {
-                    "name": "Odładka",
+                    "name": "Okładka",
                     "id": "be7b0a6c",
                     "markdown": "",
                     "type": "cover"
@@ -535,33 +1397,33 @@
                 {
                     "name": "Przygotowanie kampanii",
                     "id": "0788bcbb",
-                    "markdown": "\n<style>\np {\n   text-align: left\n}\n.resolution_box .content p,\n.resolution_box .content li {\n    text-align: left\n}\n@page :nth(2) {\n            margin-top: 69mm;\n             }\n\n@font-face { font-family: \"pristina\";  src: url(\"{./fonts/pristina.ttf}\"); } \n@font-face { font-family: \"inkfree\";  src: url(\"{./fonts/inkfree.ttf}\"); } \n@font-face { font-family: \"hightowertext\";  src: url(\"{./fonts/hightowertext.ttf}\"); } \n\n</style>\n\n<div style=\"position: fixed; top: -30mm; text-align: center; width: 100%;\">\n  <h1 style=\"font-size: 25px; color: white!important; border: none; margin-bottom: 2mm\">NOC NIESZPORÓW<br><span style=\"font-size: 22px;\">Księga kampanii</span></h1>\n</div>\n\n## Gdy Człowiek po raz pierwszy zaczął śnić,<br>one już były przy Nim, by Go dręczyć.<br>Gdy ostatni Człowiek na Ziemi umrze,<br>one będą przy Nim, by Go opłakiwać.\n\n:::story\n:::center\n„Przegnaj kruchość nadziei, zwarz tkliwość miłości, wypal źródło łez, przeklnij go tak, jak tylko ty przeklinać potrafisz. Tak dopełni się on w ognistym piecu, tak ujrzy rzeczy, których oglądać nie wolno, widoki obmierzłe i tajemnice niewypowiedziane.”\n:::right\n--Thomas De Quincey, Levana and Our Ladies of Sorrow\n:::\n:::\n:::\n\n***Noc nieszporów*** to oryginalna kampania fanowska do gry *Horror w Arkham: Gra karciana* przeznaczona dla 1--4 graczy, zainspirowana *Suspiria de Profundis* Thomasa De Quinceya, filmową trylogią *Trzy Matki* Daria Argenta oraz *Our Ladies of Sorrow* Kevina Rossa, wydanym przez Miskatonic River Press. ***Noc nieszporów*** zawiera *osiem scenariuszy*. Każdy z tych scenariuszy może być również rozgrywany\npojedynczo w trybie samodzielnej rozgrywki.\n\n## Spis treści\n<div class=\"toc\">\n<br>\n<a href=\"#0788bcbb\"><span class=\"title\">- <b>Dodatkowe zasady i przygotowanie kampanii</b></span></a>\n<a href=\"#04e17e34\"><span class=\"title\">- <b>Prolog</b></span></a>\n<a href=\"#2257bb52\"><span class=\"title\">- <b>Scenariusz I: The End of Seasons</b></span></a>\n<a href=\"#1\"><span class=\"title\">- <b>Antrakt I: Two Messages</b></span></a>\n<a href=\"#2f197931\"><span class=\"title\">- <b>Scenariusz II-A: Behind Closed Doors</b></span></a>\n<a href=\"#2\"><span class=\"title\">- <b>Scenariusz II-B: Dancing with Death</b></span></a>\n<a href=\"#25c3c4ae\"><span class=\"title\">- <b>Antrakt II: The Rose of Tuscany</b></span></a>\n<a href=\"#3\"><span class=\"title\">- <b>Scenariusz III: The Teachings of Aradia</b></span></a>\n<a href=\"#65264e9a\"><span class=\"title\">- <b>Antrakt III: The Three Mothers</b></span></a>\n<a href=\"#99671797\"><span class=\"title\">- <b>Scenariusz IV-A: The City of Fog</b></span></a>\n<a href=\"#d9d56240\"><span class=\"title\">- <b>Scenariusz IV-B: The Garden of Bones</b></span></a>\n<a href=\"#a49e7740\"><span class=\"title\">- <b>Scenariusz IV-C: A Chorus of Suffering</b></span></a>\n<a href=\"#0919d53e\"><span class=\"title\">- <b>Scenariusz V: A Mother's Mercy</b></span></a>\n<a href=\"#f2716e24\"><span class=\"title\">- <b>Epilog</b></span></a>\n</div>\n\n## Karty z kampanii\n\nKarty z kampanii *Noc nieszporów* można rozpoznać dzięki następującemu symbolowi poprzedzającemu kolekcjonerski numer karty:\n\n:::center\n<div style= \"transform: scale(2.5);\">\n<br><br>\n[project:icon]\n</div>\n:::\n\n:::image-fade-column 100% 820px \n./images/TheSeers_VanessaLemen.jpg\n:::\n\n<img src = \"{./images/anato-finnstark-web-petite2.png}\" style = \"height: 1020px; width: 520px; margin-left: -100px\">\n\n## Dodatkowe zasady i wyjaśnienia\n\n### Nowe słowa kluczowe: Fatum i Fatalny\n<div style=\"margin-top: 5px\"></div>\n- W trakcie kampanii *Noc nieszporów* badacze zetkną się z wszechobecnymi i nieprzewidywalnymi skutkami pradawnych czarów pod postacią słów kluczowych **Fatum** i **Fatalny**.\n- <b>Kiedy test walki, wymykania się lub badania wykonywany przez badacza zakończy się porażką, a w jego lokalizacji znajduje się karta ze słowem kluczowym Fatalny, gracze w tej lokalizacji muszą sprawdzić aktualny akt lub aktualną tajemnicę i rozpatrzyć wymuszony efekt powiązany z pogrubionym tekstem Fatum. </b>\n:::indent\n:::bullet\n- **Przykład:** <i>Podczas fazy Mitów **Sebastian Benitez** dobiera podstęp, który wchodzi do gry w jego lokalizacji ze słowem kluczowym Fatalny. W kolejnej fazie badaczy Sebastian wykonuje w tej lokalizacji akcję badania, ale test kończy się porażką. Na aktualnej tajemnicy widnieje tekst </i>„**Fatum --** Do końca rundy twoja lokalizacja dostaje +1 do wartości zasłony.” <i>Ponieważ Sebastianowi nie powiódł się test badania, gdy w jego lokalizacji był w grze podstęp ze słowem kluczowym Fatalny, do końca rundy wartość zasłony lokalizacji, w której się znajduje, wzrasta o 1.</i>\n:::\n:::\n- Jeśli do gry wchodzi karta ze słowem kluczowym Fatalny, ale ani aktualny akt, ani aktualna tajemnica nie określają jego efektów, **nieudane testy walki, wymykania się lub badania nie aktywują słowa kluczowego Fatalny.**\n:::indent\n:::bullet\n- **Przykład:** *Wróg ze słowem kluczowym Fatalny wchodzi do lokalizacji **Elsie Malone** i wchodzi z nią w zwarcie. Ani aktualny akt, ani aktualna tajemnica nie określają żadnych zasad dla słowa kluczowego Fatalny, dlatego jeśli test walki lub wymykania się wykonany przez Elsie przeciwko temu wrogowi zakończy się porażką, nie wywoła to żadnych dodatkowych efektów.*\n:::\n:::\n- <b>Efekty kilku kart ze słowem kluczowym Fatalny, które są w grze w tej samej lokalizacji, nie sumują się, chyba że określono inaczej.</b>\n:::indent\n:::bullet\n-  **Przykład:** <i>**Simone Toussaint** jest w zwarciu z 2 wrogami ze słowem kluczowym Fatalny. Na aktualnym akcie widnieje tekst </i>„**Fatum** -- Do końca rundy zwiększ trudność wszystkich testów w lokalizacji tej karty o 1.” <i>Jeśli Simone nie powiedzie się test walki przeciwko jednemu z tych wrogów, do końca rundy trudność wszystkich testów w jej lokalizacji wzrasta o **1, a nie o 2.</i>**\n:::\n:::\n\n## Przygotowanie kampanii\n\nW celu przygotowania kampanii *Noc nieszporów* należy wykonać kolejno poniższe kroki:\n\n1. **Wybór badaczy.**\n\n2. **Każdy gracz przygotowuje talię swojego badacza.**\n\n3. **Wybór poziomu trudności.**\n\n4. **Przygotowanie worka chaosu.**\n\n:::indent\n:::bullet\n- **Łatwy (*Przyjemny wieczór*):**<br>+1, 0, 0, –1, –1, –2, –2, –3, <skull>, <skull>, <skull>, <elder_sign>, <auto_fail>.\n\n- **Standardowy (*Noc na mieście*):**<br>\n+1, 0, –1, –1, –2, –2, –2, –3, –3, –4, <skull>, <skull>, <tablet>, <cultist>, <elder_sign>, <auto_fail>\n\n- **Trudny (*Pamiętna noc*):**<br>\n0, 0, –1, –2, –2, –3, –3, –4, –5, <skull>, <skull>, <tablet>, <cultist>, <elder_thing>, <elder_sign>, <auto_fail>\n\n- **Ekspercki (*Noc, o której chce się zapomnieć*):**<br>\n0, –1, –2, –3, –3, –4, –4, –5, –6, <skull>, <skull>, <tablet>, <cultist>, <elder_thing>, <elder_sign>, <auto_fail>\n:::\n:::\n<br>\nGracze są teraz gotowi do rozpoczęcia od **Prologu.**\n",
+                    "markdown": "\n<style>\np {\n   text-align: left\n}\n.resolution_box .content p,\n.resolution_box .content li {\n    text-align: left\n}\n@page :nth(2) {\n            margin-top: 69mm;\n             }\n\n  @page {\n     margin-left: 16mm;\n     margin-right: 16mm;\n  }\n\n  .chapter {\n    column-gap: 4mm;\n  }\n\n@font-face { font-family: \"pristina\";  src: url(\"{./fonts/pristina.ttf}\"); } \n@font-face { font-family: \"inkfree\";  src: url(\"{./fonts/inkfree.ttf}\"); } \n@font-face { font-family: \"hightowertext\";  src: url(\"{./fonts/hightowertext.ttf}\"); } \n@font-face { font-family: \"consul\";  src: url(\"{./fonts/zai_ConsulPolishTypewriter.ttf}\"); }\n@font-face { font-family: \"allura\";  src: url(\"{./fonts/Allura-Regular.ttf}\"); }\n\n\n</style>\n\n<div style=\"position: fixed; top: -30mm; text-align: center; width: 100%;\">\n  <h1 style=\"font-size: 25px; color: white!important; border: none; margin-bottom: 2mm\">NOC NIESZPORÓW<br><span style=\"font-size: 22px;\">Księga kampanii</span></h1>\n</div>\n\n## Gdy Człowiek po raz pierwszy zaczął śnić,<br>one już były przy Nim, by Go dręczyć.<br>Gdy ostatni Człowiek na Ziemi umrze,<br>one będą przy Nim, by Go opłakiwać.\n\n:::story\n:::center\n„Przegnaj kruchość nadziei, zwarz tkliwość miłości, wypal źródło łez, przeklnij go tak, jak tylko ty przeklinać potrafisz. Tak dopełni się on w ognistym piecu, tak ujrzy rzeczy, których oglądać nie wolno, widoki obmierzłe i tajemnice niewypowiedziane.”\n:::right\n--Thomas De Quincey, Levana and Our Ladies of Sorrow\n:::\n:::\n:::\n\n***Noc nieszporów*** to oryginalna kampania fanowska do gry *Horror w Arkham: Gra karciana* przeznaczona dla 1--4 graczy, zainspirowana *Suspiria de Profundis* Thomasa De Quinceya, filmową trylogią *Trzy Matki* Daria Argenta oraz *Our Ladies of Sorrow* Kevina Rossa, wydanym przez Miskatonic River Press. ***Noc nieszporów*** zawiera *osiem scenariuszy*. Każdy z tych scenariuszy może być również rozgrywany\npojedynczo w trybie samodzielnej rozgrywki.\n\n## Spis treści\n<div class=\"toc\">\n<br>\n<a href=\"#0788bcbb\"><span class=\"title\">- <b>Dodatkowe zasady i przygotowanie kampanii</b></span></a>\n<a href=\"#04e17e34\"><span class=\"title\">- <b>Prolog</b></span></a>\n<a href=\"#2cfc3253\"><span class=\"title\">- <b>Scenariusz I: Koniec sezonu</b></span></a>\n<a href=\"#38b1f922\"><span class=\"title\">- <b>Antrakt I: Dwie wiadomości</b></span></a>\n<a href=\"#87deae1f\"><span class=\"title\">- <b>Scenariusz II-A: Za zamkniętymi drzwiami</b></span></a>\n<a href=\"#2\"><span class=\"title\">- <b>Scenariusz II-B: Dancing with Death</b></span></a>\n<a href=\"#25c3c4ae\"><span class=\"title\">- <b>Antrakt II: Róża Toskanii</b></span></a>\n<a href=\"#3\"><span class=\"title\">- <b>Scenariusz III: The Teachings of Aradia</b></span></a>\n<a href=\"#65264e9a\"><span class=\"title\">- <b>Antrakt III: The Three Mothers</b></span></a>\n<a href=\"#99671797\"><span class=\"title\">- <b>Scenariusz IV-A: The City of Fog</b></span></a>\n<a href=\"#d9d56240\"><span class=\"title\">- <b>Scenariusz IV-B: The Garden of Bones</b></span></a>\n<a href=\"#a49e7740\"><span class=\"title\">- <b>Scenariusz IV-C: A Chorus of Suffering</b></span></a>\n<a href=\"#0919d53e\"><span class=\"title\">- <b>Scenariusz V: A Mother's Mercy</b></span></a>\n<a href=\"#f2716e24\"><span class=\"title\">- <b>Epilog</b></span></a>\n</div>\n\n## Karty z kampanii\n\nKarty z kampanii *Noc nieszporów* można rozpoznać dzięki następującemu symbolowi poprzedzającemu kolekcjonerski numer karty:\n\n:::center\n<div style= \"transform: scale(2.5);\">\n<br><br>\n[project:icon]\n</div>\n:::\n\n:::image-fade-column 100% 820px \n./images/TheSeers_VanessaLemen.jpg\n:::\n\n<img src = \"{./images/anato-finnstark-web-petite2.png}\" style = \"height: 1020px; width: 520px; margin-left: -100px\">\n\n## Dodatkowe zasady i wyjaśnienia\n\n### Nowe słowa kluczowe: Fatum i Fatalna\n<div style=\"margin-top: 5px\"></div>\n- W trakcie kampanii *Noc nieszporów* badacze zetkną się z wszechobecnymi i nieprzewidywalnymi skutkami pradawnych czarów pod postacią słów kluczowych **Fatum** i **Fatalna**.\n- <b>Kiedy test walki, wymykania się lub badania wykonywany przez badacza zakończy się porażką, a w jego lokalizacji znajduje się karta ze słowem kluczowym Fatalna, gracze w tej lokalizacji muszą sprawdzić aktualny akt lub aktualną tajemnicę i rozpatrzyć wymuszony efekt powiązany z pogrubionym tekstem Fatum. </b>\n:::indent\n:::bullet\n- **Przykład:** <i>Podczas fazy Mitów **Sebastian Benitez** dobiera podstęp, który wchodzi do gry w jego lokalizacji ze słowem kluczowym Fatalna. W kolejnej fazie badaczy Sebastian wykonuje w tej lokalizacji akcję badania, ale test kończy się porażką. Na aktualnej tajemnicy widnieje tekst </i>„**Fatum --** Do końca rundy twoja lokalizacja dostaje +1 do wartości zasłony.” <i>Ponieważ Sebastianowi nie powiódł się test badania, gdy w jego lokalizacji był w grze podstęp ze słowem kluczowym Fatalna, do końca rundy wartość zasłony lokalizacji, w której się znajduje, wzrasta o 1.</i>\n:::\n:::\n- Jeśli do gry wchodzi karta ze słowem kluczowym Fatalna, ale ani aktualny akt, ani aktualna tajemnica nie określają jego efektów, **nieudane testy walki, wymykania się lub badania nie aktywują słowa kluczowego Fatalna.**\n:::indent\n:::bullet\n- **Przykład:** *Wróg ze słowem kluczowym Fatalna wchodzi do lokalizacji **Elsie Malone** i wchodzi z nią w zwarcie. Ani aktualny akt, ani aktualna tajemnica nie określają żadnych zasad dla słowa kluczowego Fatalna, dlatego jeśli test walki lub wymykania się wykonany przez Elsie przeciwko temu wrogowi zakończy się porażką, nie wywoła to żadnych dodatkowych efektów.*\n:::\n:::\n- <b>Efekty kilku kart ze słowem kluczowym Fatalna, które są w grze w tej samej lokalizacji, nie sumują się, chyba że określono inaczej.</b>\n:::indent\n:::bullet\n-  **Przykład:** <i>**Simone Toussaint** jest w zwarciu z 2 wrogami ze słowem kluczowym Fatalna. Na aktualnym akcie widnieje tekst </i>„**Fatum** -- Do końca rundy zwiększ trudność wszystkich testów w lokalizacji tej karty o 1.” <i>Jeśli Simone nie powiedzie się test walki przeciwko jednemu z tych wrogów, do końca rundy trudność wszystkich testów w jej lokalizacji wzrasta o **1, a nie o 2.</i>**\n:::\n:::\n\n## Przygotowanie kampanii\n\nW celu przygotowania kampanii *Noc nieszporów* należy wykonać kolejno poniższe kroki:\n\n1. **Wybór badaczy.**\n\n2. **Każdy gracz przygotowuje talię swojego badacza.**\n\n3. **Wybór poziomu trudności.**\n\n4. **Przygotowanie worka chaosu.**\n\n:::indent\n:::bullet\n- **Łatwy (*Przyjemny wieczór*):**<br>+1, 0, 0, –1, –1, –2, –2, –3, <skull>, <skull>, <skull>, <elder_sign>, <auto_fail>.\n\n- **Standardowy (*Noc na mieście*):**<br>\n+1, 0, –1, –1, –2, –2, –2, –3, –3, –4, <skull>, <skull>, <tablet>, <cultist>, <elder_sign>, <auto_fail>\n\n- **Trudny (*Pamiętna noc*):**<br>\n0, 0, –1, –2, –2, –3, –3, –4, –5, <skull>, <skull>, <tablet>, <cultist>, <elder_thing>, <elder_sign>, <auto_fail>\n\n- **Ekspercki (*Noc, o której chce się zapomnieć*):**<br>\n0, –1, –2, –3, –3, –4, –4, –5, –6, <skull>, <skull>, <tablet>, <cultist>, <elder_thing>, <elder_sign>, <auto_fail>\n:::\n:::\n<br>\nGracze są teraz gotowi do rozpoczęcia od **Prologu.**\n",
                     "type": "intro"
                 },
                 {
                     "name": "Prolog",
                     "id": "04e17e34",
-                    "markdown": "# Prolog\n<div style=\"margin-top: 7px\"></div>\n:::story\n***Prolog:*** Znajdujesz kopertę umieszczoną strategicznie na wierzchu twojego codziennego bałaganu. Ktoś najwyraźniej chciał, żeby wpadła ci w ręce. Nie było szans, że nie zauważysz jej w codziennej rutynie; nie było szans, że zignorujesz coś tak niezwykłego.\n\nObracasz tę niewielką rzecz w dłoni, wyczuwając w palcach jej ciężar. Wciąż nie rozwiązałeś zagadki, kto mógł ci ją zostawić, ale delikatna mieszanka dymu z drewna i lawendy, którą pachnie papier, mocno podsyca twoją ciekawość. Z nutą ekscytacji łamiesz niepozorną woskową pieczęć koperty i zaczynasz czytać zaadresowaną do ciebie odręczną wiadomość, która znajduje się w środku.\n<br><br>\n:::center\n<span style=\"font-family: 'Pristina'; font-size: 15px\">\nDołącz do mnie na uroczej włoskiej kolacji w Trattorii del Parche.<br>\nHotel Seasons.<br>\n20:00, wieczór 10 września.<br>\nŻadnych pytań. Nie spóźnij się. Ubierz się elegancko.<br>\nBędzie warto.\n</span>\n:::\n<br>\n<left>Wiadomość nie zawiera żadnych wskazówek co do nadawcy, ale to tylko potęguje narastające poczucie tajemniczości. Odkąd w zeszłym roku rezydencja rodziny Varellich została przekształcona w Hotel Seasons, szybko stała się diamentem wśród najwspanialszych hoteli Massachusetts. Jeśli twój tajemniczy gospodarz wybrał ten wytworny hotel na wasze spotkanie, z pewnością czeka cię naprawdę urzekający wieczór.\n\nDziś jest 9 września. Masz akurat tyle czasu, żeby się naszykować.\n:::\n:::right\nPrzejdź do **Scenariusza I: Koniec sezonu.**\n:::\n<br>\n:::image-fade-block 100% 542px center \n./images/quentin2.jpg\n:::\n\n<div style=\"break-after: column;\"></div>\n\n## Scenariusz I: Koniec sezonu\n:::story\n***Wprowadzenie 1:*** Piętnaście lat temu słynny włoski architekt signor Elio Varelli przybył do Arkham z zamiarem wzniesienia pałacowej posiadłości, w której mógłby przeżyć swoje schyłkowe lata. Kiedy Varelli niespodziewanie zmarł wkrótce po ukończeniu rezydencji, jej ostentacyjny przepych niemal natychmiast popadł w ruinę. To, co miało być mistrzowską posiadłością autorstwa jednego z najlepszych architektów Europy, bardzo szybko stało się kolosalnym, pochylonym szkaradzieństwem na szczycie French Hill.\n\nOdrodzona w tym roku jako Hotel Seasons posiadłość serdecznie zaprasza teraz podróżnych z całego wschodniego wybrzeża, obiecując luksus nie do porównania. Kiedy wchodzisz do hotelowego holu i chłoniesz wzrokiem luksusowe odcienie jego czerwono-złotego wystroju, przekonujesz się, że przybytek bardzo przypomina pałac, jakim Varelli zawsze zamierzał go uczynić. Hotelowy konsjerż sprawnie sprawdza twoją rezerwację i uprzejmie proponuje, że zaprowadzi cię do restauracji na parterze, Trattorii del Parche. Nie mówi nic o tożsamości tajemniczej osoby, z którą masz zjeść kolację, i jedynie zachęca cię do obejrzenia występu, dopóki ta osoba się nie ujawni.\n\nWewnątrz restauracja tętni życiem. Na pobliskiej scenie trupa taneczna wykonuje piruety; to pełen gracji występ dla publiczności, która wydaje się znacznie bardziej zainteresowana własnym jedzeniem. W atmosferze dominuje gwar rozmów, z których najgłośniejsze dobiegają od hałaśliwej grupy gości siedzących nieopodal.\n\nDziesięciu gości o grubo ciosanych twarzach tłoczy się wokół pobliskiego stołu, podnosząc głos, gdy po pijanemu próbują się nawzajem przelicytować. U szczytu stołu siedzi starsza para, elegancko ubrana -- lecz wyraźnie pijana. Jesteś w Arkham wystarczająco długo, by rozpoznać gang O'Bannionów, jak tylko go zobaczysz.\n:::\n\n<br>\n\n:::standalone\n<br>\nJeśli którykolwiek badacz w kampanii ma cechę ***Przestępca, Detektyw, Policja*** lub ***Reporter***, wybierz jednego z tych graczy, który przeczyta na głos poniższy fragment. W przeciwnym razie przejdź do **Wprowadzenia 2.**\n\n*Starszy mężczyzna u szczytu stołu nie jest ci obcy. Declan O'Doyle to egzekutor gangu O'Bannionów, znany ze swojej skuteczności i bezwzględności. Od miesięcy słyszysz plotki o rozłamie między nim a Naomi O'Bannion, faktyczną przywódczynią gangu, ale z twojego punktu widzenia Declan wygląda, jakby miał się całkiem dobrze. Nie rozpoznajesz jego towarzyszki, starszej kobiety u jego boku, która roztacza aurę cichej powagi. Sposób, w jaki się prezentuje, sugeruje, że jest pod każdym względem równie groźna jak Declan.*\n\n- Rozpoczynasz ten scenariusz z 1<investigator> wskazówek z puli żetonów.\n:::\n:::right\nPrzejdź do **Wprowadzenia 2.**\n:::\n\n:::story\n***Wprowadzenie 2:*** Zanim zdążysz dalej pociągnąć ten wątek, do twojego stolika pospiesznie podchodzi kierownik sali, by z wielkim zamieszaniem przyjąć zamówienie na napoje. Kiedy w końcu się oddala, wreszcie możesz rozsiąść się wygodnie na swoim miejscu.\n\nUświadamiasz sobie, że jesteś trochę zdenerwowany. Oczekiwanie na przybycie tajemniczej osoby, z którą masz zjeść kolację, narasta z każdą chwilą i trudno nie zastanawiać się, jakie emocje przyniesie ci reszta wieczoru.\n:::\n:::right\nPrzejdź do **Przygotowania.**\n:::\n\n<img1 src = \"{./images/guide/test.png}\" style = \"position: fixed; height: 50%; width: auto; margin-top: -530px; margin-left: -50px\">\n\n",
+                    "markdown": "# Prolog\n<div style=\"margin-top: 7px\"></div>\n:::story\n***Prolog:*** Znajdujesz kopertę umieszczoną strategicznie na wierzchu twojego codziennego bałaganu. Ktoś najwyraźniej chciał, żeby wpadła ci w ręce. Nie było szans, że nie zauważysz jej w codziennej rutynie; nie było szans, że zignorujesz coś tak niezwykłego.\n\nObracasz tę niewielką rzecz w dłoni, wyczuwając w palcach jej ciężar. Wciąż nie rozwiązałeś zagadki, kto mógł ci ją zostawić, ale delikatna mieszanka dymu z drewna i lawendy, którą pachnie papier, mocno podsyca twoją ciekawość. Z nutą ekscytacji łamiesz niepozorną woskową pieczęć koperty<br>i zaczynasz czytać zaadresowaną do ciebie odręczną wiadomość, która znajduje się w środku.\n<br><br>\n:::center\n<span style=\"font-family: 'allura'; font-size: 14px\">\nDołącz do mnie na uroczej włoskiej kolacji w Trattorii del Parche.<br>\nHotel Seasons.<br>\n20:00, wieczór 10 września.<br>\nŻadnych pytań. Nie spóźnij się. Ubierz się elegancko.<br>\nBędzie warto.\n</span>\n:::\n<br>\n<left>Wiadomość nie zawiera żadnych wskazówek co do nadawcy, ale to tylko potęguje narastające poczucie tajemniczości. Odkąd w zeszłym roku rezydencja rodziny Varellich została przekształcona w Hotel Seasons, szybko stała się diamentem wśród najwspanialszych hoteli Massachusetts. Jeśli twój tajemniczy gospodarz wybrał ten wytworny hotel na wasze spotkanie,<br>z pewnością czeka cię naprawdę urzekający wieczór.\n\nDziś jest 9 września. Masz akurat tyle czasu, żeby się naszykować.\n:::\n:::right\nPrzejdź do **Scenariusza I: Koniec sezonu.**\n:::\n<br>\n:::image-fade-block 100% 562px center \n./images/quentin2.jpg\n:::\n\n<div style=\"break-after: column;\"></div>\n\n## Scenariusz I: Koniec sezonu\n:::story\n***Wprowadzenie 1:*** Piętnaście lat temu słynny włoski architekt signor Elio Varelli przybył do Arkham z zamiarem wzniesienia pałacowej posiadłości,<br>w której mógłby przeżyć swoje schyłkowe lata. Kiedy Varelli niespodziewanie zmarł wkrótce po ukończeniu rezydencji, jej ostentacyjny przepych niemal natychmiast popadł w ruinę. To, co miało być mistrzowską posiadłością autorstwa jednego z najlepszych architektów Europy, bardzo szybko stało się kolosalnym, pochylonym szkaradzieństwem na szczycie French Hill.\n\nOdrodzona w tym roku jako Hotel Seasons posiadłość serdecznie zaprasza teraz podróżnych z całego wschodniego wybrzeża, obiecując luksus nie do porównania. Kiedy wchodzisz do hotelowego holu i chłoniesz wzrokiem luksusowe odcienie jego czerwono-złotego wystroju, przekonujesz się, że przybytek bardzo przypomina pałac, jakim Varelli zawsze zamierzał go uczynić. Hotelowy konsjerż sprawnie sprawdza twoją rezerwację i uprzejmie proponuje, że zaprowadzi cię do restauracji na parterze, Trattorii del Parche. Nie mówi nic o tożsamości tajemniczej osoby, z którą masz zjeść kolację,<br>i jedynie zachęca cię do obejrzenia występu, dopóki ta osoba się nie ujawni.\n\nWewnątrz restauracja tętni życiem. Na pobliskiej scenie trupa taneczna wykonuje piruety; to pełen gracji występ dla publiczności, która wydaje się znacznie bardziej zainteresowana własnym jedzeniem. W atmosferze dominuje gwar rozmów, z których najgłośniejsze dobiegają od hałaśliwej grupy gości siedzących nieopodal.\n\nDziesięciu gości o grubo ciosanych twarzach tłoczy się wokół pobliskiego stołu, podnosząc głos, gdy po pijanemu próbują się nawzajem przelicytować. U szczytu stołu siedzi starsza para, elegancko ubrana -- lecz wyraźnie pijana. Jesteś w Arkham wystarczająco długo, by rozpoznać gang O'Bannionów, jak tylko go zobaczysz.\n:::\n\n<br>\n\n:::standalone\n<br>\nJeśli którykolwiek badacz w kampanii ma cechę ***Przestępca, Detektyw, Policja*** lub ***Reporter***, wybierz jednego z tych graczy, który przeczyta na głos poniższy fragment. W przeciwnym razie przejdź do **Wprowadzenia 2.**\n\n*Starszy mężczyzna u szczytu stołu nie jest ci obcy. Declan O'Doyle to egzekutor gangu O'Bannionów, znany ze swojej skuteczności <br>i bezwzględności. Od miesięcy słyszysz plotki o rozłamie między nim a Naomi O'Bannion, faktyczną przywódczynią gangu, ale z twojego punktu widzenia Declan wygląda, jakby miał się całkiem dobrze. Nie rozpoznajesz jego towarzyszki, starszej kobiety u jego boku, która roztacza aurę cichej powagi. Sposób, w jaki się prezentuje, sugeruje, że jest pod każdym względem równie groźna jak Declan.*\n\n- Rozpoczynasz ten scenariusz z 1<investigator> wskazówek z puli żetonów.\n:::\n:::right\nPrzejdź do **Wprowadzenia 2.**\n:::\n\n:::story\n***Wprowadzenie 2:*** Zanim zdążysz dalej pociągnąć ten wątek, do twojego stolika pospiesznie podchodzi kierownik sali, by z wielkim zamieszaniem przyjąć zamówienie na napoje. Kiedy w końcu się oddala, wreszcie możesz rozsiąść się wygodnie na swoim miejscu.\n\nUświadamiasz sobie, że jesteś trochę zdenerwowany. Oczekiwanie na przybycie tajemniczej osoby, z którą masz zjeść kolację, narasta z każdą chwilą i trudno nie zastanawiać się, jakie emocje przyniesie ci reszta wieczoru.\n:::\n:::right\nPrzejdź do **Przygotowania.**\n:::\n\n<img1 src = \"{./images/guide/test.png}\" style = \"position: fixed; height: 50%; width: auto; margin-top: -530px; margin-left: -50px\">\n\n",
                     "type": "prelude"
                 },
                 {
                     "name": "Scenariusz I: Koniec sezonu",
                     "id": "2cfc3253",
                     "encounter_set_id": "9c36b3a2-8b30-4ea3-ab6d-f3dd650902bb",
-                    "markdown": "### Przygotowanie\n<div style=\"margin-top: 7px\"></div>\n\n- Zbierz wszystkie karty z następujących zestawów spotkań: *[encounter:9c36b3a2-8b30-4ea3-ab6d-f3dd650902bb:name]*, *[encounter:d71f82f2-188a-4063-bb3f-f3d4b49e397c:name]*, *[encounter:7b09e744-9427-4d98-9894-e72519765898:name]*, *[encounter:dd3995fe-8ab6-42d0-8863-3d23d4ff9ab6:name]* oraz *[encounter:476d14fd-504e-4386-b25b-9f76f7fc6e39:name].* Te zestawy oznaczone są następującymi symbolami:\n\n:::center\n[encounter:9c36b3a2-8b30-4ea3-ab6d-f3dd650902bb:icon]\n[encounter:d71f82f2-188a-4063-bb3f-f3d4b49e397c:icon]\n[encounter:7b09e744-9427-4d98-9894-e72519765898:icon]\n[encounter:dd3995fe-8ab6-42d0-8863-3d23d4ff9ab6:icon]\n[encounter:476d14fd-504e-4386-b25b-9f76f7fc6e39:icon]\n:::\n\n- Odłóż zestaw spotkań *Inferno* na bok, poza grę.\n\n- Umieść w grze dwustronną lokalizację [card:1ca571d7-bb7d-48be-b652-432e666594ea:name], stroną **La Dolce Vita** do góry.\n:::indent\n:::bullet\n- Każdy badacz rozpoczyna grę w Trattorii del Parche.\n:::\n:::\n- Odłóż na bok, poza grę, następujące lokalizacje: [card:bd9d91b2-9925-4a1a-9b90-467cef091006:name], [card:cbdca08d-bf1a-4143-aec5-7dfdd396dbe6:name], [card:3fa8e3e6-9f5d-4f74-97db-6c8c5d888e63:name] i [card:d3dd97d9-7581-43f1-bb40-f3010b122a73:name].\n\n- Losowo usuń z gry 1 kopię każdej z następujących lokalizacji: [card:206baf57-4bf0-47f7-b553-87700fa3052b:name], [card:aa6f8165-6de5-4877-a8fd-03ccf972fd19:name], [card:8ad4ec63-4f3a-400d-a2ed-6f74b6f60962:name], [card:2383e570-972c-43a8-a74e-11eb4c2a7236:name], [card:dd4fc51f-0d06-4391-acf0-223d3251bc13:name], [card:0f8677b4-c3c0-4d84-84d4-5306ebdd1901:name], [card:d9b551b3-860e-4634-8cb5-6328f52bcc7c:name], [card:6cc170da-36c8-4427-a1f9-cbeec1e0b6b7:name] oraz [card:6febebec-ca2d-4c2e-bc7b-f654371bb288:name]. Każdą pozostałą lokalizację odłóż na bok, poza grę.\n\n- Odłóż na bok, poza grę, wroga [card:f5457391-16d0-4811-834f-fa4facf69311:name].\n\n- Przygotuj talie aktów i tajemnic.\n\n- Potasuj pozostałe karty spotkań w celu utworzenia talii spotkań.\n\n- Gracze są teraz gotowi do rozpoczęcia gry.\n\n<br>\n\n### Lokalizacje w Hotelu Seasons\n<div style = \"margin-top: 10px\"></div>\n- Podczas wędrówki przez Hotel Seasons badacze będą proszeni zarówno o umieszczenie lokalizacji w grze, jak i o odłożenie ich na bok, poza grę. Lokalizacja odłożona w ten sposób może wrócić do gry, jeśli nakaże to efekt innej karty, **chyba że została usunięta z gry lub umieszczona w puli zwycięstwa.**\n\n- Jeśli zostaniesz poproszony o usunięcie lokalizacji z gry lub umieszczenie jej w puli zwycięstwa, nie może ona w żadnych okolicznościach wrócić do gry. Jeśli efekt karty nakazuje umieścić w grze kartę, która została usunięta z gry, **zignoruj każdy tekst odnoszący się do tej konkretnej lokalizacji i rozpatrz resztę polecenia możliwie jak najdokładniej.**\n\n- Kiedy podczas rozgrywania scenariusza *Koniec sezonu* lokalizacja zostaje odłożona na bok, poza grę, odrzuć wszystkie dołączone do niej karty oraz znajdujące się na niej wskazówki. Przenieś wszystkich wrogów znajdujących się w tej lokalizacji do **odkrytej lokalizacji w grze, która znajduje się najdalej od wszystkich badaczy, chyba że wskazano inaczej.**\n<br><br><br>\n\n:::standalone\n## Tryb samodzielnej rozgrywki\nJeśli gracze zdecydowali się na tryb samodzielnej rozgrywki<br>i nie chcą odnosić się do żadnych innych elementów przygotowania / zakończenia, podczas przygotowywania<br>i rozgrywania tego scenariusza mogą zastosować poniższe informacje:\n\n- Worek chaosu należy przygotować z następujących żetonów:<br>\n+1, 0, –1, –1, –2, –2, –2, –3, –3, –4, <skull>, <skull>, <tablet>, <cultist>, <elder_sign>, <auto_fail>.\n:::\n\n:::image-fade-column 100% 1020px center\n./images/astor alexander2.jpg\n:::\n\n:::image-fade-bottom 100% 71mm center\n./images/hayo-koekkoek-hc-lobby-c.jpg\n:::\n\n:::resolution\n## NIE CZYTAJCIE<br><div style=\"font-size:17px;\">tego fragmentu przed zakończeniem scenariusza\n<div style=\"margin-top: 5px\"></div>\n**Nie udało się osiągnąć żadnego zakończenia (każdy badacz został pokonany):** <i>Dysonansowe odgłosy strzałów i krzyków przytłaczają twoje zmysły. W jednej, straszliwej chwili, gdy próbujesz uciec, trafiasz w sam środek krzyżowego ognia. Zabłąkana kula trafia cię w ramię. Nagły przeszywający ból jest niemal nie do zniesienia, ale zaciskasz zęby i brniesz dalej, aż w przypływie geniuszu -- albo czystej desperacji -- wskakujesz do schowka gospodarczego, zapierasz się o drzwi i zaczynasz uciskać ranę porzuconą ścierką do naczyń. Szmatą niewiele zdziałasz, by zatamować krwawienie, ale ulga, jaką czujesz, uciekłszy napastnikom, całkiem nieźle zastępuje znieczulenie.\n\nKilka godzin później służby znajdują cię właśnie w tym schowku -- zdezorientowanego, cierpiącego i zalanego własną krwią. Ostrożnie układają cię na noszach i szybko przewożą w bezpieczne mury Szpitala św. Marii, gdzie wprawne ręce opatrują twoje rany. Co do wydarzeń tamtej nocy -- twojego miejsca w pierwszym rzędzie podczas zasadzki rywalizującego gangu na O'Bannionów, zagadkowej osoby, która zwabiła cię, abyś był świadkiem tej krwawej sceny, i zawiłej zagadki twojego własnego pecha -- twoje wspomnienia są mgliste, a cała historia może na zawsze pozostać poza twoim zasięgiem. Ale żyjesz i jesteś w jednym kawałku. To musi się liczyć.</i>\n\n- Każdy badacz otrzymuje 1 punkt traumy fizycznej.\n- Zanotuj w Dzienniku kampanii, że <i>zostałeś postrzelony w Hotelu Seasons.</i>\n- Przejdź do **Zakończenia 2.**\n\n**Zakończenie 1:** <i>Miasto Arkham nie musiało dotąd zmagać się z przestępczością na taką skalę jak pobliski Boston, ale z pewnością nie jest mu obca przemoc gangów. W innych okolicznościach atak rywalizującego syndykatu na towarzystwo O'Bannionów byłby podręcznikową tragedią -- wielką szkodą, ale wciąż mieszczącą się w granicach prawdopodobieństwa. Kiedy jednak twój wieczór zbacza w stronę dziwaczności, a pozbawione oczu zwłoki Declana O'Doyle'a zaczynają nieustępliwie wlec się za tobą w pościgu, musisz przyznać, że ten wieczór zdecydowanie nie jest zwyczajny. Gdy już stajesz na nogi, udaje ci się uciec, utykając, hotelowym podjazdem w chwili, gdy odległe wycie syren wreszcie zapowiada spóźnione przybycie policji z Arkham. Przypływ adrenaliny, który napędzał twoją ucieczkę, w końcu zanika i padasz na kolana akurat wtedy, gdy funkcjonariuszom udaje wygramolić się z radiowozów.</i>\n\n<div style=\"break-after: column;\"></div>\n\n<i>Jesteś wyczerpany i zakrwawiony, a policja szybko przekonuje się, że nie jesteś w stanie odpowiedzieć na jej liczne pytania. Natychmiast kładą cię na noszach i odwożą karetką do Szpitala św. Marii. Wszelkie odpowiedzi, które miały wyjaśnić niepokojący obrót, jaki przybrał twój wieczór, będą musiały poczekać.</i>\n\n\n- Zanotuj w Dzienniku kampanii, że <i>uciekłeś z Hotelu Seasons.</i>\n\n- Przejdź do **Zakończenia 2.**\n\n**Zakończenie 2:** <i>Przez następny tydzień jesteś zmuszony dochodzić do siebie na szpitalnym łóżku. Dzięki wyczerpującym relacjom Dziennika Arkham i nieprzyjemnemu przesłuchaniu przez dwóch detektywów z policji w Arkham zaczynasz składać w całość łamigłówkę tego, co naprawdę wydarzyło się tamtej nocy. Hotel Seasons leży teraz w gruzach, strawiony przez płomienie, za które Dziennik Arkham najwyraźniej bez oporów obwinia wadliwą instalację elektryczną. Jednak prawdziwym sednem gazetowych relacji jest szalejąca wojna o wpływy między bostońskim Syndykatem Włoskim a gangiem O'Bannionów, która ogarnęła miasto. Wygląda na to, że Declan O'Doyle, starzec w centrum wydarzeń tamtej nocy, od jakiegoś czasu zabiegał o względy syndykatu za plecami O'Bannionów. Jego bardzo publiczna śmierć w Hotelu Seasons była głośnym i wyraźnym sygnałem dla Naomi i jej ludzi: Włosi nie przepadają za zdrajcami, a interesy między obiema grupami dobiegły końca. Ich nowy cel? Raz na zawsze zgnieść irlandzki gang i wyrwać mu z rąk kontrolę nad półświatkiem Arkham. Policja w Arkham wezwała posiłki z Bostonu, ale dopóki nie dotrą, wojna gangów szybko nie osłabnie.\n\nWciąż nie wiesz, dlaczego zostałeś wezwany tamtego wieczoru do Trattorii del Parche ani kim jest osoba, której zaproszenie zapewniło ci miejsce w pierwszym rzędzie podczas tej rzezi. Dopiero gdy masz zostać wypisany ze szpitala, okazuje się, że ktoś zostawił coś dla ciebie w szpitalnej recepcji. Tym razem jest pewien haczyk: czekają na ciebie dwie wiadomości i każda z nich rzekomo pochodzi od tajemniczej osoby, która cię zaprosiła.</i>\n\n- Każdy badacz zdobywa punkty doświadczenia w liczbie równej łącznej wartości **Zwycięstwo X** wszystkich kart w puli zwycięstwa.\n\n- Czas spędzony na rekonwalescencji w Szpitalu św. Marii pozwolił ci wylizać rany. Każdy badacz może zdecydować się wyleczyć 1 punkt traumy psychicznej lub fizycznej. Każdy badacz, który to zrobi, musi przeszukać kolekcję kart w poszukiwaniu losowego podstawowego osłabienia z cechą <t>Skaza</t> lub <t>Uraz</t> i dodać je do swojej talii. Ta karta nie wlicza się do limitu kart w talii danego badacza.\n\n- Przejdź do **Antraktu: Dwie wiadomości.**\n:::",
+                    "markdown": "### Przygotowanie\n<div style=\"margin-top: 7px\"></div>\n\n- Zbierz wszystkie karty z następujących zestawów spotkań: *[encounter:9c36b3a2-8b30-4ea3-ab6d-f3dd650902bb:name]*, *[encounter:d71f82f2-188a-4063-bb3f-f3d4b49e397c:name]*, *[encounter:7b09e744-9427-4d98-9894-e72519765898:name]*, *[encounter:dd3995fe-8ab6-42d0-8863-3d23d4ff9ab6:name]* oraz *[encounter:476d14fd-504e-4386-b25b-9f76f7fc6e39:name].* Te zestawy oznaczone są następującymi symbolami:\n\n:::center\n[encounter:9c36b3a2-8b30-4ea3-ab6d-f3dd650902bb:icon]\n[encounter:d71f82f2-188a-4063-bb3f-f3d4b49e397c:icon]\n[encounter:7b09e744-9427-4d98-9894-e72519765898:icon]\n[encounter:dd3995fe-8ab6-42d0-8863-3d23d4ff9ab6:icon]\n[encounter:476d14fd-504e-4386-b25b-9f76f7fc6e39:icon]\n:::\n\n- Odłóż zestaw spotkań *Inferno* na bok, poza grę.\n\n- Umieść w grze dwustronną lokalizację [card:1ca571d7-bb7d-48be-b652-432e666594ea:name], stroną<br>**La Dolce Vita** do góry.\n:::indent\n:::bullet\n- Każdy badacz rozpoczyna grę w Trattorii del Parche.\n:::\n:::\n- Odłóż na bok, poza grę, następujące lokalizacje: [card:bd9d91b2-9925-4a1a-9b90-467cef091006:name], [card:cbdca08d-bf1a-4143-aec5-7dfdd396dbe6:name], [card:3fa8e3e6-9f5d-4f74-97db-6c8c5d888e63:name] i [card:d3dd97d9-7581-43f1-bb40-f3010b122a73:name].\n\n- Losowo usuń z gry 1 kopię każdej z następujących lokalizacji:<br>[card:206baf57-4bf0-47f7-b553-87700fa3052b:name], [card:aa6f8165-6de5-4877-a8fd-03ccf972fd19:name], [card:8ad4ec63-4f3a-400d-a2ed-6f74b6f60962:name], [card:2383e570-972c-43a8-a74e-11eb4c2a7236:name], [card:dd4fc51f-0d06-4391-acf0-223d3251bc13:name], [card:0f8677b4-c3c0-4d84-84d4-5306ebdd1901:name], [card:d9b551b3-860e-4634-8cb5-6328f52bcc7c:name], [card:6cc170da-36c8-4427-a1f9-cbeec1e0b6b7:name] oraz [card:6febebec-ca2d-4c2e-bc7b-f654371bb288:name]. Każdą pozostałą lokalizację odłóż na bok, poza grę.\n\n- Odłóż na bok, poza grę, wroga [card:f5457391-16d0-4811-834f-fa4facf69311:name].\n\n- Przygotuj talie aktów i tajemnic.\n\n- Potasuj pozostałe karty spotkań w celu utworzenia talii spotkań.\n\n- Gracze są teraz gotowi do rozpoczęcia gry.\n\n<br>\n\n### Lokalizacje w Hotelu Seasons\n<div style = \"margin-top: 10px\"></div>\n- Podczas wędrówki przez Hotel Seasons badacze będą proszeni zarówno o umieszczenie lokalizacji w grze, jak i o odłożenie ich na bok, poza grę. Lokalizacja odłożona w ten sposób może wrócić do gry, jeśli nakaże to efekt innej karty, **chyba że została usunięta z gry lub umieszczona w puli zwycięstwa.**\n\n- Jeśli zostaniesz poproszony o usunięcie lokalizacji z gry lub umieszczenie jej w puli zwycięstwa, nie może ona w żadnych okolicznościach wrócić do gry. Jeśli efekt karty nakazuje umieścić<br>w grze kartę, która została usunięta z gry, **zignoruj każdy tekst odnoszący się do tej konkretnej lokalizacji i rozpatrz resztę polecenia możliwie jak najdokładniej.**\n\n- Kiedy podczas rozgrywania scenariusza *Koniec sezonu* lokalizacja zostaje odłożona na bok, poza grę, odrzuć wszystkie dołączone do niej karty oraz znajdujące się na niej wskazówki. Przenieś wszystkich wrogów znajdujących się w tej lokalizacji do **odkrytej lokalizacji<br>w grze, która znajduje się najdalej od wszystkich badaczy, chyba że wskazano inaczej.**\n<br><br><br>\n\n:::standalone\n## Tryb samodzielnej rozgrywki\nJeśli gracze zdecydowali się na tryb samodzielnej rozgrywki<br>i nie chcą odnosić się do żadnych innych elementów przygotowania / zakończenia, podczas przygotowywania<br>i rozgrywania tego scenariusza mogą zastosować poniższe informacje:\n\n- Worek chaosu należy przygotować z następujących żetonów:<br>\n+1, 0, –1, –1, –2, –2, –2, –3, –3, –4, <skull>, <skull>, <tablet>, <cultist>, <elder_sign>, <auto_fail>.\n:::\n\n:::image-fade-column 100% 1020px center\n./images/astor alexander2.jpg\n:::\n\n:::image-fade-bottom 100% 79mm center\n./images/hayo-koekkoek-hc-lobby-c.jpg\n:::\n\n:::resolution\n## NIE CZYTAJCIE<br><div style=\"font-size:17px;\">tego fragmentu przed zakończeniem scenariusza\n<div style=\"margin-top: 5px\"></div>\n**Nie udało się osiągnąć żadnego zakończenia (każdy badacz został pokonany):** <i>Dysonansowe odgłosy strzałów i krzyków przytłaczają twoje zmysły. W jednej, straszliwej chwili, gdy próbujesz uciec, trafiasz w sam środek krzyżowego ognia. Zabłąkana kula trafia cię w ramię. Nagły przeszywający ból jest niemal nie do zniesienia, ale zaciskasz zęby i brniesz dalej, aż w przypływie geniuszu -- albo czystej desperacji -- wskakujesz do schowka gospodarczego, zapierasz się o drzwi i zaczynasz uciskać ranę porzuconą ścierką do naczyń. Szmatą niewiele zdziałasz, by zatamować krwawienie, ale ulga, jaką czujesz, uciekłszy napastnikom, całkiem nieźle zastępuje znieczulenie.\n\nKilka godzin później służby znajdują cię właśnie w tym schowku -- zdezorientowanego, cierpiącego i zalanego własną krwią. Ostrożnie układają cię na noszach i szybko przewożą w bezpieczne mury Szpitala św. Marii, gdzie wprawne ręce opatrują twoje rany. Co do wydarzeń tamtej nocy -- twojego miejsca w pierwszym rzędzie podczas zasadzki rywalizującego gangu na O'Bannionów, zagadkowej osoby, która zwabiła cię, abyś był świadkiem tej krwawej sceny, i zawiłej zagadki twojego własnego pecha -- twoje wspomnienia są mgliste, a cała historia może na zawsze pozostać poza twoim zasięgiem. Ale żyjesz i jesteś w jednym kawałku. To musi się liczyć.</i>\n\n- Każdy badacz otrzymuje 1 punkt traumy fizycznej.\n- Zanotuj w Dzienniku kampanii, że <i>zostałeś postrzelony<br>w Hotelu Seasons.</i>\n- Przejdź do **Zakończenia 2.**\n\n**Zakończenie 1:** <i>Miasto Arkham nie musiało dotąd zmagać się z przestępczością na taką skalę jak pobliski Boston, ale z pewnością nie jest mu obca przemoc gangów. W innych okolicznościach atak rywalizującego syndykatu na towarzystwo O'Bannionów byłby podręcznikową tragedią -- wielką szkodą, ale wciąż mieszczącą się w granicach prawdopodobieństwa. Kiedy jednak twój wieczór zbacza w stronę dziwaczności, a pozbawione oczu zwłoki Declana O'Doyle'a zaczynają nieustępliwie wlec się za tobą w pościgu, musisz przyznać, że ten wieczór zdecydowanie nie jest zwyczajny. Gdy już stajesz na nogi, udaje ci się uciec, utykając, hotelowym podjazdem w chwili, gdy odległe wycie syren wreszcie zapowiada spóźnione przybycie policji z Arkham. Przypływ adrenaliny, który napędzał twoją ucieczkę, w końcu zanika i padasz na kolana akurat wtedy, gdy funkcjonariuszom udaje wygramolić się z radiowozów.</i>\n\n<div style=\"break-after: column;\"></div>\n\n<i>Jesteś wyczerpany i zakrwawiony, a policja szybko przekonuje się, że nie jesteś w stanie odpowiedzieć na jej liczne pytania. Natychmiast kładą cię na noszach i odwożą karetką do Szpitala św. Marii. Wszelkie odpowiedzi, które miały wyjaśnić niepokojący obrót, jaki przybrał twój wieczór, będą musiały poczekać.</i>\n\n\n- Zanotuj w Dzienniku kampanii, że <i>uciekłeś z Hotelu Seasons.</i>\n\n- Przejdź do **Zakończenia 2.**\n\n**Zakończenie 2:** <i>Przez następny tydzień jesteś zmuszony dochodzić do siebie na szpitalnym łóżku. Dzięki wyczerpującym relacjom Dziennika Arkham i nieprzyjemnemu przesłuchaniu przez dwóch detektywów z policji w Arkham zaczynasz składać w całość łamigłówkę tego, co naprawdę wydarzyło się tamtej nocy. Hotel Seasons leży teraz w gruzach, strawiony przez płomienie, za które Dziennik Arkham najwyraźniej bez oporów obwinia wadliwą instalację elektryczną. Jednak prawdziwym sednem gazetowych relacji jest szalejąca wojna o wpływy między bostońskim Syndykatem Włoskim a gangiem O'Bannionów, która ogarnęła miasto. Wygląda na to, że Declan O'Doyle, starzec w centrum wydarzeń tamtej nocy, od jakiegoś czasu zabiegał o względy syndykatu za plecami O'Bannionów. Jego bardzo publiczna śmierć w Hotelu Seasons była głośnym i wyraźnym sygnałem dla Naomi i jej ludzi: Włosi nie przepadają za zdrajcami, a interesy między obiema grupami dobiegły końca. Ich nowy cel? Raz na zawsze zgnieść irlandzki gang i wyrwać mu z rąk kontrolę nad półświatkiem Arkham. Policja w Arkham wezwała posiłki z Bostonu, ale dopóki nie dotrą, wojna gangów szybko nie osłabnie.\n\nWciąż nie wiesz, dlaczego zostałeś wezwany tamtego wieczoru do Trattorii del Parche ani kim jest osoba, której zaproszenie zapewniło ci miejsce w pierwszym rzędzie podczas tej rzezi. Dopiero gdy masz zostać wypisany ze szpitala, okazuje się, że ktoś zostawił coś dla ciebie w szpitalnej recepcji. Tym razem jest pewien haczyk: czekają na ciebie dwie wiadomości i każda z nich rzekomo pochodzi od tajemniczej osoby, która cię zaprosiła.</i>\n\n- Każdy badacz zdobywa punkty doświadczenia w liczbie równej łącznej wartości **Zwycięstwo X** wszystkich kart<br>w puli zwycięstwa.\n\n- Czas spędzony na rekonwalescencji w Szpitalu św. Marii pozwolił ci wylizać rany. Każdy badacz może zdecydować się wyleczyć 1 punkt traumy psychicznej lub fizycznej. Każdy badacz, który to zrobi, musi przeszukać kolekcję kart w poszukiwaniu losowego podstawowego osłabienia z cechą <t>Skaza</t> lub <t>Uraz</t> i dodać je do swojej talii. Ta karta nie wlicza się do limitu kart w talii danego badacza.\n\n- Przejdź do **Antraktu I: Dwie wiadomości.**\n:::",
                     "type": "scenario"
                 },
                 {
-                    "name": "Interlude: Two Messages",
+                    "name": "Antrakt I: Dwie wiadomości",
                     "id": "38b1f922",
-                    "markdown": "## Interlude I: Two Messages\n\n**Interlude 1:***Your cab ride home is a silent affair. Though the two telegrams you hold in your hands both seem to know you were at the Trattoria del Parcae the night of the O'Bannion job, their tones couldn't be more different from one another. It's clear to you that at least one of them -- perhaps both of them -- can't be from your original benefactor.*\n\n- Read over the two telegrams in the boxes below, then proceed to **Interlude 2.**\n\n\n\n:::codex\n<div style=\"margin-top: 2px\"></div>\n**Telegram 1:** <i>The first message was sent only a day after events unfolded at the Hotel Seasons, written in an uneven hand that is markedly different from the delicate script your original invitation had been penned in. It reads:</i>\n\n:::center\n<i><span style=\"font-family: 'inkfree'; font-size: 12px\">\nStill more to discuss - the worst is yet to come.<br>\nMeet Sept 18, Cavalier Speakeasy - Southside.<br>\nHave the answers you need.<br>\nPassword: Tullamore.<br>\n-F.</i>\n</span>\n:::\n:::\n\n:::codex\n<div style=\"margin-top: 2px\"></div>\n**Telegram 2:** <i>The second message arrived several days into your stay at St. Mary's. It is professionally typed, and its postmark reveals that it was sent from Boston.</i>\n\n:::center\n<span style=\"font-family: 'hightowertext'; font-size: 10px\">\nRequest your presence at the Parker House Hotel in Boston on the<br>\nevening of Sept 18<br>\nPlease accept apologies for the continued mystery<br>\nImportance cannot be understated<br>\nHappy you made it out in one piece<br>\n- GG</span>\n:::\n:::\n\n<br>\n**Interlude 2:** <i>You mull the two messages over. Your curiosity demands answers, but there's no telling who or what is waiting for you at either destination. Either one of these telegrams could end up spelling trouble for you, and you'll only be able to choose one of them to attend. Hopefully, it'll be the right one.</i>\n\n- The Investigators must decide: (Choose one.)\n:::indent\n:::bullet\n- Decide to meet F. at the Cavalier Speakeasy in Arkham.<br>\nProceed to **The Cavalier 1.**\n\n- Decide to meet GG at the Parker House Hotel in Boston.<br>\nSkip to **Parker House 1.**\n:::\n:::\n<br>\n<img src = \"{./images/loic-muzy-couv-berlin.jpg}\" style = \"height: 200px\">\n\n<div style = \"break-after: column;\"></div>\n\n:::codex\n\n<div style=\"margin-top: 2px\"></div>\n**The Cavalier 1:** <i>It takes a bit of time to navigate through the dimly lit alley behind the Saltonstall Street Market before you find the door you need. After a gruff doorman accepts the password from F's message, you are finally welcomed into the Cavalier Speakeasy: a preferred haunt of the O'Bannion gang, tucked neatly away underneath the streets of Southside. There's a small crowd congregating near the bar, swaying to the somber tunes spun by the house jazz band, but the doorman points you to a small booth in the far corner of the room before you can consider joining them.\n\nIt takes no time for your contact to sidle up to the booth. The young man slides you a snifter of murky liquor onto the table before settling in across from you, a grim expression of frustration plain on his face. \"Hope finding the joint wasn't too much of a hassle,\" the man rasps, and it's then that you notice the ruddy bandages snaking around his neck. Realization hits you like a truck. Across from you sits the bartender from the Hotel Seasons, the one you last saw bleeding out behind the bar.</i>\n\n- Proceed to **The Cavalier 2.**\n:::\n\n[pagebreak]\n:::image-fade-block 100% 75mm center\n./images/karla ortiz.jpg\n:::\n\n\n\n:::codex\n<div style=\"margin-top: 2px\"></div>\n**The Cavalier 2:** <i>\"Finlay O'Doyle,\" he croaks, tipping his own glass back. His voice is understandably hoarse. \"Thanks for showing up.\" Finlay's name sticks out like a sore thumb in the conversation; one shared with Declan O'Doyle, the old man at the center of the Hotel Seasons massacre. \"Yeah, yeah. My granddad,\" he admits with distaste. \"I was his watchdog that night, in case things soured. If I'd known the kind of hell he was about to bring down on us with that Mafia cow, I'd have planted him in the ground myself.\"\n\n\"That lowlife broad's the heart of this whole mess.\" Finlay continues, refilling his now-empty glass from his own flask. \"Ana Giuliano. For a while, I thought she was just some wrinkled-up old good-time gal he picked up from Boston. If only I knew what they'd been scheming.\" Finlay hits the brakes for a moment, letting the weight of his words hang in the air. \"She's the reason granddad split from the crew, and the reason everything's gone down the drain ever since. Miss Naomi's had to pull up stakes and go into hiding, and I need your help finding her so we can stand a fighting chance.\"\n\nYou prod Finlay for answers. Why pull you into this mess in the first place? You'd never even met him before the night of the hit. He snorts into his glass. \"I wanted you to help me rat out my granddad and Giuliano, of course. In case you weren't aware, you have a rep around this town for fixing hard problems. That's what the dame who answered your phone told me when I gave you that first call -- that this was the sort of thing you dealt with all the time.\"\n\nYour gut twists into a tight knot. If Finlay's story is true, he **had** reached out to you before the Hotel Seasons massacre, but he couldn't be the one who wrote the mysterious invitation you received. Worse still, that means his message was intercepted by someone who had been inside your house. \"Now don't look so glum, pal,\" Finlay says, noticing the expression on your face. \"I've got a lead. With your help, we can wrap this up in two shakes. Whenever granddad called Giuliano into town, he'd hole her up in one of our joints. With a bit of luck, we can pick up her scent there. Then, bing, bang, boom: I take Giuliano for a long walk off a short pier, and you get a nice wad of cash. Sound good?\" He stretches a hand across the table, the first signs of a grin on his face. Perhaps this meeting didn't answer all of your questions, but maybe Finlay and his info can help you make some sense of all of this.\n\nYou take his hand and shake it.</i>\n\n- Record in your campaign log that <i>Finlay O'Doyle is assisting the investigation.</i>\n\n- Any one investigator may choose to add the Finlay O'Doyle: Faithful Watchdog story asset to their deck. It does not count toward their deck size.\n\n- Proceed to **Scenario II-A: Behind Closed Doors.**\n:::\n\n:::codex\n<div style=\"margin-top: 2px\"></div>\n**Parker House 1:** <i>The train ride from Arkham is mercifully uneventful. When you step onto the platform at North Station in the heart of Boston's downtown district, it's just a brisk stroll under the glare of neon lights and streetlamps before you arrive at the Parker House Hotel. Inside, the hotel is every bit a work of art as the Seasons, with polished marble floors and sophisticated French décor. You barely have enough time to give your name to the hotelier before you are intercepted by a tall, broad-shouldered man in a black fedora. \"Our guest of honor,\" he grunts. \"Come.\"\n\nThe man swiftly leads you to the hotel lounge before taking a post at the doorway, folding his arms menacingly. Inside, a glamorous young woman sits with her back turned to you, idly swirling her champagne in its glass with disaffected elegance as she watches the world outside the window pass by. She cuts a dazzling figure, an effect that is significantly diminished when she takes note of your arrival and opens her mouth to speak. \"Thank goodness,\" she says, with a nasal voice that could crack solid glass. \"You made it. Charmed, I'm sure.\"\n\nYou don't have much time for pleasantries, but Giada Giuliano -- \"Gigi\" to her friends -- insists on making small talk before she cuts to the chase. You suspect that she's nervous. \"We like to solve our problems in-house, capice?\" she sighs, sipping her champagne. \"We don't usually need to look outside the family if we got an issue, but this time...\" Gigi explains that she recently got hitched to her long-term boyfriend, but it's hard not to flinch when you hear her new husband's name. Mobster Jackie Giuliano is one of the most feared men in the Boston underground, and his name carries weight wherever it's printed. The implication hangs in the air, and you ask if she contacted you in hopes of being rescued from her new marriage. \"What, save me? From my big galoot? Nah,\" she laughs. \"I need you to save him.\"</i>\n- Proceed to **Parker House 2.**\n:::\n\n<br>\n\n\n:::image-fade-block 100% 135mm center\n./images/Untitled-1.jpg\n:::\n\n:::codex\n<div style = \"margin-top: 3px\"></div>\n**Parker House 2:** <i>As you settle into the plush seat across from Gigi, she pulls out a photograph from her clutch and slides it in front of you. You recognize the stately grand dame in the photo -- this was the woman holding court at the head of the O'Bannion party's table at the Hotel Seasons.\n\nThe woman in the photograph, explains Gigi, is Ana Giuliano -- her new mother-in-law. \"Six months ago, she showed up on our doorstep unannounced. Jackie was over the moon to see his good 'ol ma from the old country. Took all of five minutes for her to start acting like she ruled the damn joint, to start filling Jackie's head with ideas. Ideas like staking bigger claims and sending messages with bullets. Taking out the O'Bannions in Arkham would send a message to all our rivals that no one would be able to cross us and live to tell about it.\" You're forced to concede that wiping out the O'Bannions as a show of force has its own dark logic, though you're surprised that the reasoning behind the attack at the Hotel Seasons is so simple. \"Yeah, see, that's the thing,\" says Gigi, producing a second photograph from her purse. \"It sure ain't.\"\n\nThe second photograph in front of you is significantly older and faded, featuring a seaside portrait of a young boy with scabbed knees sitting next to a stern, older woman in a plain dress. \"Jackie showed this to me when we first got together, and I never forgot about it,\" she snarls. \"**That's** Jackie's mother, not whoever this fake is. That's why I need you, understand? Help me figure out how to stop this, how she's got him fooled, before she sends my baby down a one-way street.\"\n\nSide by side, the two women in the photographs look as different as night and day. If Gigi is telling the truth, there's no way that the women in each photo could be the same person. You lean in to ask how she got wind of you, why she invited you to the Hotel Seasons. \"My boys told me you're no greenhorn,\" she smirks. \"Haven't you been solving riddles like this for years? Truth is, I meant to flag you down sooner, but this is the first time I've put out a formal invitation.\" Gigi pauses to finish off the last of her champagne. \"We had to check the papers to see if you even made it through the hotel bloodbath alive. I didn't toss you into that mess, cross my heart.\" The revelation that Gigi isn't your elusive benefactor is, to say the least, disappointing. She catches the shift in your demeanor and cracks a grin that's equal parts charm and mischief. \"Hey, chin up, honey. I'm not about to toss you into another mess unprepared, neither. I know exactly where Ana's holed up, and my boys have paved the way for a smooth operation. Plus, we're talking compensation. Big, fat stacks. You get me?\"\n\nWhether or not Gigi is entirely trustworthy remains to be seen -- she is, after all, the wife of an underworld kingpin -- but the identity of Ana Giuliano may be the key to the mystery you're beginning to unravel. It couldn't hurt to dig a little deeper -- especially if the pay is right.</i>\n\n- Record in your campaign log that *Gigi Giuliano is assisting the investigation.*\n\n- Any one investigator may choose to add the Gigi Giuliano: Been Things, Seen Places story asset to their deck. It does not count toward their deck size.\n\n- Proceed to **Scenario II-B: Dancing with Death.**\n:::\n\n<div style = \"break-after: column;\"></div>\n\n## Scenario II-A: Behind Closed Doors\n\n**Behind Closed Doors I:** <i>The Three Conies is a weary-looking tenement building in the underbelly of lower Southside, a part of town kept squarely under the O'Bannions' thumb. Named for the recurring visual motif of tinner's rabbits that appears throughout its architecture, the six-story building still wears its scars from a terrible fire a decade ago. While repairs have been slow, many of its tenants have continued to eke out a comfortable living on its first and second floors for years with the assistance of its devoted landlady, Miss Lila Starett. You aren't surprised to spot the police loitering around the entrance, given the escalated tension between the O'Bannions and their rivals after the Hotel Seasons bloodbath -- but after overhearing a pair of officers discussing a series of grisly murders that took place in the building overnight, you quickly realize that their presence is anything but routine.</i>\n\n- Check your campaign log.\n:::indent\n:::bullet\n- If *Finlay O'Doyle is assisting the investigation*, skip to **Behind Closed Doors 2.**\n- If *Gigi Giuliano is assisting the investigation*, skip to **Behind Closed Doors 3.**\n:::\n:::\n\n**Behind Closed Doors 2:** <i>Finlay ushers you into the Three Conies through a maintenance entrance in a nearby alleyway, bypassing the police crowding the building's entryway. \"Easy does it,\" he whispers as he holds open the side door for you. \"Stick close and keep your head low. If anyone gets nosy, tell them you live here. Act like you own the joint.\"\n\nAs you slink through the dimly lit corridors, the shuffling sound of distant footsteps keeps time with your nerves. It sounds like the building's caretaker is performing her nightly rounds. If you're to find information on Madame Giuliano, you'll need to tread carefully to avoid rousing the tenants' suspicions -- and if she turns out to have had anything to do with the murders that took place here, you'll have your work cut out for you.</i>\n\n- Proceed to **Setup v.I.**\n\n\n<img src = \"{./images/julia-vasilyeva-tumblr-okrfkccd6j1smfguao1-1280.jpg}\" style = \"height: 500px; width: 320px\">\n\n",
+                    "markdown": "## Antrakt I: Dwie wiadomości\n\n**Antrakt 1:** *Powrót taksówką do domu upływa w milczeniu. Choć z obu telegramów, które trzymasz w dłoniach, wynika, że ich nadawcy wiedzą o twojej obecności w Trattorii del Parche w noc zamachu na O'Bannionów, ich ton nie mógłby się bardziej różnić. Jest dla ciebie jasne, że co najmniej jeden z nich -- a być może oba -- nie może pochodzić od osoby, która przysłała ci pierwsze zaproszenie.*\n\n- Przeczytaj oba telegramy w ramkach poniżej, a następnie przejdź do **Antraktu 2.**\n\n:::codex\n<div style=\"margin-top: 2px\"></div>\n**Telegram 1:** <i>Pierwszą wiadomość wysłano zaledwie dzień po wydarzeniach w Hotelu Seasons. Napisano ją nierównym pismem, wyraźnie innym niż delikatny charakter pisma, którym sporządzono twoje pierwsze zaproszenie. Brzmi ona:</i>\n\n:::center\n<i><span style=\"font-family: 'inkfree'; font-size: 12px\">\nJeszcze wiele do omówienia.<br>\nNajgorsze dopiero przed nami.<br>\nSpotkanie 18 wrz., melina Cavalier - Southside.<br>\nMam odpowiedzi, których potrzebujesz.<br>\nHasło: Tullamore.<br>\n-F.</span></i>\n:::\n:::\n\n:::codex\n<div style=\"margin-top: 2px\"></div>\n**Telegram 2:** <i>Druga wiadomość dotarła po kilku dniach twojego pobytu w Szpitalu św. Marii. Jest starannie napisana na maszynie, a stempel pocztowy wskazuje, że nadano ją w Bostonie.</i>\n\n:::center\n<span style=\"font-family: 'consul'; font-size: 11px\">\nProszę o twoją obecność w hotelu Parker House<br>\nw Bostonie wieczorem 18 września<br>\nProszę przyjąć przeprosiny za dalszą tajemniczość<br>\nWagi sprawy nie sposób przecenić<br>\nWielka ulga, że wyszedłeś z tego cało<br>\n- GG</span>\n:::\n:::\n\n<br>\n**Antrakt 2:** <i>Rozważasz obie wiadomości. Ciekawość domaga się odpowiedzi, ale nie sposób przewidzieć, kto lub co czeka na ciebie w którymkolwiek z tych miejsc. Każdy z tych telegramów może oznaczać dla ciebie kłopoty, a będziesz mógł udać się tylko na jedno z tych spotkań. Miejmy nadzieję, że wybierzesz właściwe.</i>\n\n- Badacze muszą zdecydować *(wybierz jedno)*:\n:::indent\n:::bullet\n- Postanawiasz spotkać się z F. w melinie Cavalier w Arkham.<br>\nPrzejdź do **Cavalier 1.**\n\n- Postanawiasz spotkać się z GG w Parker House w Bostonie.<br>\nPrzejdź do **Parker House 1.**\n:::\n:::\n<br>\n<img src = \"{./images/loic-muzy-couv-berlin.jpg}\" style = \"height: 200px\">\n\n<div style = \"break-after: column;\"></div>\n\n:::codex\n\n<div style=\"margin-top: 2px\"></div>\n**Cavalier 1:** <i>Przedarcie się przez słabo oświetlony zaułek za targiem przy Saltonstall Street zajmuje ci trochę czasu, zanim znajdujesz właściwe drzwi. Gdy burkliwy bramkarz przyjmuje hasło z wiadomości F., wreszcie zostajesz wpuszczony do meliny Cavalier: ulubionej spelunki gangu O'Bannionów, zgrabnie ukrytej wśród ulic Southside. Przy barze zebrała się niewielka grupka ludzi, kołyszących się w rytm posępnych melodii granych przez tutejszy zespół jazzowy, ale zanim zdążysz pomyśleć o dołączeniu do nich, bramkarz wskazuje ci niewielki boks w odległym kącie sali.\n\nTwój kontakt niemal od razu przysiada się do boksu. Młody mężczyzna przesuwa po stole w twoją stronę kieliszek mętnego trunku, po czym siada naprzeciwko ciebie, a na jego twarzy wyraźnie maluje się ponura frustracja. „Mam nadzieję, że znalezienie tej knajpy nie sprawiło ci zbyt wiele kłopotu” -- chrypi mężczyzna i dopiero wtedy zauważasz zaczerwienione bandaże owinięte wokół jego szyi. Prawda uderza cię jak rozpędzona ciężarówka. Naprzeciwko ciebie siedzi barman z Hotelu Seasons -- ten sam, którego ostatnio widziałeś wykrwawiającego się za barem.</i>\n\n- Przejdź do **Cavalier 2.**\n:::\n\n[pagebreak]\n:::image-fade-block 100% 71mm center\n./images/karla ortiz.jpg\n:::\n\n\n:::codex\n<div style=\"margin-top: 2px\"></div>\n**Cavalier 2:** <i>„Finlay O'Doyle” -- mówi, przechylając własną szklankę. Jego głos jest, co zrozumiałe, zachrypnięty. „Dzięki, że przyszedłeś”. Nazwisko Finlaya w tej rozmowie aż kłuje w oczy: to samo nosił Declan O'Doyle, starzec w środku masakry w Hotelu Seasons. „No tak, tak. Mój dziadek” -- przyznaje z niesmakiem. „Tamtej nocy byłem jego aniołem stróżem, na wypadek gdyby coś poszło nie tak. Gdybym wiedział, jakie piekło miał nam zgotować razem z tą mafijną krową, sam bym go zakopał”.\n\n„To ta podła baba jest źródłem całego tego bajzlu” -- ciągnie Finlay, dolewając sobie do pustej już szklanki ze swojej piersiówki. „Ana Giuliano. Przez jakiś czas myślałem, że to po prostu jakaś pomarszczona, stara lafirynda, którą przywlókł sobie z Bostonu. Gdybym tylko wiedział, co oni knuli”. Finlay na chwilę urywa, pozwalając, by ciężar jego słów zawisł w powietrzu. „To przez nią staruszek odłączył się od ekipy i to przez nią od tamtej pory wszystko idzie w diabły. Panna Naomi musiała zwinąć manatki i się ukryć, a ja potrzebuję twojej pomocy, żeby ją odnaleźć, bo tylko wtedy mamy jakiekolwiek szanse”.\n\nNaciskasz Finlaya, żeby udzielił ci odpowiedzi. Dlaczego w ogóle wciągnął cię w ten bałagan? Przed nocą zamachu nigdy go nawet nie spotkałeś. Prycha w swoją szklankę. „Chciałem, żebyś pomógł mi wydać dziadka i Giuliano, rzecz jasna. Gdybyś nie wiedział, masz w tym mieście opinię kogoś, kto rozwiązuje trudne problemy. Tak mi powiedziała ta babka, która odebrała twój telefon, kiedy pierwszy raz do ciebie dzwoniłem -- że takimi sprawami zajmujesz się na co dzień”.\n\nŻołądek ściska ci się w ciasny węzeł. Jeśli historia Finlaya jest prawdziwa, to **rzeczywiście** skontaktował się z tobą przed masakrą w Hotelu Seasons, ale nie mógł być autorem tajemniczego zaproszenia, które otrzymałeś. Co gorsza, oznacza to, że jego wiadomość przechwycił ktoś, kto był w twoim domu. „No, nie rób takiej skwaszonej miny, kolego” -- mówi Finlay, widząc wyraz twojej twarzy. „Mam trop. Z twoją pomocą załatwimy to w mig. Za każdym razem, gdy dziadek ściągał Giuliano do miasta, ukrywał ją w jednej z naszych knajp. Przy odrobinie szczęścia złapiemy tam jej trop. A potem raz, dwa, trzy: zabieram Giuliano na długi spacer po krótkim molo, a ty dostajesz spory plik forsy. Pasuje?”. Wyciąga rękę nad stołem, a na jego twarzy pojawiają się pierwsze oznaki uśmiechu. To spotkanie może i nie odpowiedziało na wszystkie twoje pytania, ale być może Finlay i jego informacje pomogą ci jakoś to wszystko poukładać.\n\nUjmujesz jego dłoń i ją ściskasz.</i>\n\n- Zanotuj w Dzienniku kampanii, że <i>Finlay O'Doyle pomaga w śledztwie.</i>\n\n- Dowolny badacz może zdecydować się dodać do swojej talii atut fabularny Finlay O'Doyle: Wierny towarzysz. Ta karta nie wlicza się do limitu kart w talii danego badacza.\n\n- Przejdź do **Scenariusza II-A: Za zamkniętymi drzwiami.**\n:::\n\n:::codex\n<div style=\"margin-top: 2px\"></div>\n**Parker House 1:** <i>Podróż pociągiem z Arkham jest na szczęście spokojna. Kiedy wysiadasz na peronie North Station w samym sercu bostońskiego śródmieścia, od hotelu Parker House dzieli cię już tylko krótki, energiczny spacer w blasku neonów i ulicznych latarni. Wnętrze hotelu jest pod każdym względem takim samym dziełem sztuki jak Seasons, z wypolerowanymi marmurowymi posadzkami i wyrafinowanym francuskim wystrojem. Ledwie zdążysz podać recepcjoniście swoje nazwisko, gdy zatrzymuje cię wysoki, barczysty mężczyzna w czarnej fedorze. „Nasz gość honorowy” -- burczy. „Chodź”.\n\nMężczyzna szybko prowadzi cię do hotelowego salonu, po czym staje na straży w drzwiach, groźnie krzyżując ręce na piersi. W środku, plecami do ciebie, siedzi olśniewająca młoda kobieta. Od niechcenia, z obojętną elegancją obraca szampana w kieliszku i obserwuje przemijający świat za oknem. Prezentuje się zachwycająco, ale efekt ten znacznie słabnie, gdy zauważa twoje przybycie i otwiera usta. „Dzięki Bogu” -- mówi nosowym głosem, który mógłby rozbić hartowane szkło. „Dotarłeś. Jestem doprawdy zachwycona”.\n\nNie mamy zbyt wiele czasu na uprzejmości, ale Giada Giuliano -- dla przyjaciół „Gigi” -- upiera się przy pogawędce, zanim przechodzi do rzeczy. Podejrzewasz, że jest zdenerwowana. „Lubimy rozwiązywać nasze problemy we własnym gronie, capisce?” -- wzdycha, popijając szampana. „Zwykle nie musimy szukać nikogo spoza rodziny, kiedy mamy problemy, ale tym razem...”. Gigi wyjaśnia, że niedawno wyszła za mąż za swojego wieloletniego chłopaka, ale trudno się nie wzdrygnąć, gdy słyszysz nazwisko jej nowego męża. Gangster Jackie Giuliano to jeden z najbardziej budzących strach ludzi w bostońskim półświatku, a jego nazwisko budzi szacunek, gdzie tylko pojawia się w druku. Zaczynasz już się domyślać, więc pytasz, czy skontaktowała się z tobą w nadziei, że uratujesz ją przed tym nowym małżeństwem. „Co, uratować mnie? Przed moim wielkim misiem? Coś ty” -- śmieje się. „Masz go uratować”.</i>\n\n- Przejdź do **Parker House 2.**\n:::\n\n<br>\n\n\n:::image-fade-block 100% 125mm center\n./images/Untitled-2.png\n:::\n\n:::codex\n<div style = \"margin-top: 3px\"></div>\n**Parker House 2:** <i>Gdy sadowisz się w pluszowym fotelu naprzeciwko Gigi, ta wyciąga z kopertówki fotografię i przesuwa ją w twoją stronę. Rozpoznajesz dostojną damę na zdjęciu -- to kobieta, która królowała u szczytu stołu O'Bannionów w Hotelu Seasons.\n\nKobieta na fotografii, wyjaśnia Gigi, to Ana Giuliano -- jej nowa teściowa. „Pół roku temu zjawiła się u nas w progu bez zapowiedzi. Jackie był wniebowzięty, że widzi swoją mamunię ze starego kraju. Wystarczyło pięć minut, żeby zaczęła się zachowywać, jakby prowadziła cały ten cholerny biznes, i żeby zaczęła nabijać Jackiemu głowę pomysłami. Pomysłami w stylu zagarniania większych terenów i wysyłania wiadomości za pomocą kul. Wykończenie O'Bannionów w Arkham miało być sygnałem dla wszystkich naszych rywali, że nikt, kto nam podpadnie, nie przeżyje, żeby o tym opowiedzieć”. Musisz przyznać, że wybicie O'Bannionów na pokaz siły jest bardzo okrutne, choć zaskakuje cię, że powód ataku w Hotelu Seasons jest tak prosty. „No, widzisz, w tym rzecz” -- mówi Gigi, wyjmując z torebki drugą fotografię. „Wcale nie jest”.\n\nDruga fotografia przed tobą jest znacznie starsza i wyblakła. To portret nad morzem przedstawiający małego chłopca z obdartymi kolanami, który siedzi obok surowej, starszej kobiety w skromnej sukience. „Jackie pokazał mi to, kiedy zaczęliśmy się spotykać, i nigdy o tym nie zapomniałam” -- syczy. „**To** jest matka Jackiego, a nie tamta podróbka. Dlatego cię potrzebuję, rozumiesz? Pomóż mi wyjaśnić, jak to powstrzymać, jak ona go omamiła, zanim pośle mojego Misia pysia na tamten świat”.\n\nPostawione obok siebie, kobiety z obu fotografii różnią się jak dzień i noc. Jeśli Gigi mówi prawdę, nie ma mowy, by na obu zdjęciach była ta sama osoba. Pochylasz się, by zapytać, skąd się o tobie dowiedziała i dlaczego zaprosiła cię do Hotelu Seasons. „Moi chłopcy mówili, że nie jesteś żółtodziobem” -- uśmiecha się drwiąco. „Czy nie rozwiązujesz takich zagadek od lat? Prawda jest taka, że chciałam cię złapać wcześniej, ale to pierwszy raz, kiedy wysłałam oficjalne zaproszenie”. Gigi przerywa, by dopić resztkę szampana. „Musieliśmy sprawdzić gazety, żeby się dowiedzieć, czy w ogóle wyszedłeś żywy z tej hotelowej jatki. To nie ja wpakowałam cię w ten bałagan, słowo honoru”. Odkrycie, że Gigi nie jest tajemniczą osobą, która cię zaprosiła, jest, delikatnie mówiąc, rozczarowujące. Zauważa zmianę w twoim zachowaniu i uśmiecha się w sposób, w którym jest tyle samo uroku, co psoty. „Hej, głowa do góry, skarbie. Nie zamierzam też wpakować cię w kolejne kłopoty bez przygotowania. Wiem dokładnie, gdzie zaszyła się Ana, a moi chłopcy przygotowali grunt pod gładką akcję. Poza tym mówimy o wynagrodzeniu. Grube, tłuste pliki. Kapujesz?”.\n\nCzy Gigi można w pełni ufać, okaże się później -- w końcu jest żoną szefa półświatka -- ale tożsamość Any Giuliano może być kluczem do zagadki, którą zaczynasz rozwikływać. Nie zaszkodzi pogrzebać trochę głębiej -- zwłaszcza jeśli zapłata będzie odpowiednia.</i>\n\n- Zanotuj w Dzienniku kampanii, że *Gigi Giuliano pomaga w śledztwie.*\n\n- Dowolny badacz może zdecydować się dodać do swojej talii atut fabularny Gigi Giuliano: Bywała to i owo, widziała tu i tam. Ta karta nie wlicza się do limitu kart w talii danego badacza.\n\n- Przejdź do **Scenariusza II-B: Tańcząc ze śmiercią.**\n:::\n\n<div style = \"break-after: column;\"></div>\n\n## Scenariusz II-A: Za zamkniętymi drzwiami\n\n**Za zamkniętymi drzwiami 1:** <i>Three Conies to zniszczona kamienica czynszowa w zakamarkach dolnego Southside, części miasta, którą O'Bannionowie trzymają mocno pod butem. Ten sześciokondygnacyjny budynek, nazwany tak od powracającego w jego architekturze motywu trzech zajęcy, wciąż nosi blizny po strasznym pożarze sprzed dekady. Choć remonty postępują powoli, wielu lokatorów od lat wiedzie wygodne życie na parterze i pierwszym piętrze, wspieranych przez oddaną właścicielkę, pannę Lilę Starett. Nie dziwi cię widok policjantów kręcących się przy wejściu, zważywszy na zaostrzone napięcie między O'Bannionami a ich rywalami po jatce w Hotelu Seasons -- ale kiedy podsłuchujesz rozmowę dwóch funkcjonariuszy o serii makabrycznych morderstw, do których doszło tej nocy w budynku, szybko orientujesz się, że ich obecność nie jest zwykłą rutyną.</i>\n\n- Sprawdź Dziennik kampanii.\n:::indent\n:::bullet\n- Jeśli *Finlay O'Doyle pomaga w śledztwie*, przejdź do<br>**Za zamkniętymi drzwiami 2.**\n- Jeśli *Gigi Giuliano pomaga w śledztwie*, przejdź do<br>**Za zamkniętymi drzwiami 3.**\n:::\n:::\n\n**Za zamkniętymi drzwiami 2:** <i>Finlay wprowadza cię do Three Conies wejściem technicznym od strony pobliskiego zaułka, omijając policjantów tłoczących się przy głównym wejściu. „Spokojnie” -- szepcze, przytrzymując ci boczne drzwi. „Trzymaj się blisko i nie wychylaj się. Jeśli ktoś będzie wścibski, mów, że tu mieszkasz. Zachowuj się, jakby to wszystko należało do ciebie”.\n\nGdy przemykasz przez słabo oświetlone korytarze, szuranie odległych kroków wybija rytm twoich nerwów. Brzmi to tak, jakby dozorczyni budynku robiła nocny obchód. Jeśli chcesz znaleźć informacje o madame Giuliano, będziesz musiał stąpać ostrożnie, żeby nie wzbudzić podejrzeń lokatorów -- a jeśli okaże się, że miała coś wspólnego z morderstwami, do których tu doszło, czeka cię sporo roboty.</i>\n\n- Przejdź do **Przygotowania w. I.**\n\n\n<img src = \"{./images/julia-vasilyeva-tumblr-okrfkccd6j1smfguao1-1280.jpg}\" style = \"height: 500px; width: 320px\">\n\n",
                     "type": "interlude"
                 },
                 {
-                    "name": "Scenario II-A: Behind Closed Doors",
+                    "name": "Scenariusz II-A: Za zamkniętymi drzwiami",
                     "id": "87deae1f",
                     "encounter_set_id": "d9aea552-21c8-436a-808a-337b969191ce",
-                    "markdown": "**Behind Closed Doors 3:** <i>You've found yourself jumping at shadows since the moment you stepped off the train at Northside Station. Your journey through Nussbaum Academy left you with an unshakeable feeling of unease -- after leaving the bloodbath at the Hotel Seasons behind her, what could Ana Giuliano stand to gain by coming back to Arkham? What could her link to the ramshackle Three Conies apartments possibly be?\n\nThe sensation of dread that hits you the second you slip through the building's main entryway nearly sends you reeling. Gigi shoots you a sidelong glance, silently acknowledging the discomfort neither of you can quite put into words. Something is terribly wrong in this place.\n\n\"Stop,\" a nearby voice commands, shocking you back into reality. \"I forbid you from entering this building.\" Miss Lila Starett, the building's caretaker, stands in the center of the foyer before you. You've long understood Miss Lila to be a well-respected and charitable member of Arkham's local community, but the look of sheer hatred on her face stops you in your tracks. \"This is not the place for your meddling. You fools think you know everything now, but you have no idea,\" She hisses, shifting her gaze manically between each of you. Gigi attempts to interject, managing to squeak out an indignant \"Listen here, lady-\" before she is drowned out by Miss Lila's screaming.\n\n\"You see only the shadow of the smoke, not the smoke itself. Not the fire that it comes from, nor what fueled the fire. Let alone who set that fire in the first place.\" As the building's caretaker continues to rave at you, the sound of gunfire from the floor above you cuts through the night. Lila takes a deep breath and, with all of the strength her tiny frame can muster, lets out one last defiant shriek.\n\n\"YOU KNOW NOTHING.\"\n\nWith a speed she shouldn't possibly be capable of, Miss Lila Starett produces a small pistol from her clutch, presses it to her own temple, and pulls the trigger.</i>\n\n- Skip to **Setup v.II.**\n\n:::image-fade-bottom 100% 125mm left\n./images/nacho-yague-acu-env-champselyseescorner-nachoyague.jpg\n:::\n\n<div style = \"break-after: column\"></div>\n\n### Setup v.I\n<div style=\"margin-top: 7px\"></div>\n\n- Gather all cards from the following encounter sets: *[encounter:d9aea552-21c8-436a-808a-337b969191ce:name], [encounter:0fe4888c-76f1-4ef7-b3fa-93f2eb97eb5c:name], [encounter:7b09e744-9427-4d98-9894-e72519765898:name], [encounter:476d14fd-504e-4386-b25b-9f76f7fc6e39:name], [encounter:62eca901-c197-446d-a02f-c1b0046ad8a6:name], [encounter:1966df68-67db-41ff-b95d-b09e87064099:name]*, and *Locked Doors.* These sets are indicated by the following icons:\n\n:::center\n[encounter:d9aea552-21c8-436a-808a-337b969191ce:icon]\n[encounter:0fe4888c-76f1-4ef7-b3fa-93f2eb97eb5c:icon]\n[encounter:7b09e744-9427-4d98-9894-e72519765898:icon]\n[encounter:476d14fd-504e-4386-b25b-9f76f7fc6e39:icon]\n[encounter:62eca901-c197-446d-a02f-c1b0046ad8a6:icon]\n[encounter:1966df68-67db-41ff-b95d-b09e87064099:icon]\n[encounter:e749dc6c-a197-48ee-afb6-771f4aaecb7b:icon]\n:::\n\n- Randomly remove 1 copy of East Apartment, West Apartment, and North Apartment from the game. Put each remaining location into play. \n:::indent\n:::bullet\n- Each investigator begins play at the Three Conies Apartments. (See suggested placement.)\n:::\n:::\n- Place the double-sided Miss Lila Starett enemy at Tenement Corridors: West Hallway, Unshakeable Landlady side up.\n\n- Set The Hag enemy and the Hand of the Hag story asset aside, out of play.\n\n- Randomly remove two of the ***Tenant*** story assets from the game. Then, shuffle the four ***Tenant*** story assets and the two Crime Scene story assets together. Randomly distribute them face down at each ***Apartment*** location.\n\n- Search each investigator’s deck for Finlay O'Doyle and put him into play under his investigator's control. He does not take up an ally slot for the remainder of this scenario.\n\n- Construct the act deck with each card marked A (1a, 2a, & 3a.) Remove each other act card from the game.\n\n- Construct the agenda deck. Gather Agenda 1a and Agenda 2a. Remove each remaining agenda card from the game.\n\n- Shuffle the remaining encounter cards to complete the encounter deck.\n\n- You are now ready to begin.\n\n\n:::image-fade-top 100% 80mm center\n./images/piotr-jablonski-an-ear-to-the-wall-s.jpg\n:::\n\n### Setup v.II\n<div style=\"margin-top: 7px\"></div>\n\n- Gather all cards from the following encounter sets: *[encounter:d9aea552-21c8-436a-808a-337b969191ce:name], [encounter:e13cf1e5-efa7-4001-b122-d4e75d9fc9b4:name], [encounter:2f96720c-c6a0-48c7-8311-7138f63f5728:name], [encounter:7b09e744-9427-4d98-9894-e72519765898:name], [encounter:62eca901-c197-446d-a02f-c1b0046ad8a6:name], [encounter:1966df68-67db-41ff-b95d-b09e87064099:name],* and *[encounter:1dc60d96-2318-4222-a5f4-af212e606e32:name]*. These sets are indicated by the following icons:\n\n:::center\n[encounter:d9aea552-21c8-436a-808a-337b969191ce:icon]\n[encounter:e13cf1e5-efa7-4001-b122-d4e75d9fc9b4:icon]\n[encounter:2f96720c-c6a0-48c7-8311-7138f63f5728:icon]\n[encounter:7b09e744-9427-4d98-9894-e72519765898:icon]\n[encounter:62eca901-c197-446d-a02f-c1b0046ad8a6:icon]\n[encounter:1966df68-67db-41ff-b95d-b09e87064099:icon]\n[encounter:1dc60d96-2318-4222-a5f4-af212e606e32:icon]\n:::\n\n- Randomly remove 1 copy of East Apartment, West Apartment, and North Apartment from the game. Put each remaining location into play. Each investigator begins play at the Three Conies Apartments. (See suggested placement.)\n\n- Set the *Vivat Regina* encounter set aside, out of play.\n\n- Remove The Hag enemy and the Hand of the Hag story asset from the game.\n\n- Place the double-sided Miss Lila Starett enemy at the Three Conies Apartments, Former Landlady side up.\n\n- Randomly remove three of the ***Tenant*** story assets from the game. Then, shuffle each remaining ***Tenant*** asset with the three cards in the *Habeas Corpus* encounter set and distribute each card face down at a different ***Apartment*** location.\n\n- Search each investigator’s deck for Gigi Giuliano and put her into play under her investigator's control. She does not take up an ally slot for the remainder of this scenario.\n\n- Construct the act deck with each card marked c (1c, 2c, & 3c). Remove each other act card from the game.\n\n- Construct the agenda deck by gathering Agenda 1a and Agenda 2c. Remove each remaining agenda card from the game.\n\n- Shuffle the remaining encounter cards to complete the encounter deck.\n\n- You are now ready to begin.\n<br>\n<div style=\"margin-top: 11.2px\"></div>\n\n:::standalone\n## <div style=\"font-size: 20px;\"> Standalone Mode\n<div style=\"margin-top: -7px\"></div>\nIf you are playing in Standalone Mode and do not wish to refer to any other setup or resolutions, you may use the information below when setting up and playing this scenario:\n\n- Assemble the chaos bag using the following tokens:<br>\n+1, 0, –1, –1, –2, –2, –2, –3, –3, –4, <skull>, <skull>, <tablet>, <cultist>, <elder_sign>, <auto_fail>.\n\n- Randomly add 1 <cultist>, <tablet>, or <elder_thing> to the chaos bag.\n\n- *Finlay O'Doyle is assisting the investigation.*\n:::\n\n:::location\nLocation Placement for Behind Closed Doors\n:::\n\n<img src = \"{./images/loc-IIA-BCD.png}\" style = \"height: 420px; width: auto; margin-top: 5px; margin-left: -8px\">\n\n[pagebreak]\n\n\n:::resolution\n## DO NOT READ<br><div style=\"font-size:17px;\">until the end of the scenario\n<div style=\"margin-top: 5px\"></div>\n\n**If no resolution was reached because each remaining investigator resigned**: Skip to **Resolution 2.**\n\n**If no resolution was reached because each investigator was defeated:** <i>The horrors lurking within the Three Conies have proven too much for you to bear. You scramble out the building's double doors on your hands and knees, desperate to escape. Suddenly, a deafening rush of air blows past you as something deep within the building's depths gives way. With a sickening lurch, the building's facade buckles and collapses inwards, as if devouring itself. Before you can fully grasp the ghastly sight, darkness envelops you, and you slip into unconsciousness.\n\nWhen you come to, the Three Conies Apartments have been reduced to a pile of rubble.</i>\n\n- Record in your campaign log that *You fled the Three Conies.*\n\n- Each investigator receives 1 mental trauma.\n\n- Check your campaign log.\n:::indent\n:::bullet\n- If *Finlay O'Doyle is assisting the investigation*, proceed to **Resolution 4.**\n- If *Gigi Giuliano is assisting the investigation*, proceed to **Resolution 5.**\n:::\n:::\n\n**Resolution 1**: <i>The Hag expires with a chittering cackle, her grotesque laughter echoing against the shabby walls of her lair. Her ancient skin sloughs away from her bones, and soon all that is left of her is a ghastly, distended skeleton. \"Sweet mother of mercy,\" Finlay whispers, shielding his face from the stench with a kerchief. \"I thought we were made. What the hell WAS that thing?\"\n\nYou don't have an answer for him. You're at a loss for words.</i>\n\n- Record in your campaign log that *You defeated The Hag.*\n\n- Any investigator may choose to add the set-aside Hand of the Hag story asset to their deck. This card does not count toward their deck size.\n\n- Proceed to **Resolution 2.**\n\n**Resolution 2**: <i>Weary and shaken, you and Finlay regroup with the remaining tenants in the lobby. Before you can take a proper head count, a deep rumble shakes the building, followed by a rush of air from somewhere deep within the tenement's belly. You stumble out of the building's double doors just in time to witness the unfathomable sight of the Three Conies' facade collapsing inward, almost as if the building is devouring itself. Soon, the apartments are nothing but a massive pile of rubble.\n\nFinlay grimaces. \"We should probably work on our exit strategy,\" he mutters. \"One more ruined building and we're gonna start getting a reputation.\"</i>\n\n- Record in your campaign log that *You escaped the Three Conies*. Add 1 <cultist> token to the chaos bag for the remainder of the campaign.\n\n- For every two <t>Tenant</t> story assets in the victory display, each investigator earns 2 bonus experience.\n\n- Skip to **Resolution 4**.\n\n<div style=\"break-after: column;\"></div>\n\n**Resolution 3** <i>Madame Giuliano's laughter echoes throughout the rotten lair, her hands reaching triumphantly toward the rafters. \"Do you think this is over, children?\" Her imperious tone reverberates off the decaying walls. \"You have no idea what you're playing at! Not an inkling of what awaits you! You're fumbling, stumbling about in the dark like insects -- but at least now, now you see the smoke!\" A deep rumble emanates from the building's depths as the rotten lair begins to crumble. Ana's hysterical laughter grows louder as bits of the building begin to rain down dangerously around her. Gigi grabs your arm and pulls you urgently toward the exit. \"We can't stay here! We need to **go**!\" As you make your way away from the center of the crumbling lair, the last you see of Madame Giuliano is her face twisted in manic delight, just before she is overtaken by the falling debris.\n\nAs you and Gigi burst through the front doors, you have just enough time to witness the horrifying sight of the Three Conies collapsing in on itself, like a snake devouring its own tail. You stand side by side in utter disbelief, trying to make some sense of the chaotic events that have just unfolded. \"She's... she's gone,\" Gigi pants, her cheeks flushed with exhaustion. \"So why ain't I happy about it?\"</i>\n\n- Record in your campaign log that *You dealt with Madame Giuliano.* Add 1 <elder_thing> to the chaos bag for the remainder of the campaign.\n\n- If all three Binding Charms are in the victory display, each investigator earns 2 bonus experience.\n\n- Skip to **Resolution 5.**\n\n<img src=\"{./images/FyMq5j_akAAhfrx.jpg}\" style = \"width:50%; position: fixed; right: 0; colspan: 2; margin-top: 25px\">\n\n[pagebreak]\n\n<img src=\"{./images/tumblr_nlfpamo85Y1r51oypo6_1280.jpg}\" style = \"height: 1000px; width: 340px; margin-left: -30px\">\n\n**Resolution 4:** <i>Finlay sifts through the rubble for what feels like hours, looking for clues that might justify your harrowing visit to the Three Conies. Finally, he calls out to you with an urgent holler. \"Take a look at this,\" Finlay whispers, nodding towards his discovery. Amidst the rubble, a solitary fragment of wall stands upright, adorned with an unblemished painting amidst the decayed wallpaper. The portrait depicts three solemn women seated together, their hands clasped together in a gesture of friendship. A brass plaque at the frame's base identifies them as Lilian Mason, Elizabeth Salmon, and Helena Nussbaum: Proprietresses of the Three Conies Inn. Finlay lets out a weary chuckle. \"This is a little too on the nose, if you ask me,\" he sighs. There's something about the painting's survival amongst the wreckage that's almost comically deliberate.\n\nThe following day, Finlay pulls up to your doorstep in his Model T, a mischievous grin on his face. \"Hop on in,\" he says, his eyes sparkling with excitement. \"We're going on an adventure.\" You settle into the back seat as Finlay elaborates. \"My boys found nothing on Mason, but Elizabeth Salmon? Turns out she's an old witch that ran an inn the Conies was built on top of. Helena Nussbaum, on the other hand, cleared out of Arkham and opened some kind of ballet school just north of Boston. Miss Naomi always said when it comes to the mumbo jumbo that happens in our town, there's no such thing as coincidences. You up for a dance?\" You nod, ready to finally unravel this mystery.\n\nThere's a newspaper lying on the seat next to you. It reports on the Hotel Seasons massacre, which the media is now calling the 'Night of Vespers.' You inquire about the name's significance. \"Goddamn if I know,\" Finlay replies, revving the automobile's engine. \"It's what Giuliano's people started calling it. Supposed to be some old Italian war or something. Honestly, I never paid much attention in history class.\"\n\nFinlay flashes his most charming smile at you as the Model T shifts into gear. \"Too busy thinking about the future, I guess.\"</i>\n\n- Each investigator earns experience equal to the Victory X value of each card in the victory display.\n\n- The mystery continues in **Scenario II-B: Dancing with Death.** (p. 14)\n\n**Resolution 5:** <i>You take a moment to survey the wreckage around you. The Hotel Seasons, Nussbaum Academy, and now The Three Conies: all reduced to rubble in the wake of your investigation. Whoever orchestrated your involvement in this infernal mystery certainly has a knack for collateral damage. While you're no closer to any answers, perhaps it doesn't really matter anymore. With Madame Giuliano gone, the tensions between the Boston mob and the O'Bannion boys may fizzle out on their own. This terrible resolution to the mystery may be for the best, after all.\n\nBut of course, that hope is fleeting. When Gigi returns from the phone booth, her eyes are brimming with tears. \"Listen, uh. You've been a big help, and you made good on what I asked you, so, uh... well, I... don't know what to do now,\" she admits, her voice trembling. \"Jackie's missing. Nobody knows where he is, and our boys are going absolutely crackers looking for him. I thought this would be the end of it, but now...\" She trails off, burying her face in her hands. You don't have an answer for her. Perhaps a night of rest will do you both some good.\n\nTired, bruised, and beaten, you prepare to return home for the first time in days.</i>\n\n- Each investigator earns experience equal to the Victory X value of each card in the victory display.\n\n- The mystery continues in **Interlude: The Rose of Tuscany.** (p. 18)\n:::\n",
+                    "markdown": "**Za zamkniętymi drzwiami 3:** <i>Od chwili, gdy wysiadłeś z pociągu na stacji Northside, podskakujesz na widok każdego cienia. Wyprawa do Akademii Nussbaum pozostawiła w tobie nieodparte poczucie niepokoju -- co Ana Giuliano mogłaby zyskać, wracając do Arkham po tym, jak zostawiła za sobą krwawą jatkę w Hotelu Seasons? Co może łączyć ją z zaniedbaną kamienicą Three Conies?\n\nUczucie grozy, które uderza w ciebie w chwili, gdy wślizgujesz się przez główne wejście budynku, niemal zwala\n cię z nóg. Gigi rzuca ci ukradkowe spojrzenie, w milczeniu przyznając się do niepokoju, którego żadne z was nie potrafi do końca ująć w słowa. W tym miejscu dzieje się coś strasznie złego.\n\n„Stać” -- rozkazuje pobliski głos, gwałtownie przywracając cię do rzeczywistości. „Zabraniam wam wchodzić do tego budynku”. Na środku holu stoi przed tobą panna Lila Starett, dozorczyni budynku. Od dawna uważasz pannę Lilę za szanowaną i hojną członkinię lokalnej społeczności Arkham, ale wyraz czystej nienawiści na jej twarzy sprawia, że stajesz jak wryty. „To nie jest miejsce na wasze wścibstwo. Wy głupcy myślicie, że teraz wiecie wszystko, ale nie macie pojęcia” -- syczy, przenosząc obłąkany wzrok z jednego z was na drugie. Gigi próbuje się wtrącić i udaje jej się wypiszczeć oburzone „Niech no pani posłucha...”, zanim zagłusza ją krzyk panny Lili.\n\n„Widzicie tylko cień dymu, a nie sam dym. Ani ognia, z którego się bierze, ani tego, co ten ogień podsyciło. Nie mówiąc już o tym, kto w ogóle go wzniecił”. Gdy dozorczyni nadal krzyczy na was w obłędzie, ciszę nocy przecina odgłos wystrzałów z piętra nad wami. Lila bierze głęboki oddech i z całą siłą, na jaką stać jej drobne ciało, wydaje z siebie ostatni, wyzywający wrzask.\n\n„NIC NIE WIECIE”.\n\nZ szybkością, której nie powinna być w stanie osiągnąć, panna Lila Starett wyjmuje z kopertówki mały pistolet, przykłada go sobie do skroni i naciska spust.</i>\n\n- Przejdź do **Przygotowania w. II.**\n\n:::image-fade-bottom 100% 125mm left\n./images/nacho-yague-acu-env-champselyseescorner-nachoyague.jpg\n:::\n\n<div style = \"break-after: column\"></div>\n\n### Przygotowanie w. I\n<div style=\"margin-top: 7px\"></div>\n\n- Zbierz wszystkie karty z następujących zestawów spotkań: *[encounter:d9aea552-21c8-436a-808a-337b969191ce:name], [encounter:0fe4888c-76f1-4ef7-b3fa-93f2eb97eb5c:name], [encounter:7b09e744-9427-4d98-9894-e72519765898:name], [encounter:476d14fd-504e-4386-b25b-9f76f7fc6e39:name], [encounter:62eca901-c197-446d-a02f-c1b0046ad8a6:name], [encounter:1966df68-67db-41ff-b95d-b09e87064099:name]* oraz *[encounter:e749dc6c-a197-48ee-afb6-771f4aaecb7b:name].* Te zestawy oznaczone są następującymi symbolami:\n\n:::center\n[encounter:d9aea552-21c8-436a-808a-337b969191ce:icon]\n[encounter:0fe4888c-76f1-4ef7-b3fa-93f2eb97eb5c:icon]\n[encounter:7b09e744-9427-4d98-9894-e72519765898:icon]\n[encounter:476d14fd-504e-4386-b25b-9f76f7fc6e39:icon]\n[encounter:62eca901-c197-446d-a02f-c1b0046ad8a6:icon]\n[encounter:1966df68-67db-41ff-b95d-b09e87064099:icon]\n[encounter:e749dc6c-a197-48ee-afb6-771f4aaecb7b:icon]\n:::\n\n- Losowo usuń z gry 1 kopię każdej z następujących lokalizacji: Wschodnie mieszkanie, Zachodnie mieszkanie i Północne mieszkanie. Umieść w grze każdą pozostałą lokalizację.\n:::indent\n:::bullet\n- Każdy badacz rozpoczyna grę w Kamienicy Three Conies. (Zobacz sugerowane ułożenie lokalizacji).\n:::\n:::\n\n- Umieść w grze dwustronnego wroga Panna Lila Starett<br>w Korytarzach kamienicy: Zachodni korytarz, stroną Niewzruszona właścicielka do góry.\n\n- Odłóż na bok, poza grę, wroga Starucha oraz atut fabularny Ręka staruchy.\n\n- Losowo usuń z gry dwa atuty fabularne z cechą ***Lokator***. Następnie potasuj razem cztery atuty fabularne z cechą ***Lokator***<br>i dwa atuty fabularne Miejsce zbrodni. Losowo dołącz po<br>1 zakrytej karcie do każdej lokalizacji z cechą ***Mieszkanie*** w grze.\n\n- Posiadacz atutu Finlay O'Doyle przeszukuje swoją talię<br>i umieszcza go w grze pod swoją kontrolą. Podczas tego scenariusza nie zajmuje on żadnej strefy sprzymierzeńca.\n\n- Przygotuj talię aktów z kart oznaczonych literą a (1a, 2a i 3a). Usuń z gry pozostałe karty aktów.\n\n- Przygotuj talię tajemnic przy użyciu Tajemnicy 1a i Tajemnicy 2a. Usuń z gry Tajemnicę 2c.\n\n- Potasuj pozostałe karty spotkań w celu utworzenia talii spotkań.\n\n- Gracze są teraz gotowi do rozpoczęcia gry.\n\n\n:::image-fade-top 100% 80mm center\n./images/piotr-jablonski-an-ear-to-the-wall-s.jpg\n:::\n\n### Przygotowanie w. II\n<div style=\"margin-top: 7px\"></div>\n\n- Zbierz wszystkie karty z następujących zestawów spotkań:<br>*[encounter:d9aea552-21c8-436a-808a-337b969191ce:name], [encounter:e13cf1e5-efa7-4001-b122-d4e75d9fc9b4:name], [encounter:2f96720c-c6a0-48c7-8311-7138f63f5728:name], [encounter:7b09e744-9427-4d98-9894-e72519765898:name], [encounter:62eca901-c197-446d-a02f-c1b0046ad8a6:name], [encounter:1966df68-67db-41ff-b95d-b09e87064099:name]* oraz *[encounter:1dc60d96-2318-4222-a5f4-af212e606e32:name].* Te zestawy oznaczone są następującymi symbolami:\n\n:::center\n[encounter:d9aea552-21c8-436a-808a-337b969191ce:icon]\n[encounter:e13cf1e5-efa7-4001-b122-d4e75d9fc9b4:icon]\n[encounter:2f96720c-c6a0-48c7-8311-7138f63f5728:icon]\n[encounter:7b09e744-9427-4d98-9894-e72519765898:icon]\n[encounter:62eca901-c197-446d-a02f-c1b0046ad8a6:icon]\n[encounter:1966df68-67db-41ff-b95d-b09e87064099:icon]\n[encounter:1dc60d96-2318-4222-a5f4-af212e606e32:icon]\n:::\n\n- Losowo usuń z gry 1 kopię każdej z następujących lokalizacji: Wschodnie mieszkanie, Zachodnie mieszkanie i Północne mieszkanie. Umieść w grze każdą pozostałą lokalizację. \n:::indent\n:::bullet\n- Każdy badacz rozpoczyna grę w Kamienicy Three Conies. (Zobacz sugerowane ułożenie lokalizacji).\n:::\n:::\n\n- Odłóż zestaw spotkań *Vivat Regina* na bok, poza grę.\n\n- Usuń z gry wroga Starucha oraz atut fabularny Ręka staruchy.\n\n- Umieść w grze dwustronnego wroga Panna Lila Starett<br>w Kamienicy Three Conies, stroną Była właścicielka do góry.\n\n- Losowo usuń z gry trzy atuty fabularne z cechą ***Lokator***. Następnie potasuj razem pozostałe atuty fabularne z cechą ***Lokator*** i trzy karty z zestawu spotkań *Habeas Corpus*. Losowo dołącz po 1 zakrytej karcie do każdej lokalizacji z cechą ***Mieszkanie*** w grze.\n\n- Posiadacz atutu Gigi Giuliano przeszukuje swoją talię<br>i umieszcza ją w grze pod swoją kontrolą. Podczas tego scenariusza nie zajmuje ona żadnej strefy sprzymierzeńca.\n\n- Przygotuj talię aktów z kart oznaczonych literą c (1c i 2c). Usuń z gry pozostałe karty aktów.\n\n- Przygotuj talię tajemnic przy użyciu Tajemnicy 1a i Tajemnicy 2c. Usuń z gry Tajemnicę 2a.\n\n- Potasuj pozostałe karty spotkań w celu utworzenia talii spotkań.\n\n- Gracze są teraz gotowi do rozpoczęcia gry.\n<br>\n<div style=\"margin-top: 11.2px\"></div>\n\n<div style = \"break-after: column\"></div>\n\n:::standalone\n## <div style=\"font-size: 20px;\"> Tryb samodzielnej rozgrywki\n<div style=\"margin-top: -7px\"></div>\nJeśli gracze zdecydowali się na tryb samodzielnej rozgrywki<br>i nie chcą odnosić się do żadnych innych elementów przygotowania / zakończenia, podczas przygotowywania<br>i rozgrywania tego scenariusza mogą zastosować poniższe informacje:\n\n- Worek chaosu należy przygotować z następujących żetonów:<br>\n+1, 0, –1, –1, –2, –2, –2, –3, –3, –4, <skull>, <skull>, <tablet>, <cultist>, <elder_sign>, <auto_fail>.\n\n- Losowo dodaj do worka chaosu 1 żeton <cultist>, <tablet> lub <elder_thing>.\n\n- *Finlay O'Doyle pomaga w śledztwie.*\n:::\n\n:::location\n<div style= \"position: fixed; text-align: center; width: 50%;\">Sugerowane ułożenie lokalizacji dla scenariusza Za zamkniętymi drzwiami</div>\n:::\n\n<img src = \"{./images/PL_guide/loc2A.png}\" style = \"height: 465px; width: auto; margin-left: -28px\">\n\n[pagebreak]\n\n\n:::resolution\n## NIE CZYTAJCIE<br><div style=\"font-size:17px;\">tego fragmentu przed zakończeniem scenariusza\n<div style=\"margin-top: 5px\"></div>\n\n**Jeśli nie udało się osiągnąć żadnego zakończenia, ponieważ każdy ocalały badacz zrezygnował:** Przejdź do<br>**Zakończenia 2.**\n\n**Jeśli nie udało się osiągnąć żadnego zakończenia, ponieważ każdy badacz został pokonany:** <i>Okropności czające się w Three Conies okazały się ponad twoje siły. Na czworakach wygrzebujesz się przez dwuskrzydłowe drzwi budynku, desperacko próbując uciec. Nagle mija cię ogłuszający podmuch powietrza, gdy coś głęboko we wnętrzu budynku ustępuje. Fasada, z przyprawiającym o mdłości szarpnięciem, wygina się i zapada do środka, jakby budynek pożerał sam siebie. Zanim zdołasz w pełni pojąć ten upiorny widok, ogarnia cię ciemność i tracisz przytomność.\n\nKiedy dochodzisz do siebie, z kamienicy Three Conies pozostała już tylko sterta gruzu.</i>\n\n- Zanotuj w Dzienniku kampanii, że *uciekłeś z kamienicy Three Conies.*\n\n- Każdy badacz otrzymuje 1 punkt traumy psychicznej.\n\n- Sprawdź Dziennik kampanii.\n:::indent\n:::bullet\n- Jeśli *Finlay O'Doyle pomaga w śledztwie*, przejdź do **Zakończenia 4.**\n- Jeśli *Gigi Giuliano pomaga w śledztwie*, przejdź do **Zakończenia 5.**\n:::\n:::\n\n**Zakończenie 1:** <i>Starucha kona z piskliwym, terkoczącym rechotem, a jej groteskowy śmiech odbija się echem od obskurnych ścian jej leża. Prastara skóra odchodzi od jej kości i wkrótce zostaje z niej jedynie upiorny, nienaturalnie rozciągnięty szkielet. „Matko Przenajświętsza” -- szepcze Finlay, zasłaniając twarz chustką przed smrodem. „Myślałem, że już po nas. Czym, do diabła, BYŁO to coś?”\n\nNie znasz odpowiedzi. Brakuje ci słów.</i>\n\n- Zanotuj w Dzienniku kampanii, że *pokonałeś Staruchę.*\n\n- Dowolny badacz może zdecydować się dodać do swojej talii odłożony na bok atut fabularny Ręka staruchy. Ta karta nie wlicza się do limitu kart w talii danego badacza.\n\n- Przejdź do **Zakończenia 2.**\n\n**Zakończenie 2:** <i>Zmęczony i roztrzęsiony, razem z Finlayem dołączasz w holu do pozostałych lokatorów. Zanim zdążycie się porządnie policzyć, budynkiem wstrząsa głęboki rumor, a zaraz po nim podmuch powietrza gdzieś z głębi trzewi kamienicy. Wytaczasz się przez dwuskrzydłowe drzwi akurat w porę, by ujrzeć niepojęty widok: fasada Three Conies zapada się do środka, niemal jakby budynek pożerał sam siebie. Wkrótce z kamienicy zostaje jedynie ogromna sterta gruzu.\n\nFinlay krzywi się. „Chyba musimy popracować nad strategią wyjścia” -- mamrocze. „Jeszcze jeden zrujnowany budynek i zaczniemy mieć reputację”.</i>\n\n- Zanotuj w Dzienniku kampanii, że *wydostałeś się z kamienicy Three Conies.* Dodaj 1 żeton <cultist> do worka chaosu.\n\n- Każdy badacz zdobywa 2 dodatkowe punkty doświadczenia za każde 2 atuty fabularne z cechą <t>Lokator</t> w puli zwycięstwa.\n\n- Przejdź do **Zakończenia 4.**\n\n<div style=\"break-after: column;\"></div>\n\n**Zakończenie 3:** <i>Śmiech Madame Giuliano roznosi się po całym zgniłym leżu, a jej dłonie wznoszą się triumfalnie ku belkom stropu. „Myślicie, że to koniec, dzieci?” Jej władczy głos odbija się od butwiejących ścian. „Nie macie pojęcia, z czym igracie! Nie macie najmniejszego wyobrażenia, co was czeka! Grzebiecie się, potykacie w ciemności jak owady -- ale przynajmniej teraz, teraz widzicie dym!” Z głębi budynku dobiega głęboki rumor, a zgniłe leże zaczyna się rozpadać. Histeryczny śmiech Any staje się coraz głośniejszy, a wokół niej odpadają kawałki budynku. Gigi chwyta cię za ramię i pospiesznie ciągnie w stronę wyjścia. „Nie możemy tu zostać! Musimy **iść**!” Kiedy oddalacie się od środka walącego się leża, ostatnie, co widzisz, to twarz Madame Giuliano wykrzywiona w szaleńczej radości, tuż zanim przysypuje ją lawina gruzu.\n\nKiedy razem z Gigi wypadacie przez frontowe drzwi, zdążasz jeszcze ujrzeć przerażający widok: Three Conies zapada się w sobie jak wąż pożerający własny ogon. Stoicie ramię w ramię, nie mogąc uwierzyć własnym oczom, i próbujecie zrozumieć cokolwiek z chaotycznych wydarzeń, które właśnie się rozegrały. „Ona... ona nie żyje” -- dyszy Gigi, z policzkami rozpalonymi z wyczerpania. „To czemu jakoś mnie to nie cieszy?”</i>\n\n- Zanotuj w Dzienniku kampanii, że *rozprawiłeś się<br>z Madame Giuliano.* Dodaj 1 żeton <elder_thing> do worka chaosu.\n\n- Jeśli wszystkie trzy Wiążące uroki znajdują się w puli zwycięstwa, każdy badacz zdobywa 2 dodatkowe punkty doświadczenia.\n\n- Przejdź do **Zakończenia 5.**\n\n<img src=\"{./images/FyMq5j_akAAhfrx.jpg}\" style = \"width:50%; position: fixed; right: 0; colspan: 2; margin-top: 25px\">\n\n[pagebreak]\n\n<img src=\"{./images/tumblr_nlfpamo85Y1r51oypo6_1280.jpg}\" style = \"height: 1000px; width: 340px; margin-left: -30px\">\n\n**Zakończenie 4:** <i>Finlay przekopuje gruzy przez długi czas w poszukiwaniu wskazówek, które usprawiedliwiłyby waszą koszmarną wizytę w Three Conies. W końcu woła cię nagląco. „Spójrz na to” -- szepcze Finlay, wskazując głową swoje znalezisko. Pośród gruzów stoi samotny fragment ściany, a na nim, wśród zbutwiałej tapety, wisi nietknięty obraz. Portret przedstawia trzy poważne kobiety siedzące obok siebie, ze splecionymi dłońmi w geście przyjaźni. Mosiężna tabliczka u dołu ramy przedstawia je jako Lilian Mason, Elizabeth Salmon i Helenę Nussbaum: właścicielki Gospody Three Conies. Zmęczony Finlay zaczyna się śmiać. „Jak dla mnie, to trochę zbyt oczywiste” -- wzdycha. W tym, że obraz przetrwał pośród ruin, jest coś niemal komicznie celowego.\n\nNastępnego dnia Finlay podjeżdża pod twoje drzwi swoim Modelem T, z łobuzerskim uśmiechem na twarzy. „Wskakuj” -- mówi, a w jego oczach błyszczy ekscytacja. „Ruszamy na przygodę”. Sadowisz się na tylnym siedzeniu, a Finlay zaczyna wyjaśniać. „Moi chłopcy nic nie znaleźli o Mason, ale Elizabeth Salmon? Okazuje się, że to stara wiedźma, która prowadziła gospodę, na której miejscu postawiono Conies. Za to Helena Nussbaum wyniosła się z Arkham i otworzyła jakąś szkołę baletową na północ od Bostonu. Panna Naomi zawsze mówiła, że jeśli chodzi o te wszystkie hokus-pokus, które dzieją się w naszym mieście, nie ma czegoś takiego jak przypadek. Co powiesz na mały taniec?” Kiwasz głową, gotów wreszcie rozwikłać tę zagadkę.\n\nNa siedzeniu obok ciebie leży gazeta. Pisze o masakrze w Hotelu Seasons, którą prasa nazywa teraz „Nocą nieszporów”. Pytasz, co oznacza ta nazwa. „A cholera wie” -- odpowiada Finlay, przygazowując silnik. „Tak zaczęli to nazywać ludzie Giuliano. Podobno chodzi o jakąś starą włoską wojnę czy coś. Szczerze mówiąc, nigdy za bardzo nie uważałem na lekcjach historii”.\n\nKiedy Model T wrzuca bieg, Finlay posyła ci swój najbardziej czarujący uśmiech. „Pewnie byłem zbyt zajęty myśleniem o przyszłości”.</i>\n\n- Każdy badacz zdobywa punkty doświadczenia w liczbie równej łącznej wartości **Zwycięstwo X** wszystkich kart<br>w puli zwycięstwa.\n\n- Przejdź do **Scenariusza II-B: Tańcząc ze śmiercią.** \n\n**Zakończenie 5:** <i>Poświęcasz chwilę, by rozejrzeć się po otaczających cię ruinach. Hotel Seasons, Akademia Nussbaum, a teraz Three Conies: wszystko obrócone w gruz w ślad za twoim śledztwem. Ktokolwiek wplątał cię w tę piekielną zagadkę, z pewnością ma talent do zniszczeń ubocznych. Choć nie jesteś ani o krok bliżej jakichkolwiek odpowiedzi, może to już nie ma znaczenia. Skoro Madame Giuliano odeszła, napięcia między bostońską mafią a chłopakami O'Bannionów mogą wygasnąć same z siebie. Może takie straszliwe rozwiązanie zagadki wyjdzie wszystkim na dobre.\n\nRzecz jasna, ta nadzieja jest ulotna. Kiedy Gigi wraca z budki telefonicznej, jej oczy są pełne łez. „Słuchaj, eee... Bardzo mi pomogłeś i zrobiłeś to, o co cię prosiłam, więc, eee... no, ja... nie wiem, co mam teraz zrobić” -- przyznaje drżącym głosem. „Jackie zniknął. Nikt nie wie, gdzie jest, a nasi chłopcy wariują, szukając go. Myślałam, że to będzie koniec, ale teraz...” Urywa i chowa twarz w dłoniach. Nie masz dla niej odpowiedzi. Może noc odpoczynku dobrze wam obojgu zrobi.\n\nZmęczony, posiniaczony i obolały, szykujesz się do powrotu do domu, pierwszego od wielu dni.</i>\n\n- Każdy badacz zdobywa punkty doświadczenia w liczbie równej łącznej wartości **Zwycięstwo X** wszystkich kart<br>w puli zwycięstwa.\n\n- Przejdź do **Antraktu II: Róża Toskanii.**\n:::\n",
                     "type": "scenario"
                 },
                 {
@@ -680,10 +1542,17 @@
                             "card_ids": [],
                             "encounter_set_ids": [
                                 "9c36b3a2-8b30-4ea3-ab6d-f3dd650902bb",
+                                "d9aea552-21c8-436a-808a-337b969191ce",
+                                "0fe4888c-76f1-4ef7-b3fa-93f2eb97eb5c",
+                                "e13cf1e5-efa7-4001-b122-d4e75d9fc9b4",
                                 "d71f82f2-188a-4063-bb3f-f3d4b49e397c",
+                                "2f96720c-c6a0-48c7-8311-7138f63f5728",
                                 "7b09e744-9427-4d98-9894-e72519765898",
                                 "dd3995fe-8ab6-42d0-8863-3d23d4ff9ab6",
-                                "476d14fd-504e-4386-b25b-9f76f7fc6e39"
+                                "476d14fd-504e-4386-b25b-9f76f7fc6e39",
+                                "62eca901-c197-446d-a02f-c1b0046ad8a6",
+                                "1966df68-67db-41ff-b95d-b09e87064099",
+                                "1dc60d96-2318-4222-a5f4-af212e606e32"
                             ],
                             "type": "encounter_sets"
                         },
