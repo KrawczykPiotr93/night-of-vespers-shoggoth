@@ -3802,7 +3802,7 @@
             "id": "bea583b2-ec3f-4252-b845-696e0ef56c36",
             "project_number": 78,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "You're itching to get into the Headmistress' chambers, but her door is much sturdier than it looks. Maybe one of the students can help you find a key, if you can find any who still have their wits about them.",
                 "illustration": "./images/tommy-arnold-arnold-ghostlychords-p-full.jpg",
                 "illustration_pan_x": 891,
@@ -3831,9 +3831,9 @@
                 "clues": "3<per>",
                 "flavor_text": "Thanks to Gigi's foresight, slipping into Nussbaum Academy is a breeze. If there's any dirt on Madame Giuliano here, finding it should be a walk in the park; if you didn't know better, you'd think school was out for the season.\nSo why can't you shake this nagging feeling of unease?",
                 "illustration": "./images/frozensoba-18907f18-bf3d-4dcb-9b7e-834e902f7573.jpg",
-                "illustration_pan_x": 985.0,
-                "illustration_pan_y": 36.0,
-                "illustration_scale": 0.953,
+                "illustration_pan_x": 923.0,
+                "illustration_pan_y": 15.0,
+                "illustration_scale": 1.0,
                 "illustrator": "Illus. Frozensoba",
                 "index": "1a",
                 "level": "None",
@@ -3931,7 +3931,7 @@
             "id": "555a4fb1-24e9-4797-ac40-e236e9c63df6",
             "project_number": 79,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "Of all the things you expected to find in the depths of Nussbaum Academy, a coven of murderous witches wasn’t on the list. Gigi may have put a stop to their ritual, but you still need to get out of this place, and fast -- before you end up as one of their sacrifices, as well.",
                 "illustration": "./images/8329cc14f715f7e1e86c4a1b72116153.jpg",
                 "illustration_pan_x": 877.0,
@@ -4225,10 +4225,6 @@
                 "connection": "<copy>",
                 "connections": "<copy>",
                 "flavor_text": "Performances in Nussbaum Academy's theatre hall are usually reserved for guest artists, or for productions in honor of visiting dignitaries. It's rare to see a student allowed on its beautiful stage.",
-                "illustration": "./images/wp111871111.png",
-                "illustration_pan_x": -140,
-                "illustration_pan_y": 240,
-                "illustration_scale": 2.75,
                 "traits": "Academy.",
                 "type": "location_back"
             },
@@ -4379,7 +4375,7 @@
             "project_number": 85,
             "front": {
                 "clues": "2<per>",
-                "connection": "slashalt",
+                "connection": "slash_alt",
                 "connections": [
                     "star"
                 ],
